@@ -1,4 +1,4 @@
-# CTI results
+# CTI incident analysis
 
 Cyber threat intelligence products generated from public incident reports by a local LLM pipeline. For each incident the pipeline builds a validated STIX 2.1 bundle mapped to MITRE ATT&CK, then tactical, operational and strategic products on top of it. Only results are published here, not the pipeline.
 
