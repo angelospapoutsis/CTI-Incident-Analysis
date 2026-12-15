@@ -1,0 +1,335 @@
+{
+  "domain": "PHARMACEUTICAL_RD_AND_CLINICAL_TRIAL_SECURITY",
+  "attack_version": "19",
+  "galaxy_versions": {
+    "mitre-attack-pattern": 36,
+    "mitre-intrusion-set": 40,
+    "mitre-course-of-action": 34
+  },
+  "event_tags": [
+    "misp-galaxy:mitre-attack-pattern=\"Access Token Manipulation - T1134\"",
+    "misp-galaxy:mitre-attack-pattern=\"Application Layer Protocol - T1071\"",
+    "misp-galaxy:mitre-attack-pattern=\"Command and Scripting Interpreter - T1059\"",
+    "misp-galaxy:mitre-attack-pattern=\"Compression - T1027.015\"",
+    "misp-galaxy:mitre-attack-pattern=\"Compromise Infrastructure - T1584\"",
+    "misp-galaxy:mitre-attack-pattern=\"Data Encrypted for Impact - T1486\"",
+    "misp-galaxy:mitre-attack-pattern=\"Develop Capabilities - T1587\"",
+    "misp-galaxy:mitre-attack-pattern=\"Disable or Modify Tools - T1685\"",
+    "misp-galaxy:mitre-attack-pattern=\"Domain Accounts - T1078.002\"",
+    "misp-galaxy:mitre-attack-pattern=\"Exfiltration Over Alternative Protocol - T1048\"",
+    "misp-galaxy:mitre-attack-pattern=\"Exfiltration Over Web Service - T1567\"",
+    "misp-galaxy:mitre-attack-pattern=\"Exfiltration to Cloud Storage - T1567.002\"",
+    "misp-galaxy:mitre-attack-pattern=\"Exploit Public-Facing Application - T1190\"",
+    "misp-galaxy:mitre-attack-pattern=\"Exploitation of Remote Services - T1210\"",
+    "misp-galaxy:mitre-attack-pattern=\"Exploits - T1587.004\"",
+    "misp-galaxy:mitre-attack-pattern=\"File Deletion - T1070.004\"",
+    "misp-galaxy:mitre-attack-pattern=\"File Transfer Protocols - T1071.002\"",
+    "misp-galaxy:mitre-attack-pattern=\"Financial Theft - T1657\"",
+    "misp-galaxy:mitre-attack-pattern=\"Gather Victim Network Information - T1590\"",
+    "misp-galaxy:mitre-attack-pattern=\"IP Addresses - T1590.005\"",
+    "misp-galaxy:mitre-attack-pattern=\"Indicator Removal - T1070\"",
+    "misp-galaxy:mitre-attack-pattern=\"Inhibit System Recovery - T1490\"",
+    "misp-galaxy:mitre-attack-pattern=\"Local Accounts - T1078.003\"",
+    "misp-galaxy:mitre-attack-pattern=\"Obfuscated Files or Information - T1027\"",
+    "misp-galaxy:mitre-attack-pattern=\"Obtain Capabilities - T1588\"",
+    "misp-galaxy:mitre-attack-pattern=\"Phishing - T1566\"",
+    "misp-galaxy:mitre-attack-pattern=\"PowerShell - T1059.001\"",
+    "misp-galaxy:mitre-attack-pattern=\"Remote Access Tools - T1219\"",
+    "misp-galaxy:mitre-attack-pattern=\"Remote Desktop Protocol - T1021.001\"",
+    "misp-galaxy:mitre-attack-pattern=\"Remote Desktop Software - T1219.002\"",
+    "misp-galaxy:mitre-attack-pattern=\"Remote Services - T1021\"",
+    "misp-galaxy:mitre-attack-pattern=\"Remote System Discovery - T1018\"",
+    "misp-galaxy:mitre-attack-pattern=\"Selective Exclusion - T1679\"",
+    "misp-galaxy:mitre-attack-pattern=\"Software Packing - T1027.002\"",
+    "misp-galaxy:mitre-attack-pattern=\"Token Impersonation/Theft - T1134.001\"",
+    "misp-galaxy:mitre-attack-pattern=\"Valid Accounts - T1078\"",
+    "misp-galaxy:mitre-attack-pattern=\"Vulnerabilities - T1588.006\"",
+    "misp-galaxy:mitre-attack-pattern=\"Windows Command Shell - T1059.003\"",
+    "misp-galaxy:mitre-attack-pattern=\"Windows Remote Management - T1021.006\"",
+    "misp-galaxy:mitre-course-of-action=\"Account Use Policies - M1036\"",
+    "misp-galaxy:mitre-course-of-action=\"Active Directory Configuration - M1015\"",
+    "misp-galaxy:mitre-course-of-action=\"Antivirus/Antimalware - M1049\"",
+    "misp-galaxy:mitre-course-of-action=\"Application Developer Guidance - M1013\"",
+    "misp-galaxy:mitre-course-of-action=\"Application Isolation and Sandboxing - M1048\"",
+    "misp-galaxy:mitre-course-of-action=\"Audit - M1047\"",
+    "misp-galaxy:mitre-course-of-action=\"Behavior Prevention on Endpoint - M1040\"",
+    "misp-galaxy:mitre-course-of-action=\"Code Signing - M1045\"",
+    "misp-galaxy:mitre-course-of-action=\"Credential Access Protection - M1043\"",
+    "misp-galaxy:mitre-course-of-action=\"Data Backup - M1053\"",
+    "misp-galaxy:mitre-course-of-action=\"Data Loss Prevention - M1057\"",
+    "misp-galaxy:mitre-course-of-action=\"Disable or Remove Feature or Program - M1042\"",
+    "misp-galaxy:mitre-course-of-action=\"Encrypt Sensitive Information - M1041\"",
+    "misp-galaxy:mitre-course-of-action=\"Execution Prevention - M1038\"",
+    "misp-galaxy:mitre-course-of-action=\"Exploit Protection - M1050\"",
+    "misp-galaxy:mitre-course-of-action=\"Filter Network Traffic - M1037\"",
+    "misp-galaxy:mitre-course-of-action=\"Limit Access to Resource Over Network - M1035\"",
+    "misp-galaxy:mitre-course-of-action=\"Limit Hardware Installation - M1034\"",
+    "misp-galaxy:mitre-course-of-action=\"Limit Software Installation - M1033\"",
+    "misp-galaxy:mitre-course-of-action=\"Multi-factor Authentication - M1032\"",
+    "misp-galaxy:mitre-course-of-action=\"Network Intrusion Prevention - M1031\"",
+    "misp-galaxy:mitre-course-of-action=\"Network Segmentation - M1030\"",
+    "misp-galaxy:mitre-course-of-action=\"Operating System Configuration - M1028\"",
+    "misp-galaxy:mitre-course-of-action=\"Password Policies - M1027\"",
+    "misp-galaxy:mitre-course-of-action=\"Pre-compromise - M1056\"",
+    "misp-galaxy:mitre-course-of-action=\"Privileged Account Management - M1026\"",
+    "misp-galaxy:mitre-course-of-action=\"Privileged Process Integrity - M1025\"",
+    "misp-galaxy:mitre-course-of-action=\"Remote Data Storage - M1029\"",
+    "misp-galaxy:mitre-course-of-action=\"Restrict File and Directory Permissions - M1022\"",
+    "misp-galaxy:mitre-course-of-action=\"Restrict Registry Permissions - M1024\"",
+    "misp-galaxy:mitre-course-of-action=\"Restrict Web-Based Content - M1021\"",
+    "misp-galaxy:mitre-course-of-action=\"Software Configuration - M1054\"",
+    "misp-galaxy:mitre-course-of-action=\"Threat Intelligence Program - M1019\"",
+    "misp-galaxy:mitre-course-of-action=\"Update Software - M1051\"",
+    "misp-galaxy:mitre-course-of-action=\"User Account Management - M1018\"",
+    "misp-galaxy:mitre-course-of-action=\"User Training - M1017\"",
+    "misp-galaxy:mitre-course-of-action=\"Vulnerability Scanning - M1016\"",
+    "misp-galaxy:mitre-intrusion-set=\"APT41 - G0096\"",
+    "misp-galaxy:mitre-intrusion-set=\"APT42 - G1044\"",
+    "misp-galaxy:mitre-intrusion-set=\"APT5 - G1023\"",
+    "misp-galaxy:mitre-intrusion-set=\"Axiom - G0001\"",
+    "misp-galaxy:mitre-intrusion-set=\"BlackByte - G1043\"",
+    "misp-galaxy:mitre-intrusion-set=\"Kimsuky - G0094\"",
+    "misp-galaxy:mitre-intrusion-set=\"Magic Hound - G0059\"",
+    "misp-galaxy:mitre-intrusion-set=\"Medusa Group - G1051\"",
+    "misp-galaxy:mitre-intrusion-set=\"Mustard Tempest - G1020\"",
+    "misp-galaxy:mitre-intrusion-set=\"Sandworm Team - G0034\"",
+    "misp-galaxy:mitre-intrusion-set=\"Threat Group-3390 - G0027\"",
+    "misp-galaxy:mitre-intrusion-set=\"VOID MANTICORE - G1055\"",
+    "misp-galaxy:mitre-intrusion-set=\"Volt Typhoon - G1017\"",
+    "misp-galaxy:mitre-intrusion-set=\"Wizard Spider - G0102\""
+  ],
+  "per_object": {
+    "attack-pattern--9d6aebf0-91fb-4fe5-bf09-ab73cdbe923c": [
+      "misp-galaxy:mitre-attack-pattern=\"Valid Accounts - T1078\"",
+      "misp-galaxy:mitre-attack-pattern=\"Domain Accounts - T1078.002\""
+    ],
+    "attack-pattern--91955049-9245-4889-a498-ec385919fb95": [
+      "misp-galaxy:mitre-attack-pattern=\"Phishing - T1566\""
+    ],
+    "attack-pattern--2a969a6f-0299-407a-bc92-cb9f7482b374": [
+      "misp-galaxy:mitre-attack-pattern=\"Exploitation of Remote Services - T1210\"",
+      "misp-galaxy:mitre-attack-pattern=\"Gather Victim Network Information - T1590\"",
+      "misp-galaxy:mitre-attack-pattern=\"IP Addresses - T1590.005\"",
+      "misp-galaxy:mitre-attack-pattern=\"Compromise Infrastructure - T1584\"",
+      "misp-galaxy:mitre-attack-pattern=\"Develop Capabilities - T1587\"",
+      "misp-galaxy:mitre-attack-pattern=\"Exploits - T1587.004\"",
+      "misp-galaxy:mitre-attack-pattern=\"Obtain Capabilities - T1588\"",
+      "misp-galaxy:mitre-attack-pattern=\"Vulnerabilities - T1588.006\""
+    ],
+    "attack-pattern--458ddf08-68a6-481a-94e1-86d0480f7d31": [
+      "misp-galaxy:mitre-attack-pattern=\"Exploit Public-Facing Application - T1190\""
+    ],
+    "attack-pattern--5e305886-dc56-49af-bb4f-00d8eb3f2c0c": [
+      "misp-galaxy:mitre-attack-pattern=\"Local Accounts - T1078.003\"",
+      "misp-galaxy:mitre-attack-pattern=\"Valid Accounts - T1078\"",
+      "misp-galaxy:mitre-attack-pattern=\"Domain Accounts - T1078.002\""
+    ],
+    "attack-pattern--68eed1cf-fd98-4a46-b567-8fb3ecb416d8": [
+      "misp-galaxy:mitre-attack-pattern=\"Windows Command Shell - T1059.003\"",
+      "misp-galaxy:mitre-attack-pattern=\"Windows Remote Management - T1021.006\""
+    ],
+    "attack-pattern--0b623ee9-dc93-49db-bb86-c0e53ff35aaf": [
+      "misp-galaxy:mitre-attack-pattern=\"Command and Scripting Interpreter - T1059\"",
+      "misp-galaxy:mitre-attack-pattern=\"PowerShell - T1059.001\""
+    ],
+    "attack-pattern--73d06e45-58ab-47c5-8cc2-1d092298bb28": [
+      "misp-galaxy:mitre-attack-pattern=\"Access Token Manipulation - T1134\"",
+      "misp-galaxy:mitre-attack-pattern=\"Token Impersonation/Theft - T1134.001\""
+    ],
+    "attack-pattern--bdccbccd-a932-4a53-b521-01195153d5af": [
+      "misp-galaxy:mitre-attack-pattern=\"Disable or Modify Tools - T1685\""
+    ],
+    "attack-pattern--b9b5c486-a92f-49e1-a5a9-2cd3879663a2": [
+      "misp-galaxy:mitre-attack-pattern=\"Obfuscated Files or Information - T1027\"",
+      "misp-galaxy:mitre-attack-pattern=\"Software Packing - T1027.002\""
+    ],
+    "attack-pattern--222c15c1-c10d-4f86-905a-73017cedede7": [
+      "misp-galaxy:mitre-attack-pattern=\"Remote System Discovery - T1018\""
+    ],
+    "attack-pattern--e478274f-a56a-446c-90fe-89772aec7407": [
+      "misp-galaxy:mitre-attack-pattern=\"Remote Access Tools - T1219\"",
+      "misp-galaxy:mitre-attack-pattern=\"Remote Desktop Software - T1219.002\"",
+      "misp-galaxy:mitre-attack-pattern=\"Remote Services - T1021\"",
+      "misp-galaxy:mitre-attack-pattern=\"Remote Desktop Protocol - T1021.001\""
+    ],
+    "attack-pattern--04bc6ac5-be57-4b5f-bf51-7b7094d7b6d9": [
+      "misp-galaxy:mitre-attack-pattern=\"Compression - T1027.015\""
+    ],
+    "attack-pattern--43c0988e-ad78-41b2-9402-d86bcf49ed42": [
+      "misp-galaxy:mitre-attack-pattern=\"Application Layer Protocol - T1071\"",
+      "misp-galaxy:mitre-attack-pattern=\"File Transfer Protocols - T1071.002\"",
+      "misp-galaxy:mitre-attack-pattern=\"Exfiltration Over Alternative Protocol - T1048\"",
+      "misp-galaxy:mitre-attack-pattern=\"Exfiltration Over Web Service - T1567\"",
+      "misp-galaxy:mitre-attack-pattern=\"Exfiltration to Cloud Storage - T1567.002\""
+    ],
+    "attack-pattern--d975287c-a2f9-4a58-adcf-c6cf83bd6a7d": [
+      "misp-galaxy:mitre-attack-pattern=\"Data Encrypted for Impact - T1486\""
+    ],
+    "attack-pattern--fe9b61fd-4d14-4d5f-b258-513fb0b33929": [
+      "misp-galaxy:mitre-attack-pattern=\"Selective Exclusion - T1679\""
+    ],
+    "attack-pattern--26f8b4d7-8497-452d-b28f-d53c17f72933": [
+      "misp-galaxy:mitre-attack-pattern=\"Inhibit System Recovery - T1490\""
+    ],
+    "attack-pattern--5fe9bd06-6517-4d74-9cc5-ce8e92ec990f": [
+      "misp-galaxy:mitre-attack-pattern=\"Financial Theft - T1657\""
+    ],
+    "attack-pattern--cca8e5fe-ef84-4c97-b7da-8476a76555fa": [
+      "misp-galaxy:mitre-attack-pattern=\"Indicator Removal - T1070\"",
+      "misp-galaxy:mitre-attack-pattern=\"File Deletion - T1070.004\""
+    ],
+    "intrusion-set--acbef083-c787-5fc9-bd79-6c768a7f5740": [
+      "misp-galaxy:mitre-intrusion-set=\"Kimsuky - G0094\""
+    ],
+    "intrusion-set--631abfe4-1668-58e5-92b7-fd4c11aabe70": [
+      "misp-galaxy:mitre-intrusion-set=\"Medusa Group - G1051\""
+    ],
+    "intrusion-set--82da6183-c2ba-5a28-ac11-61089d0d561c": [
+      "misp-galaxy:mitre-intrusion-set=\"Wizard Spider - G0102\""
+    ],
+    "intrusion-set--834030e5-afb1-5d3a-8b23-b9bda02a72e1": [
+      "misp-galaxy:mitre-intrusion-set=\"BlackByte - G1043\""
+    ],
+    "intrusion-set--1692a865-4728-57f1-80f2-e75ec31cdf9f": [
+      "misp-galaxy:mitre-intrusion-set=\"Magic Hound - G0059\""
+    ],
+    "intrusion-set--9ecfd999-f847-5eff-bd2c-872a981ce41d": [
+      "misp-galaxy:mitre-intrusion-set=\"APT41 - G0096\""
+    ],
+    "intrusion-set--5cf2a77c-4d6f-5eb3-8af9-de37ac0f588e": [
+      "misp-galaxy:mitre-intrusion-set=\"Volt Typhoon - G1017\""
+    ],
+    "intrusion-set--2c892c7c-0e8b-5aae-91bb-ebafe087edd7": [
+      "misp-galaxy:mitre-intrusion-set=\"VOID MANTICORE - G1055\""
+    ],
+    "intrusion-set--b5bd6d31-9459-5d3d-8173-3bbac951af1b": [
+      "misp-galaxy:mitre-intrusion-set=\"Threat Group-3390 - G0027\""
+    ],
+    "intrusion-set--ee282a41-8788-5231-866f-26d42519cf60": [
+      "misp-galaxy:mitre-intrusion-set=\"Sandworm Team - G0034\""
+    ],
+    "intrusion-set--db8ba164-2978-53c5-9a95-05552aac2a25": [
+      "misp-galaxy:mitre-intrusion-set=\"Mustard Tempest - G1020\""
+    ],
+    "intrusion-set--501e50fd-f03f-56eb-8140-141de92b2e2a": [
+      "misp-galaxy:mitre-intrusion-set=\"Axiom - G0001\""
+    ],
+    "intrusion-set--4c942f5a-3281-571a-8784-ce4b2fabfef2": [
+      "misp-galaxy:mitre-intrusion-set=\"APT5 - G1023\""
+    ],
+    "intrusion-set--9a63fb73-24a6-571a-8e4f-31f45ebf411f": [
+      "misp-galaxy:mitre-intrusion-set=\"APT42 - G1044\""
+    ],
+    "course-of-action--7025901b-a8bb-5601-b305-767a6fef5b76": [
+      "misp-galaxy:mitre-course-of-action=\"User Account Management - M1018\""
+    ],
+    "course-of-action--694c386c-a9d1-5707-a2f7-a20ab9759bde": [
+      "misp-galaxy:mitre-course-of-action=\"Privileged Account Management - M1026\""
+    ],
+    "course-of-action--58ab1e08-2e18-5baf-8afe-abc539242466": [
+      "misp-galaxy:mitre-course-of-action=\"Disable or Remove Feature or Program - M1042\""
+    ],
+    "course-of-action--3aebe796-04d0-5006-bdc6-b5eaf4c6574a": [
+      "misp-galaxy:mitre-course-of-action=\"Execution Prevention - M1038\""
+    ],
+    "course-of-action--911891e4-a1a3-5589-8f2f-85689b0362d5": [
+      "misp-galaxy:mitre-course-of-action=\"Pre-compromise - M1056\""
+    ],
+    "course-of-action--373500bb-3f37-5dea-8e7c-a78abc59d83e": [
+      "misp-galaxy:mitre-course-of-action=\"Filter Network Traffic - M1037\""
+    ],
+    "course-of-action--e80c1d35-4aff-57a5-abc5-e855ff19a4c5": [
+      "misp-galaxy:mitre-course-of-action=\"Audit - M1047\""
+    ],
+    "course-of-action--9cb4458c-8e1e-53a6-beb9-d92f788915ec": [
+      "misp-galaxy:mitre-course-of-action=\"Antivirus/Antimalware - M1049\""
+    ],
+    "course-of-action--0f8d2eee-275a-5e86-bfa0-363ce163f8fb": [
+      "misp-galaxy:mitre-course-of-action=\"User Training - M1017\""
+    ],
+    "course-of-action--dff9b753-7be2-5650-a8ac-a623a13997b6": [
+      "misp-galaxy:mitre-course-of-action=\"Network Segmentation - M1030\""
+    ],
+    "course-of-action--9165feeb-3508-54f4-91a0-3c8572b839ba": [
+      "misp-galaxy:mitre-course-of-action=\"Network Intrusion Prevention - M1031\""
+    ],
+    "course-of-action--4ab915ad-c288-54e2-bfc9-763db6532276": [
+      "misp-galaxy:mitre-course-of-action=\"Multi-factor Authentication - M1032\""
+    ],
+    "course-of-action--563a9353-5c53-596f-b35f-3b905c7a34fa": [
+      "misp-galaxy:mitre-course-of-action=\"Restrict Web-Based Content - M1021\""
+    ],
+    "course-of-action--95143e0b-489a-5ec7-a0ed-4eb509a0bbaf": [
+      "misp-galaxy:mitre-course-of-action=\"Password Policies - M1027\""
+    ],
+    "course-of-action--2d044551-9907-59c7-bec7-a45829cfeb4b": [
+      "misp-galaxy:mitre-course-of-action=\"Restrict File and Directory Permissions - M1022\""
+    ],
+    "course-of-action--4b6b418d-85e1-5090-9ea0-d38e14b81c7f": [
+      "misp-galaxy:mitre-course-of-action=\"Limit Access to Resource Over Network - M1035\""
+    ],
+    "course-of-action--b330bf72-09e7-58a0-a555-4244a92e4f7b": [
+      "misp-galaxy:mitre-course-of-action=\"Behavior Prevention on Endpoint - M1040\""
+    ],
+    "course-of-action--1cac118b-1291-5d8f-b44f-1244ce7ccb47": [
+      "misp-galaxy:mitre-course-of-action=\"Vulnerability Scanning - M1016\""
+    ],
+    "course-of-action--b3315558-ec1d-5577-abf4-b424ba582ad1": [
+      "misp-galaxy:mitre-course-of-action=\"Operating System Configuration - M1028\""
+    ],
+    "course-of-action--116c5aa0-6bf5-5f63-8916-3523694406c6": [
+      "misp-galaxy:mitre-course-of-action=\"Code Signing - M1045\""
+    ],
+    "course-of-action--87ae4456-5c20-58f4-842b-43b595db0603": [
+      "misp-galaxy:mitre-course-of-action=\"Application Isolation and Sandboxing - M1048\""
+    ],
+    "course-of-action--2f961912-6e00-5be5-9f0a-c4f812e39912": [
+      "misp-galaxy:mitre-course-of-action=\"Exploit Protection - M1050\""
+    ],
+    "course-of-action--c0f48fae-64a4-52d4-879e-eba3a21dca97": [
+      "misp-galaxy:mitre-course-of-action=\"Update Software - M1051\""
+    ],
+    "course-of-action--6e3a1aed-430b-53f5-a721-ec195a7ba2c3": [
+      "misp-galaxy:mitre-course-of-action=\"Data Backup - M1053\""
+    ],
+    "course-of-action--ac68c32f-44b4-5915-980e-292ddfcd0e20": [
+      "misp-galaxy:mitre-course-of-action=\"Software Configuration - M1054\""
+    ],
+    "course-of-action--154ce743-8ace-5835-aa52-2e51c868b582": [
+      "misp-galaxy:mitre-course-of-action=\"Data Loss Prevention - M1057\""
+    ],
+    "course-of-action--6a423996-1a3a-51e8-8363-5f23d216e87e": [
+      "misp-galaxy:mitre-course-of-action=\"Application Developer Guidance - M1013\""
+    ],
+    "course-of-action--039013a5-9e2a-553c-979d-a21f00420dac": [
+      "misp-galaxy:mitre-course-of-action=\"Active Directory Configuration - M1015\""
+    ],
+    "course-of-action--e0f95dea-7f0b-5e84-b629-30083d64dd47": [
+      "misp-galaxy:mitre-course-of-action=\"Threat Intelligence Program - M1019\""
+    ],
+    "course-of-action--bf9bdedd-fb2d-55ae-b318-8f56e52e9136": [
+      "misp-galaxy:mitre-course-of-action=\"Restrict Registry Permissions - M1024\""
+    ],
+    "course-of-action--b158685d-bee8-5689-9318-89263734f1ea": [
+      "misp-galaxy:mitre-course-of-action=\"Remote Data Storage - M1029\""
+    ],
+    "course-of-action--71f3c39b-1a53-5f97-bef4-363b9a471e16": [
+      "misp-galaxy:mitre-course-of-action=\"Limit Software Installation - M1033\""
+    ],
+    "course-of-action--353144ee-1b99-565a-9e31-c1e175f834e7": [
+      "misp-galaxy:mitre-course-of-action=\"Limit Hardware Installation - M1034\""
+    ],
+    "course-of-action--0abc29e1-2093-5b4d-b5ac-29eb90c69f50": [
+      "misp-galaxy:mitre-course-of-action=\"Account Use Policies - M1036\""
+    ],
+    "course-of-action--2b287e7e-0e61-5548-a5a5-1ac9815c6630": [
+      "misp-galaxy:mitre-course-of-action=\"Encrypt Sensitive Information - M1041\""
+    ],
+    "course-of-action--33ddf78a-a00c-5540-9a57-f8ed5be0f38c": [
+      "misp-galaxy:mitre-course-of-action=\"Privileged Process Integrity - M1025\""
+    ],
+    "course-of-action--783b64c2-65da-522d-a2c3-98338e63bbd0": [
+      "misp-galaxy:mitre-course-of-action=\"Credential Access Protection - M1043\""
+    ]
+  }
+}

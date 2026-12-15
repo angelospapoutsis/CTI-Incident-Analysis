@@ -1,0 +1,983 @@
+{
+  "type": "bundle",
+  "id": "bundle--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n8",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "spec_version": "2.1",
+      "id": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "SafePay Ransomware Group",
+      "description": "Financially motivated ransomware group active since August 2024, targeting critical infrastructure sectors across multiple continents.",
+      "threat_actor_types": [
+        "crime-syndicate"
+      ],
+      "sophistication": "intermediate",
+      "primary_motivation": "personal-gain"
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o0",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "Exposed or Brute-Forced Credentials Exploitation",
+      "description": "The adversary gains initial access by exploiting exposed or brute-forced credentials."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o1",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "Phished Accounts Exploitation",
+      "description": "The adversary gains initial access by exploiting phished accounts."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o2",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "VPN Access Exploitation",
+      "description": "The adversary gains initial access by exploiting VPN access."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o3",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "Exploitation of Known Vulnerabilities in Edge Devices",
+      "description": "The adversary exploits known vulnerabilities in edge devices and other internet-exposed systems, partly through automated scripts."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o4",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "Taking Administrative Rights on Existing Accounts",
+      "description": "The adversary takes administrative rights on existing accounts inside the network."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o5",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "Creating New Accounts for Persistence",
+      "description": "The adversary creates new accounts inside the network for persistence."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o6",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "Using Built-in Administration Tools in Living-off-the-Land Style",
+      "description": "The adversary relies on built-in administration tools in a living-off-the-land style."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o7",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "Running Commands on Remote Hosts with PsExec and Windows Remote Management",
+      "description": "The adversary runs commands on remote hosts using PsExec and Windows Remote Management."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o8",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "Using PowerShell and Windows Command Shell for Commands",
+      "description": "The adversary uses PowerShell and the Windows command shell to run commands."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o9",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "Enumerating Network Shares with ShareFinder.ps1 and SharpShares.exe",
+      "description": "The adversary enumerates network shares using the ShareFinder.ps1 PowerShell script and SharpShares.exe."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7p0",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "Privilege Escalation through User Account Control Bypass",
+      "description": "The adversary escalates privileges through a User Account Control bypass."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7p1",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "Privilege Escalation through Access-Token Impersonation",
+      "description": "The adversary escalates privileges through access-token impersonation."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7p2",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "Disabling Security Software",
+      "description": "The adversary disables security software."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7p3",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "Changing User Passwords to Prevent Legitimate Logins",
+      "description": "The adversary changes user passwords so that legitimate logins fail."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7p4",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "Hiding Code with Software Packing",
+      "description": "The adversary hides their code with software packing."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7p5",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "Dumping Credentials with Mimikatz and dcsync.exe Tool",
+      "description": "The adversary dumps credentials using Mimikatz and a dcsync.exe tool."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7p6",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "Enumerating Systems and Validating Credentials with NetExec",
+      "description": "The adversary enumerates systems and validates credentials using NetExec."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7p7",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "Lateral Movement Using Remote Desktop Protocol, PsExec, WinRM and Remote Monitoring Software",
+      "description": "The adversary uses Remote Desktop Protocol, PsExec, WinRM and remote monitoring software for lateral movement."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7p8",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "Installing Remote-Access Tools for Persistence and Tool Transfer",
+      "description": "The adversary installs remote-access tools such as ScreenConnect, AnyDesk and TeamViewer for persistence and to transfer tooling."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7p9",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "Compressing and Staging Data with 7-Zip, WinRAR and Rclone",
+      "description": "The adversary compresses and stages data using 7-Zip, WinRAR and Rclone before exfiltration."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7q0",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "Exfiltrating Data with WinSCP, Rclone, FileZilla, OneDrive and b2.exe",
+      "description": "The adversary exfiltrates data using WinSCP, Rclone, FileZilla, OneDrive and the Backblaze B2 command-line tool b2.exe."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7q1",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "Encrypting Files with Hybrid Scheme Combining ChaCha20 and RSA",
+      "description": "The adversary encrypts files using a hybrid scheme that combines the ChaCha20 stream cipher with RSA."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7q2",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "Choosing Full or Partial Encryption by File Type and Size",
+      "description": "The adversary chooses full or partial encryption based on file type and size."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7q3",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "Appending .SafePay Extension to Encrypted Files",
+      "description": "The adversary appends the extension .SafePay to encrypted files."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7q4",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "Stopping Volume Shadow Copy Service Before Encryption",
+      "description": "The adversary stops the Volume Shadow Copy Service before encrypting files."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7q5",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "Resetting Network-Attached Storage to Factory Settings Before Encryption",
+      "description": "The adversary resets network-attached storage that holds backups to factory settings before encrypting files."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7q6",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "Leaving Ransom Note on Desktop or Root Directory",
+      "description": "The adversary leaves a ransom note on the desktop or in the root directory, pointing victims to a chat portal on a Tor .onion site."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7q7",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "Demanding Payment in Cryptocurrency and Making Pressure Phone Calls",
+      "description": "The adversary demands payment in cryptocurrency, makes pressure phone calls to victims, and publishes stolen data on its leak site when a victim does not pay."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7q8",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "Deleting Ransomware Binary After Encryption",
+      "description": "The adversary may delete the ransomware binary after encryption."
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7q9",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "CVE-2020-3259",
+      "description": "Exposure of sensitive information."
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7r0",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "CVE-2023-20269",
+      "description": "Authentication bypass through an alternate path."
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7r1",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "CVE-2023-27532",
+      "description": "Missing authentication for a critical function."
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7r2",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "CVE-2024-40711",
+      "description": "Deserialization of untrusted data."
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7r3",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "CVE-2024-40766",
+      "description": "Improper access control."
+    },
+    {
+      "type": "malware",
+      "spec_version": "2.1",
+      "id": "malware--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7r4",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "SafePay Ransomware",
+      "description": "Ransomware that encrypts files with a hybrid scheme combining ChaCha20 and RSA, appends the .SafePay extension, and demands payment in cryptocurrency.",
+      "malware_types": [
+        "ransomware"
+      ],
+      "is_family": true
+    },
+    {
+      "type": "file",
+      "spec_version": "2.1",
+      "id": "file--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7r5",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "1.exe",
+      "file_name": "1.exe",
+      "hashes": {
+        "SHA-1": "07353237350c35d6dc2c8f143b649cd07c71f62b"
+      }
+    },
+    {
+      "type": "file",
+      "spec_version": "2.1",
+      "id": "file--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7r6",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "locker.dll",
+      "file_name": "locker.dll",
+      "hashes": {
+        "SHA-256": "327b8b61eb446cc4f710771e44484f62b804ae3d262b57a56575053e2df67917"
+      }
+    },
+    {
+      "type": "file",
+      "spec_version": "2.1",
+      "id": "file--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7r7",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "soc.dll",
+      "file_name": "soc.dll",
+      "hashes": {
+        "SHA-256": "921df888aaabcd828a3723f4c9f5fe8b8379c6b7067d16b2ea10152300417eae"
+      }
+    },
+    {
+      "type": "ipv4-addr",
+      "spec_version": "2.1",
+      "id": "ipv4-addr--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7r8",
+      "value": "5.255.11.134"
+    },
+    {
+      "type": "ipv4-addr",
+      "spec_version": "2.1",
+      "id": "ipv4-addr--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7r9",
+      "value": "37.10.71.188"
+    },
+    {
+      "type": "ipv4-addr",
+      "spec_version": "2.1",
+      "id": "ipv4-addr--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7s0",
+      "value": "167.235.225.149"
+    },
+    {
+      "type": "ipv4-addr",
+      "spec_version": "2.1",
+      "id": "ipv4-addr--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7s1",
+      "value": "77.37.49.40"
+    },
+    {
+      "type": "ipv4-addr",
+      "spec_version": "2.1",
+      "id": "ipv4-addr--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7s2",
+      "value": "88.119.167.239"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7s3",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "SafePay Exfiltration IP Address Indicator",
+      "description": "IP address used for exfiltration by SafePay ransomware group.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '5.255.11.134']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7s4",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "SafePay Exfiltration IP Address Indicator",
+      "description": "IP address used for exfiltration by SafePay ransomware group.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '37.10.71.188']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7s5",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "SafePay Client Login Panel IP Address Indicator",
+      "description": "IP address hosting client login panels used by SafePay ransomware group.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '167.235.225.149']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7s6",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "SafePay Victim Intrusion IP Address Indicator",
+      "description": "IP address seen in victim intrusions by SafePay ransomware group.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '77.37.49.40']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7s7",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "SafePay Command-and-Control Server IP Address Indicator",
+      "description": "IP address of the command-and-control server used by SafePay ransomware group.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '88.119.167.239']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7s8",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "SafePay Ransomware Binary Indicator",
+      "description": "Indicator for the SafePay ransomware binary.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-1' = '07353237350c35d6dc2c8f143b649cd07c71f62b']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7s9",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "SafePay Encryption Component Indicator",
+      "description": "Indicator for the SafePay encryption component.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = '327b8b61eb446cc4f710771e44484f62b804ae3d262b57a56575053e2df67917']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7t0",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "SafePay DLL Indicator",
+      "description": "Indicator for the SafePay DLL.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = '921df888aaabcd828a3723f4c9f5fe8b8379c6b7067d16b2ea10152300417eae']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7t1",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9",
+      "target_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o0"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7t2",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9",
+      "target_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o1"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7t3",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9",
+      "target_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o2"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7t4",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9",
+      "target_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7t5",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9",
+      "target_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o4"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7t6",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9",
+      "target_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o5"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7t7",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9",
+      "target_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o6"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7t8",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9",
+      "target_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7t9",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9",
+      "target_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o8"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7u0",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9",
+      "target_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7u1",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9",
+      "target_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7p0"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7u2",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9",
+      "target_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7p1"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7u3",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9",
+      "target_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7p2"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7u4",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9",
+      "target_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7p3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7u5",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9",
+      "target_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7p4"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7u6",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9",
+      "target_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7p5"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7u7",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9",
+      "target_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7p6"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7u8",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9",
+      "target_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7p7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7u9",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9",
+      "target_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7p8"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7v0",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9",
+      "target_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7p9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7v1",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9",
+      "target_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7q0"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7v2",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9",
+      "target_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7q1"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7v3",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9",
+      "target_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7q2"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7v4",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9",
+      "target_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7q3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7v5",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9",
+      "target_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7q4"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7v6",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9",
+      "target_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7q5"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7v7",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9",
+      "target_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7q6"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7v8",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9",
+      "target_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7q7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7v9",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9",
+      "target_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7q8"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7w0",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9",
+      "target_ref": "malware--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7r4"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7w1",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "exploits",
+      "source_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o3",
+      "target_ref": "vulnerability--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7q9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7w2",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "exploits",
+      "source_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o3",
+      "target_ref": "vulnerability--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7r0"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7w3",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "exploits",
+      "source_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o3",
+      "target_ref": "vulnerability--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7r1"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7w4",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "exploits",
+      "source_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o3",
+      "target_ref": "vulnerability--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7r2"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7w5",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "exploits",
+      "source_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o3",
+      "target_ref": "vulnerability--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7r3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7w6",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "exploits",
+      "source_ref": "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o3",
+      "target_ref": "vulnerability--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7r4"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7w7",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7s3",
+      "target_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7w8",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7s4",
+      "target_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7w9",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7s5",
+      "target_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7x0",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7s6",
+      "target_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7x1",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7s7",
+      "target_ref": "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7x2",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7s8",
+      "target_ref": "malware--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7r4"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7x3",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7s9",
+      "target_ref": "malware--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7r4"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7x4",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7t0",
+      "target_ref": "malware--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7r4"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7x5",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "relationship_type": "communicates-with",
+      "source_ref": "malware--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7r4",
+      "target_ref": "ipv4-addr--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7s2"
+    }
+  ]
+}

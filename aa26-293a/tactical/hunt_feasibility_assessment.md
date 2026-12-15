@@ -1,0 +1,56 @@
+## 1. Feasibility Assessment Table
+
+| Lead ID | Hunt Lead | Required data sources | Logging or control gaps (against the stack summary) | Existing detection coverage (Covered / Partial / None / Unknown) | Complexity (Low / Med / High) | Estimated effort (S / M / L) | Effort rationale (one line) | Recommended disposition (Hunt now / Defer / Close gap first / Convert to detection) | Confidence (High / Medium / Low) |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | Exposed or brute-forced credentials used for initial access, often from Mullvad VPN IP addresses. | Authentication logs, VPN connection data | No VPN logging assumed in the stack summary | Partial (KQL draft rule 1) | Med | M | Requires querying multiple log sources and correlating with VPN IPs | Convert to detection | High |
+| 2 | Phished accounts used for initial access. | Email logs, authentication logs | No email logging assumed in the stack summary | Partial (Sigma rule: T1566) | Med | L | Requires querying email logs and correlating with authentication events | Close gap first | Medium |
+| 3 | Exploitation of known vulnerabilities in edge devices using automated scripts. | Vulnerability scan logs, web server logs | No vulnerability scan logging assumed in the stack summary | Partial (Sigma rule: T1190) | High | L | Requires querying web server logs and correlating with known CVEs | Close gap first | Medium |
+| 4 | Administrative rights taken on existing accounts inside the network. | User account logs, privilege assignment logs | No user account logging assumed in the stack summary | Partial (Sigma rule: T1078) | Med | M | Requires querying user account changes and privilege assignments | Convert to detection | High |
+| 5 | Commands run on remote hosts using PsExec and Windows Remote Management. | Process execution logs, command-line logging | No PowerShell ScriptBlock logging assumed in the stack summary | Partial (Sigma rule: T1021.006) | Med | M | Requires querying process execution logs for PsExec and WinRM commands | Convert to detection | High |
+| 6 | Use of PowerShell and Windows command shell for commands. | Process execution logs, command-line logging | No PowerShell ScriptBlock logging assumed in the stack summary | Partial (Sigma rule: T1059) | Med | M | Requires querying process execution logs for PowerShell and cmd.exe usage | Convert to detection | High |
+| 7 | Enumeration of network shares using ShareFinder.ps1 PowerShell script and SharpShares.exe. | Process execution logs, file access logs | No PowerShell ScriptBlock logging assumed in the stack summary | None (Unmapped) | Med | M | Requires querying process execution logs for specific scripts and executables | Defer | Low |
+| 8 | Privilege escalation through access-token impersonation. | Process execution logs, token manipulation logs | No token manipulation logging assumed in the stack summary | Partial (Sigma rule: T1134.001) | Med | M | Requires querying process execution logs for token manipulation activities | Convert to detection | High |
+| 9 | Disabling of security software. | Process execution logs, security software logs | No security software logging assumed in the stack summary | Partial (Sigma rule: T1685) | Med | M | Requires querying process execution logs for disabling security tools | Convert to detection | High |
+| 10 | Hiding code with software packing. | Process execution logs, file analysis | No file analysis capabilities assumed in the stack summary | Partial (Sigma rule: T1027.002) | Med | M | Requires querying process execution logs for packed executables | Convert to detection | High |
+| 11 | Dumping credentials using Mimikatz and dcsync.exe tool. | Process execution logs, credential access logs | No credential dumping logging assumed in the stack summary | None (Unmapped) | Med | M | Requires querying process execution logs for Mimikatz and dcsync.exe usage | Defer | Low |
+| 12 | Enumeration of systems and validation of credentials using NetExec. | Process execution logs, network discovery logs | No network discovery logging assumed in the stack summary | Partial (Sigma rule: T1018) | Med | M | Requires querying process execution logs for NetExec usage | Convert to detection | High |
+| 13 | Lateral movement using Remote Desktop Protocol, PsExec, WinRM, and remote monitoring software. | Process execution logs, remote access logs | No remote access logging assumed in the stack summary | Partial (Sigma rule: T1021) | Med | M | Requires querying process execution logs for lateral movement tools | Convert to detection | High |
+| 14 | Installation of remote-access tools (ScreenConnect, AnyDesk, TeamViewer) for persistence and tool transfer. | Process execution logs, software installation logs | No software installation logging assumed in the stack summary | None (Unmapped) | Med | M | Requires querying process execution logs for RAT installations | Defer | Low |
+| 15 | Compression and staging of data using 7-Zip, WinRAR, and Rclone before exfiltration. | Process execution logs, file access logs | No file access logging assumed in the stack summary | Partial (Sigma rule: T1027.015) | Med | M | Requires querying process execution logs for compression tools | Convert to detection | High |
+| 16 | Exfiltration of data using WinSCP, Rclone, FileZilla, OneDrive, and b2.exe. | Network traffic logs, file transfer logs | No network traffic logging assumed in the stack summary | Partial (Sigma rule: T1071) | Med | M | Requires querying network traffic logs for exfiltration tools | Close gap first | Medium |
+| 17 | Encryption of files using a hybrid scheme combining ChaCha20 and RSA. | File access logs, process execution logs | No file access logging assumed in the stack summary | Partial (Sigma rule: T1486) | Med | M | Requires querying process execution logs for encryption activities | Convert to detection | High |
+| 18 | Choosing full or partial encryption based on file type and size. | File access logs, process execution logs | No file access logging assumed in the stack summary | Partial (Sigma rule: T1679) | Med | M | Requires querying process execution logs for selective encryption | Convert to detection | High |
+| 19 | Appending .SafePay extension to encrypted files. | File access logs, process execution logs | No file access logging assumed in the stack summary | None (Unmapped) | Med | M | Requires querying process execution logs for file extension changes | Defer | Low |
+| 20 | Stopping Volume Shadow Copy Service before encryption. | Process execution logs, service control logs | No service control logging assumed in the stack summary | Partial (Sigma rule: T1490) | Med | M | Requires querying process execution logs for service manipulation | Convert to detection | High |
+| 21 | Resetting network-attached storage holding backups to factory settings before encryption. | Process execution logs, storage device logs | No storage device logging assumed in the stack summary | None (Unmapped) | Med | M | Requires querying process execution logs for storage resets | Defer | Low |
+| 22 | Leaving ransom note on desktop or root directory pointing to a Tor .onion site. | File access logs, user activity logs | No file access logging assumed in the stack summary | None (Unmapped) | Med | M | Requires querying process execution logs for ransom note creation | Defer | Low |
+| 23 | Demanding payment in cryptocurrency and making pressure phone calls. | Communication logs, financial transaction logs | No communication logging assumed in the stack summary | Partial (Sigma rule: T1657) | Med | M | Requires querying communication logs for ransom demands | Close gap first | Medium |
+| 24 | Deletion of ransomware binary after encryption. | Process execution logs, file deletion logs | No file deletion logging assumed in the stack summary | Partial (Sigma rule: T1070.004) | Med | M | Requires querying process execution logs for file deletions | Convert to detection | High |
+| 25 | Communication with command-and-control server at IP address 88.119.167.239 using soc.dll (SHA-256: 921df888aaabcd828a3723f4c9f5fe8b8379c6b7067d16b2ea10152300417eae). | Network traffic logs, process execution logs | No network traffic logging assumed in the stack summary | None (Unmapped) | Med | M | Requires querying network traffic logs for C2 communication | Close gap first | Medium |
+| 26 | Use of IP addresses 5.255.11.134 and 37.10.71.188 for exfiltration, 167.235.225.149 for client login panels, and 77.37.49.40 in victim intrusions. | Network traffic logs, IP reputation checks | No network traffic logging assumed in the stack summary | None (Unmapped) | Med | M | Requires querying network traffic logs for specific IPs | Close gap first | Medium |
+| 27 | Presence of ransomware binary 1.exe (SHA-1: 07353237350c35d6dc2c8f143b649cd07c71f62b) and encryption component locker.dll (SHA-256: 327b8b61eb446cc4f710771e44484f62b804ae3d262b57a56575053e2df67917). | File hashes, process execution logs | No file hash logging assumed in the stack summary | None (Unmapped) | Med | M | Requires querying process execution logs for specific file hashes | Defer | Low |
+
+## 2. Logging and Control Gap Notes
+- **Email logs**: Required for hunting phished accounts (Lead ID 2).
+- **Vulnerability scan logs**: Required for hunting exploitation of known vulnerabilities in edge devices (Lead ID 3).
+- **Network traffic logs**: Required for hunting exfiltration activities (Lead IDs 16, 25, 26), C2 communication (Lead ID 25), and IP-based threats (Lead ID 26).
+- **File access logs**: Required for hunting file encryption (Lead IDs 17, 18, 19), ransom notes (Lead ID 22), and selective exclusion (Lead ID 18).
+- **PowerShell ScriptBlock logging**: Required for hunting network share enumeration (Lead ID 7) and credential dumping (Lead ID 11).
+
+## 3. Existing Detection Evaluation
+- **KQL draft rule 1** covers Lead ID 1 partially; recommend converting to detection.
+- **Sigma rules** cover multiple leads partially; recommend converting to detection for Leads 4, 5, 6, 8, 9, 10, 12, 13, 15, 17, 18, 20, 23, and 24.
+- **KQL draft rules** cover multiple leads partially; recommend converting to detection for Leads 1 through 24.
+
+## 4. Resourcing Recommendation
+- **Quick Wins**: Convert existing draft rules to detections (Leads 1, 4, 5, 6, 8, 9, 10, 12, 13, 15, 17, 18, 20, 23, 24).
+- **Medium Effort**: Hunt leads that require closing logging gaps (Leads 2, 3, 16, 25, 26).
+- **Deferred Leads**: Leads requiring significant effort or missing data sources (Leads 7, 11, 14, 19, 21, 22, 27).
+
+## 5. Assumptions and Intelligence Gaps
+- Assumed stack summary may not reflect the actual environment; confirm logging capabilities.
+- No PowerShell ScriptBlock logging assumed; confirm if available.
+- No network traffic logging assumed; confirm if available.
+
+## 6. Validation Status
+Effort and coverage estimates depend entirely on the ASSUMED stack summary and stated capacity. Coverage marked Unknown was not assumed. Human confirmation is required before resourcing any hunt lead.

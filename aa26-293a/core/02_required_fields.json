@@ -1,0 +1,768 @@
+{
+  "threat-actor--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n9": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name",
+    "threat_actor_types"
+  ],
+  "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o0": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o1": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o2": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o3": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o4": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o5": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o6": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o7": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o8": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7o9": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7p0": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7p1": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7p2": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7p3": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7p4": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7p5": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7p6": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7p7": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7p8": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7p9": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7q0": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7q1": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7q2": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7q3": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7q4": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7q5": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7q6": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7q7": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "attack-pattern--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7q8": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "vulnerability--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7q9": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "vulnerability--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7r0": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "vulnerability--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7r1": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "vulnerability--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7r2": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "vulnerability--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7r3": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "malware--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7r4": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "malware_types"
+  ],
+  "file--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7r5": [
+    "type",
+    "id"
+  ],
+  "file--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7r6": [
+    "type",
+    "id"
+  ],
+  "file--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7r7": [
+    "type",
+    "id"
+  ],
+  "ipv4-addr--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7r8": [
+    "type",
+    "id",
+    "value"
+  ],
+  "ipv4-addr--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7r9": [
+    "type",
+    "id",
+    "value"
+  ],
+  "ipv4-addr--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7s0": [
+    "type",
+    "id",
+    "value"
+  ],
+  "ipv4-addr--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7s1": [
+    "type",
+    "id",
+    "value"
+  ],
+  "ipv4-addr--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7s2": [
+    "type",
+    "id",
+    "value"
+  ],
+  "indicator--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7s3": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "pattern",
+    "pattern_type",
+    "valid_from"
+  ],
+  "indicator--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7s4": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "pattern",
+    "pattern_type",
+    "valid_from"
+  ],
+  "indicator--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7s5": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "pattern",
+    "pattern_type",
+    "valid_from"
+  ],
+  "indicator--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7s6": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "pattern",
+    "pattern_type",
+    "valid_from"
+  ],
+  "indicator--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7s7": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "pattern",
+    "pattern_type",
+    "valid_from"
+  ],
+  "indicator--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7s8": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "pattern",
+    "pattern_type",
+    "valid_from"
+  ],
+  "indicator--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7s9": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "pattern",
+    "pattern_type",
+    "valid_from"
+  ],
+  "indicator--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7t0": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "pattern",
+    "pattern_type",
+    "valid_from"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7t1": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7t2": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7t3": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7t4": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7t5": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7t6": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7t7": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7t8": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7t9": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7u0": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7u1": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7u2": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7u3": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7u4": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7u5": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7u6": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7u7": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7u8": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7u9": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7v0": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7v1": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7v2": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7v3": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7v4": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7v5": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7v6": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7v7": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7v8": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7v9": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7w0": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7w1": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7w2": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7w3": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7w4": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7w5": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7w6": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7w7": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7w8": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7w9": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7x0": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7x1": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7x2": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7x3": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7x4": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7x5": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ]
+}

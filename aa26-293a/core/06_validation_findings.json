@@ -1,0 +1,187 @@
+{
+  "threat-actor--e3b5c06f-4337-47a9-b579-d67fcdea95ed": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--9d6aebf0-91fb-4fe5-bf09-ab73cdbe923c": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--91955049-9245-4889-a498-ec385919fb95": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--2a969a6f-0299-407a-bc92-cb9f7482b374": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--458ddf08-68a6-481a-94e1-86d0480f7d31": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--5e305886-dc56-49af-bb4f-00d8eb3f2c0c": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--ae8d2018-65a3-47d1-a1ab-59a9d09f1cb1": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--c880e26a-fd88-4861-ace5-fd72f07aa614": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--68eed1cf-fd98-4a46-b567-8fb3ecb416d8": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--0b623ee9-dc93-49db-bb86-c0e53ff35aaf": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--7e75aa6f-7d7a-423a-8c23-bee7a0380e03": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--ccfabf2a-db15-49bb-b71d-db657d1a12a3": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--73d06e45-58ab-47c5-8cc2-1d092298bb28": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--bdccbccd-a932-4a53-b521-01195153d5af": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--98262a89-d890-43f5-89f1-6b112968939e": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--b9b5c486-a92f-49e1-a5a9-2cd3879663a2": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--a44f2317-b6c6-4df3-b764-a1be317edac1": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--222c15c1-c10d-4f86-905a-73017cedede7": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--e478274f-a56a-446c-90fe-89772aec7407": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--beddf7e1-fb40-4f25-b205-8c94f62a2e65": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--04bc6ac5-be57-4b5f-bf51-7b7094d7b6d9": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--43c0988e-ad78-41b2-9402-d86bcf49ed42": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--d975287c-a2f9-4a58-adcf-c6cf83bd6a7d": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--fe9b61fd-4d14-4d5f-b258-513fb0b33929": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--7d2c1863-dd88-4461-bdc0-e8913bc5b768": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--26f8b4d7-8497-452d-b28f-d53c17f72933": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--fe65759c-d95e-4c73-9166-e773630c106d": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--35b0c605-5cfa-4e77-bdca-fe9773559fd8": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--5fe9bd06-6517-4d74-9cc5-ce8e92ec990f": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--cca8e5fe-ef84-4c97-b7da-8476a76555fa": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "vulnerability--37bded3f-4611-41d4-974a-6527ff30e4c2": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "vulnerability--02365479-52e9-4864-83fb-fa647da270e0": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "vulnerability--20797a72-0ae7-4a16-b312-d2d7252a51dd": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "vulnerability--1c61e5e2-2b6c-4cb0-b92c-0fbecac0b3e9": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "vulnerability--2e8cacb3-c6f3-43bd-a34d-64bead7f05d5": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "malware--393c8706-0fd8-46a1-86e3-bfa688199bf3": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "file--e7110d01-ba98-448b-866c-5a449a2ebbf1": null,
+  "file--45ef5779-d21a-4dac-aa77-a5a516228b68": null,
+  "file--88b2bf25-cef1-406f-ba9b-8d794cc216da": null,
+  "ipv4-addr--3f6c71cb-904c-4f43-bb30-5bec9284490b": null,
+  "ipv4-addr--2b527402-11a9-46d7-baec-7c1fdb3d4ecf": null,
+  "ipv4-addr--e36cac6d-4ac8-4945-b05b-cd38e81d8fc5": null,
+  "ipv4-addr--867394f1-139f-4459-b5a6-960fd49744ff": null,
+  "ipv4-addr--24a3f194-0f52-4099-902c-ab39e620ae83": null,
+  "indicator--5ca34650-9dbd-4b63-99b5-9bafefeadad6": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "indicator--88f23348-adbd-473d-9d3a-a6afade2c92d": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "indicator--b8ddad3a-41b9-435e-b8ca-d534f8f8a5e7": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "indicator--e8d4693a-9c51-477d-b458-4554b600f992": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "indicator--120f37c8-7b6e-4924-9b19-c81a4d05ef5a": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "indicator--9f876c75-b142-471e-a59c-8c6106dc1e2c": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "indicator--264039c4-0916-4677-8c10-a82984fbb4d0": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "indicator--494f7a78-36a9-427c-833c-2fde813bd9a3": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "relationship--44cc111c-8947-47e9-9ef6-a5a9e32d9461": null,
+  "relationship--71172f39-5e12-4417-9484-3ed806306061": null,
+  "relationship--4f32b396-c091-4993-a826-e4d337bb312d": null,
+  "relationship--fd35cce5-ab66-4406-8019-ba64c8e0c00f": null,
+  "relationship--70e46818-8193-4207-ad46-6e392f304df0": null,
+  "relationship--57c5ff98-b4cf-473a-862b-d2f8b56791a7": null,
+  "relationship--a41d9ae8-f45d-4baf-af30-945691fcd563": null,
+  "relationship--0dda556a-6e54-4d04-be54-86e75f7af7f0": null,
+  "relationship--10355b6e-8bca-4ba1-8620-a2d3d054ce0f": null,
+  "relationship--91595499-10bd-4c52-93d4-c214f57407db": null,
+  "relationship--637fc1eb-033e-4a8b-936a-512e0456c8a6": null,
+  "relationship--d422af22-09e9-4a4b-83f0-d5b02a518a38": null,
+  "relationship--2c5427b6-ec4f-462c-8550-f4e6ad240dba": null,
+  "relationship--b34605d9-194b-4990-9e85-26a11e7a5699": null,
+  "relationship--383b96bc-dcfb-4eba-b632-44166a177f44": null,
+  "relationship--39e4214f-1243-4b71-8c81-75cf09e66e05": null,
+  "relationship--5028d832-87af-4550-858c-043b62888e3c": null,
+  "relationship--453dca9f-41f0-4b05-b238-170b659d833c": null,
+  "relationship--120293c1-3e35-4969-9862-2b99650da28a": null,
+  "relationship--b8f55a6c-a882-4447-964d-6125c851997a": null,
+  "relationship--b12acdb7-c2b1-4571-902d-e23db8b84b2a": null,
+  "relationship--7e9c1f50-da02-41ce-8f3a-db5d4f5fbe2e": null,
+  "relationship--626acfd2-7640-4323-aac9-bbe19e41d090": null,
+  "relationship--e9f59910-e116-4025-9261-eb249c4202d1": null,
+  "relationship--73261729-6b40-4903-9d68-7e9537752e3b": null,
+  "relationship--2c6bc8d8-4d44-4dcc-a795-7358b672964d": null,
+  "relationship--8ca1b315-60a0-484e-a08d-6184f1d03234": null,
+  "relationship--6dc92b4f-ee6b-4f86-8eec-1debdfd5dafe": null,
+  "relationship--25204e14-1acb-46ec-a5a2-83a0c52e0ebb": null,
+  "relationship--38d3850e-9bf2-4182-a3c8-0fa5e324ccd3": null,
+  "relationship--fd0e8c6b-1d61-43c5-a0b9-08504322b710": null,
+  "relationship--1ac5804b-b59e-4e78-8635-c4928d4efdaa": null,
+  "relationship--be2b4be1-9796-45ec-889a-943e594d575f": null,
+  "relationship--f192cc7e-5c0d-4735-8e94-073c28ee0260": null,
+  "relationship--a11101d9-913b-41a7-b61b-cf777bc306bd": null,
+  "relationship--b9a4c9f3-bf5a-48fb-a4e9-453daab5e33e": null,
+  "relationship--31a8b732-1106-44d9-bac9-3d36a90a99e4": null,
+  "relationship--70f6413e-4195-4a84-8f6f-e0081229af06": null,
+  "relationship--3d289acd-3a83-49b5-a7c9-cf2e6c42685a": null,
+  "relationship--4cb736f0-c90f-4e77-b7a1-b085d22f4495": null,
+  "relationship--0026d26d-4a0b-47c7-b764-dc3aa35e3b7f": null,
+  "relationship--132112c6-829d-43a3-af57-747390d62b17": null,
+  "relationship--2340d7c4-62ed-4575-b369-34c82e459852": null,
+  "relationship--5ed4176a-8a07-474c-bc7c-6db952828131": null,
+  "relationship--5c3bdec6-9b9e-489f-8f56-4d21e6c8965b": null
+}

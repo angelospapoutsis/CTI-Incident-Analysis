@@ -1,0 +1,1557 @@
+{
+  "name": "PHARMACEUTICAL_RD_AND_CLINICAL_TRIAL_SECURITY TTP Mapping",
+  "versions": {
+    "attack": "19",
+    "navigator": "5.2.0",
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "Mapping of SafePay ransomware group's techniques as described in Joint Cybersecurity Advisory AA26-293A.",
+  "techniques": [
+    {
+      "techniqueID": "T1071",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "",
+      "comment": "Parent of T1071.002, added so the sub-technique is visible.\nSupporting sentence(s):\nBefore encryption the actors compress and stage data with 7-Zip, WinRAR and Rclone, and exfiltrate it with WinSCP, Rclone, FileZilla, OneDrive and b2.exe, the Backblaze B2 command-line tool.",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_quote",
+          "value": "Before encryption the actors compress and stage data with 7-Zip, WinRAR and Rclone, and exfiltrate it with WinSCP, Rclone, FileZilla, OneDrive and b2.exe, the Backblaze B2 command-line tool."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--43c0988e-ad78-41b2-9402-d86bcf49ed42"
+        },
+        {
+          "name": "derived_from",
+          "value": "parent of T1071.002, not mapped independently"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1071.002",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Before encryption the actors compress and stage data with 7-Zip, WinRAR and Rclone, and exfiltrate it with WinSCP, Rclone, FileZilla, OneDrive and b2.exe, the Backblaze B2 command-line tool.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S11"
+        },
+        {
+          "name": "source_quote",
+          "value": "Before encryption the actors compress and stage data with 7-Zip, WinRAR and Rclone, and exfiltrate it with WinSCP, Rclone, FileZilla, OneDrive and b2.exe, the Backblaze B2 command-line tool."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--43c0988e-ad78-41b2-9402-d86bcf49ed42"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The sentence explicitly mentions Rclone and WinSCP, which are file transfer protocols, and describes their use for exfiltration, aligning with the technique's definition."
+        },
+        {
+          "name": "evidence_level",
+          "value": "sub-technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1219",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "",
+      "comment": "Parent of T1219.002, added so the sub-technique is visible.\nSupporting sentence(s):\nLateral movement uses Remote Desktop Protocol, PsExec, WinRM and remote monitoring and management software, and the remote-access tools ScreenConnect, AnyDesk and TeamViewer are installed for persistence and to transfer tooling.",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_quote",
+          "value": "Lateral movement uses Remote Desktop Protocol, PsExec, WinRM and remote monitoring and management software, and the remote-access tools ScreenConnect, AnyDesk and TeamViewer are installed for persistence and to transfer tooling."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--e478274f-a56a-446c-90fe-89772aec7407"
+        },
+        {
+          "name": "derived_from",
+          "value": "parent of T1219.002, not mapped independently"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1219.002",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Lateral movement uses Remote Desktop Protocol, PsExec, WinRM and remote monitoring and management software, and the remote-access tools ScreenConnect, AnyDesk and TeamViewer are installed for persistence and to transfer tooling.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S10"
+        },
+        {
+          "name": "source_quote",
+          "value": "Lateral movement uses Remote Desktop Protocol, PsExec, WinRM and remote monitoring and management software, and the remote-access tools ScreenConnect, AnyDesk and TeamViewer are installed for persistence and to transfer tooling."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--e478274f-a56a-446c-90fe-89772aec7407"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The sentence explicitly mentions the use of remote monitoring and management software such as ScreenConnect, AnyDesk, and TeamViewer, which aligns with the definition of T1219.002 - Remote Desktop Software."
+        },
+        {
+          "name": "evidence_level",
+          "value": "sub-technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1685",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"They escalate privileges through a User Account Control bypass and access-token impersonation, disable security software, change user passwords so that legitimate logins fail, and hide their code with software packing.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S8"
+        },
+        {
+          "name": "source_quote",
+          "value": "They escalate privileges through a User Account Control bypass and access-token impersonation, disable security software, change user passwords so that legitimate logins fail, and hide their code with software packing."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--bdccbccd-a932-4a53-b521-01195153d5af"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The sentence explicitly states that the adversary disables security software, which aligns with the definition of T1685 - Disable or Modify Tools."
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1018",
+      "tactic": "discovery",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: medium\nSupporting sentence(s):\n\"Credentials are dumped with Mimikatz and a dcsync.exe tool, and NetExec is used to enumerate systems and validate credentials.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S9"
+        },
+        {
+          "name": "source_quote",
+          "value": "Credentials are dumped with Mimikatz and a dcsync.exe tool, and NetExec is used to enumerate systems and validate credentials."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--222c15c1-c10d-4f86-905a-73017cedede7"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The sentence describes the use of NetExec to enumerate systems, which aligns with the definition of T1018 Remote System Discovery."
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1059",
+      "tactic": "execution",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"They run commands on remote hosts with PsExec and Windows Remote Management, use PowerShell and the Windows command shell, and enumerate network shares with the ShareFinder.ps1 PowerShell script and SharpShares.exe.\"",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S7"
+        },
+        {
+          "name": "source_quote",
+          "value": "They run commands on remote hosts with PsExec and Windows Remote Management, use PowerShell and the Windows command shell, and enumerate network shares with the ShareFinder.ps1 PowerShell script and SharpShares.exe."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--0b623ee9-dc93-49db-bb86-c0e53ff35aaf"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The sentence explicitly mentions the use of PowerShell and the Windows command shell, which aligns with the technique's definition of using command and scripting interpreters to execute commands."
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1059.001",
+      "tactic": "execution",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: medium\nSupporting sentence(s):\n\"They run commands on remote hosts with PsExec and Windows Remote Management, use PowerShell and the Windows command shell, and enumerate network shares with the ShareFinder.ps1 PowerShell script and SharpShares.exe.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S7"
+        },
+        {
+          "name": "source_quote",
+          "value": "They run commands on remote hosts with PsExec and Windows Remote Management, use PowerShell and the Windows command shell, and enumerate network shares with the ShareFinder.ps1 PowerShell script and SharpShares.exe."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--0b623ee9-dc93-49db-bb86-c0e53ff35aaf"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The sentence explicitly mentions the use of PowerShell, which aligns with the technique T1059.001 - PowerShell. The description of the technique includes the use of PowerShell for running commands, which is directly supported by the evidence provided."
+        },
+        {
+          "name": "evidence_level",
+          "value": "sub-technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1059.003",
+      "tactic": "execution",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"They run commands on remote hosts with PsExec and Windows Remote Management, use PowerShell and the Windows command shell, and enumerate network shares with the ShareFinder.ps1 PowerShell script and SharpShares.exe.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S7"
+        },
+        {
+          "name": "source_quote",
+          "value": "They run commands on remote hosts with PsExec and Windows Remote Management, use PowerShell and the Windows command shell, and enumerate network shares with the ShareFinder.ps1 PowerShell script and SharpShares.exe."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--68eed1cf-fd98-4a46-b567-8fb3ecb416d8"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The sentence mentions the use of the Windows command shell, which is the focus of the technique T1059.003. However, it does not specifically distinguish this sub-technique from its siblings, as it does not provide details that would differentiate it from other command shell techniques."
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1048",
+      "tactic": "exfiltration",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: medium\nSupporting sentence(s):\n\"Before encryption the actors compress and stage data with 7-Zip, WinRAR and Rclone, and exfiltrate it with WinSCP, Rclone, FileZilla, OneDrive and b2.exe, the Backblaze B2 command-line tool.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S11"
+        },
+        {
+          "name": "source_quote",
+          "value": "Before encryption the actors compress and stage data with 7-Zip, WinRAR and Rclone, and exfiltrate it with WinSCP, Rclone, FileZilla, OneDrive and b2.exe, the Backblaze B2 command-line tool."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--43c0988e-ad78-41b2-9402-d86bcf49ed42"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The sentence describes the use of multiple tools to exfiltrate data, which aligns with the technique of exfiltration over alternative protocols. The tools mentioned (WinSCP, Rclone, FileZilla, OneDrive, and b2.exe) are commonly used for data transfer over various protocols, fitting the definition of"
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1567",
+      "tactic": "exfiltration",
+      "score": 100,
+      "color": "",
+      "comment": "Parent of T1567.002, added so the sub-technique is visible.\nSupporting sentence(s):\nBefore encryption the actors compress and stage data with 7-Zip, WinRAR and Rclone, and exfiltrate it with WinSCP, Rclone, FileZilla, OneDrive and b2.exe, the Backblaze B2 command-line tool.",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_quote",
+          "value": "Before encryption the actors compress and stage data with 7-Zip, WinRAR and Rclone, and exfiltrate it with WinSCP, Rclone, FileZilla, OneDrive and b2.exe, the Backblaze B2 command-line tool."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--43c0988e-ad78-41b2-9402-d86bcf49ed42"
+        },
+        {
+          "name": "derived_from",
+          "value": "parent of T1567.002, not mapped independently"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1567.002",
+      "tactic": "exfiltration",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Before encryption the actors compress and stage data with 7-Zip, WinRAR and Rclone, and exfiltrate it with WinSCP, Rclone, FileZilla, OneDrive and b2.exe, the Backblaze B2 command-line tool.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S11"
+        },
+        {
+          "name": "source_quote",
+          "value": "Before encryption the actors compress and stage data with 7-Zip, WinRAR and Rclone, and exfiltrate it with WinSCP, Rclone, FileZilla, OneDrive and b2.exe, the Backblaze B2 command-line tool."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--43c0988e-ad78-41b2-9402-d86bcf49ed42"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The sentence explicitly mentions OneDrive, which is a cloud storage service, and Rclone, which can be used to interact with cloud storage services, supporting the technique T1567.002 - Exfiltration to Cloud Storage."
+        },
+        {
+          "name": "evidence_level",
+          "value": "sub-technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1486",
+      "tactic": "impact",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"SafePay encrypts files with a hybrid scheme that combines the ChaCha20 stream cipher with RSA, chooses full or partial encryption by file type and size, and appends the extension .SafePay.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S15"
+        },
+        {
+          "name": "source_quote",
+          "value": "SafePay encrypts files with a hybrid scheme that combines the ChaCha20 stream cipher with RSA, chooses full or partial encryption by file type and size, and appends the extension .SafePay."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--d975287c-a2f9-4a58-adcf-c6cf83bd6a7d"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The sentence describes the adversary encrypting files, which matches the technique's definition of encrypting data to interrupt availability."
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1490",
+      "tactic": "impact",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Before encrypting, the actors stop the Volume Shadow Copy Service and reset network-attached storage that holds backups to factory settings.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S16"
+        },
+        {
+          "name": "source_quote",
+          "value": "Before encrypting, the actors stop the Volume Shadow Copy Service and reset network-attached storage that holds backups to factory settings."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--26f8b4d7-8497-452d-b28f-d53c17f72933"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The observed behaviour of stopping the Volume Shadow Copy Service aligns with the technique's definition of inhibiting system recovery by disabling services designed to aid in system recovery. The sentence explicitly mentions stopping the Volume Shadow Copy Service, which directly supports the techn"
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1657",
+      "tactic": "impact",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"A ransom note on the desktop or in the root directory points the victim to a chat portal on a Tor .onion site; the group demands payment in cryptocurrency, makes pressure phone calls, and publishes stolen data on its leak site when a victim does not pay.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S17"
+        },
+        {
+          "name": "source_quote",
+          "value": "A ransom note on the desktop or in the root directory points the victim to a chat portal on a Tor .onion site; the group demands payment in cryptocurrency, makes pressure phone calls, and publishes stolen data on its leak site when a victim does not pay."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--5fe9bd06-6517-4d74-9cc5-ce8e92ec990f"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The observed behaviour of demanding payment in cryptocurrency and making pressure phone calls aligns with the ATT&CK technique T1657 - Financial Theft, which includes extortion methods. The cited sentence explicitly describes the adversary demanding payment in cryptocurrency and making pressure phon"
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1078",
+      "tactic": "initial-access",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"SafePay actors gain initial access with exposed or brute-forced credentials, phished accounts and VPN access, often connecting from IP addresses of the Mullvad VPN service.\"",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S4"
+        },
+        {
+          "name": "source_quote",
+          "value": "SafePay actors gain initial access with exposed or brute-forced credentials, phished accounts and VPN access, often connecting from IP addresses of the Mullvad VPN service."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--9d6aebf0-91fb-4fe5-bf09-ab73cdbe923c"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The sentence describes the use of exposed or brute-forced credentials for initial access, which aligns with the definition of T1078 - Valid Accounts."
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1078.002",
+      "tactic": "initial-access",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"SafePay actors gain initial access with exposed or brute-forced credentials, phished accounts and VPN access, often connecting from IP addresses of the Mullvad VPN service.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S4"
+        },
+        {
+          "name": "source_quote",
+          "value": "SafePay actors gain initial access with exposed or brute-forced credentials, phished accounts and VPN access, often connecting from IP addresses of the Mullvad VPN service."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--9d6aebf0-91fb-4fe5-bf09-ab73cdbe923c"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The sentence describes the use of exposed or brute-forced credentials for initial access, which aligns with the technique T1078.002 - Domain Accounts. However, it does not specify that the credentials are domain accounts, so it does not support the sub-technique level."
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1078.003",
+      "tactic": "initial-access",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: medium\nSupporting sentence(s):\n\"Inside the network the actors take administrative rights on existing accounts or create new accounts, and rely on built-in administration tools in a living-off-the-land style.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S6"
+        },
+        {
+          "name": "source_quote",
+          "value": "Inside the network the actors take administrative rights on existing accounts or create new accounts, and rely on built-in administration tools in a living-off-the-land style."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--5e305886-dc56-49af-bb4f-00d8eb3f2c0c"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The sentence describes taking administrative rights on existing accounts, which aligns with the technique of abusing local accounts for privilege escalation or persistence."
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1190",
+      "tactic": "initial-access",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"They exploit known vulnerabilities in edge devices and other internet-exposed systems, partly through automated scripts: CVE-2020-3259 (exposure of sensitive information), CVE-2023-20269 (authentication bypass through an alternate path), CVE-2023-27532 (missing authentication for a critical function), CVE-2024-40711 (deserialization of untrusted data) and CVE-2024-40766 (improper access control).\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "They exploit known vulnerabilities in edge devices and other internet-exposed systems, partly through automated scripts: CVE-2020-3259 (exposure of sensitive information), CVE-2023-20269 (authentication bypass through an alternate path), CVE-2023-27532 (missing authentication for a critical function), CVE-2024-40711 (deserialization of untrusted data) and CVE-2024-40766 (improper access control)."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--458ddf08-68a6-481a-94e1-86d0480f7d31"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The sentence describes exploitation of known vulnerabilities in internet-exposed systems, which aligns with the technique's definition of exploiting weaknesses in Internet-facing hosts or systems."
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1566",
+      "tactic": "initial-access",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"SafePay actors gain initial access with exposed or brute-forced credentials, phished accounts and VPN access, often connecting from IP addresses of the Mullvad VPN service.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S4"
+        },
+        {
+          "name": "source_quote",
+          "value": "SafePay actors gain initial access with exposed or brute-forced credentials, phished accounts and VPN access, often connecting from IP addresses of the Mullvad VPN service."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--91955049-9245-4889-a498-ec385919fb95"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The sentence explicitly mentions phished accounts as a method of gaining initial access, which aligns with the definition of the T1566 - Phishing technique."
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1021",
+      "tactic": "lateral-movement",
+      "score": 66,
+      "color": "",
+      "comment": "Parent of T1021.001, added so the sub-technique is visible.\nSupporting sentence(s):\nLateral movement uses Remote Desktop Protocol, PsExec, WinRM and remote monitoring and management software, and the remote-access tools ScreenConnect, AnyDesk and TeamViewer are installed for persistence and to transfer tooling.",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_quote",
+          "value": "Lateral movement uses Remote Desktop Protocol, PsExec, WinRM and remote monitoring and management software, and the remote-access tools ScreenConnect, AnyDesk and TeamViewer are installed for persistence and to transfer tooling."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--e478274f-a56a-446c-90fe-89772aec7407"
+        },
+        {
+          "name": "derived_from",
+          "value": "parent of T1021.001, not mapped independently"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1021.001",
+      "tactic": "lateral-movement",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Lateral movement uses Remote Desktop Protocol, PsExec, WinRM and remote monitoring and management software, and the remote-access tools ScreenConnect, AnyDesk and TeamViewer are installed for persistence and to transfer tooling.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S10"
+        },
+        {
+          "name": "source_quote",
+          "value": "Lateral movement uses Remote Desktop Protocol, PsExec, WinRM and remote monitoring and management software, and the remote-access tools ScreenConnect, AnyDesk and TeamViewer are installed for persistence and to transfer tooling."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--e478274f-a56a-446c-90fe-89772aec7407"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The sentence explicitly mentions the use of Remote Desktop Protocol (RDP) for lateral movement, which aligns with the technique's definition."
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1021.006",
+      "tactic": "lateral-movement",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"They run commands on remote hosts with PsExec and Windows Remote Management, use PowerShell and the Windows command shell, and enumerate network shares with the ShareFinder.ps1 PowerShell script and SharpShares.exe.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S7"
+        },
+        {
+          "name": "source_quote",
+          "value": "They run commands on remote hosts with PsExec and Windows Remote Management, use PowerShell and the Windows command shell, and enumerate network shares with the ShareFinder.ps1 PowerShell script and SharpShares.exe."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--68eed1cf-fd98-4a46-b567-8fb3ecb416d8"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The sentence explicitly mentions the use of Windows Remote Management, which is the specific sub-technique T1021.006."
+        },
+        {
+          "name": "evidence_level",
+          "value": "sub-technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1210",
+      "tactic": "lateral-movement",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: medium\nSupporting sentence(s):\n\"They exploit known vulnerabilities in edge devices and other internet-exposed systems, partly through automated scripts: CVE-2020-3259 (exposure of sensitive information), CVE-2023-20269 (authentication bypass through an alternate path), CVE-2023-27532 (missing authentication for a critical function), CVE-2024-40711 (deserialization of untrusted data) and CVE-2024-40766 (improper access control).\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "They exploit known vulnerabilities in edge devices and other internet-exposed systems, partly through automated scripts: CVE-2020-3259 (exposure of sensitive information), CVE-2023-20269 (authentication bypass through an alternate path), CVE-2023-27532 (missing authentication for a critical function), CVE-2024-40711 (deserialization of untrusted data) and CVE-2024-40766 (improper access control)."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--2a969a6f-0299-407a-bc92-cb9f7482b374"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The sentence describes exploitation of remote services, which is the core of the technique."
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1078",
+      "tactic": "persistence",
+      "score": 66,
+      "color": "",
+      "comment": "Parent of T1078.003, added so the sub-technique is visible.\nSupporting sentence(s):\nInside the network the actors take administrative rights on existing accounts or create new accounts, and rely on built-in administration tools in a living-off-the-land style.",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_quote",
+          "value": "Inside the network the actors take administrative rights on existing accounts or create new accounts, and rely on built-in administration tools in a living-off-the-land style."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--5e305886-dc56-49af-bb4f-00d8eb3f2c0c"
+        },
+        {
+          "name": "derived_from",
+          "value": "parent of T1078.003, not mapped independently"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1078.003",
+      "tactic": "persistence",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: medium\nSupporting sentence(s):\n\"Inside the network the actors take administrative rights on existing accounts or create new accounts, and rely on built-in administration tools in a living-off-the-land style.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S6"
+        },
+        {
+          "name": "source_quote",
+          "value": "Inside the network the actors take administrative rights on existing accounts or create new accounts, and rely on built-in administration tools in a living-off-the-land style."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--5e305886-dc56-49af-bb4f-00d8eb3f2c0c"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The sentence describes taking administrative rights on existing accounts, which aligns with the technique of abusing local accounts for privilege escalation or persistence."
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1078",
+      "tactic": "privilege-escalation",
+      "score": 66,
+      "color": "",
+      "comment": "Parent of T1078.003, added so the sub-technique is visible.\nSupporting sentence(s):\nInside the network the actors take administrative rights on existing accounts or create new accounts, and rely on built-in administration tools in a living-off-the-land style.",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_quote",
+          "value": "Inside the network the actors take administrative rights on existing accounts or create new accounts, and rely on built-in administration tools in a living-off-the-land style."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--5e305886-dc56-49af-bb4f-00d8eb3f2c0c"
+        },
+        {
+          "name": "derived_from",
+          "value": "parent of T1078.003, not mapped independently"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1078.003",
+      "tactic": "privilege-escalation",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: medium\nSupporting sentence(s):\n\"Inside the network the actors take administrative rights on existing accounts or create new accounts, and rely on built-in administration tools in a living-off-the-land style.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S6"
+        },
+        {
+          "name": "source_quote",
+          "value": "Inside the network the actors take administrative rights on existing accounts or create new accounts, and rely on built-in administration tools in a living-off-the-land style."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--5e305886-dc56-49af-bb4f-00d8eb3f2c0c"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The sentence describes taking administrative rights on existing accounts, which aligns with the technique of abusing local accounts for privilege escalation or persistence."
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1134",
+      "tactic": "privilege-escalation",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"They escalate privileges through a User Account Control bypass and access-token impersonation, disable security software, change user passwords so that legitimate logins fail, and hide their code with software packing.\"",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S8"
+        },
+        {
+          "name": "source_quote",
+          "value": "They escalate privileges through a User Account Control bypass and access-token impersonation, disable security software, change user passwords so that legitimate logins fail, and hide their code with software packing."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--73d06e45-58ab-47c5-8cc2-1d092298bb28"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The sentence explicitly mentions access-token impersonation, which is a form of access token manipulation."
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1134.001",
+      "tactic": "privilege-escalation",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: medium\nSupporting sentence(s):\n\"They escalate privileges through a User Account Control bypass and access-token impersonation, disable security software, change user passwords so that legitimate logins fail, and hide their code with software packing.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S8"
+        },
+        {
+          "name": "source_quote",
+          "value": "They escalate privileges through a User Account Control bypass and access-token impersonation, disable security software, change user passwords so that legitimate logins fail, and hide their code with software packing."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--73d06e45-58ab-47c5-8cc2-1d092298bb28"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The sentence mentions access-token impersonation, which is the core behaviour of T1134.001."
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1590",
+      "tactic": "reconnaissance",
+      "score": 66,
+      "color": "",
+      "comment": "Parent of T1590.005, added so the sub-technique is visible.\nSupporting sentence(s):\nThe IP addresses 5.255.11.134 and 37.10.71.188 were used for exfiltration, 167.235.225.149 hosted client login panels, and 77.37.49.40 was seen in victim intrusions.",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_quote",
+          "value": "The IP addresses 5.255.11.134 and 37.10.71.188 were used for exfiltration, 167.235.225.149 hosted client login panels, and 77.37.49.40 was seen in victim intrusions."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--2a969a6f-0299-407a-bc92-cb9f7482b374"
+        },
+        {
+          "name": "derived_from",
+          "value": "parent of T1590.005, not mapped independently"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1590.005",
+      "tactic": "reconnaissance",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: medium\nSupporting sentence(s):\n\"The IP addresses 5.255.11.134 and 37.10.71.188 were used for exfiltration, 167.235.225.149 hosted client login panels, and 77.37.49.40 was seen in victim intrusions.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S12"
+        },
+        {
+          "name": "source_quote",
+          "value": "The IP addresses 5.255.11.134 and 37.10.71.188 were used for exfiltration, 167.235.225.149 hosted client login panels, and 77.37.49.40 was seen in victim intrusions."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--2a969a6f-0299-407a-bc92-cb9f7482b374"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The sentence describes the use of specific IP addresses, which aligns with the technique of gathering IP addresses for targeting purposes."
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1584",
+      "tactic": "resource-development",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: medium\nSupporting sentence(s):\n\"The IP addresses 5.255.11.134 and 37.10.71.188 were used for exfiltration, 167.235.225.149 hosted client login panels, and 77.37.49.40 was seen in victim intrusions.\"",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S12"
+        },
+        {
+          "name": "source_quote",
+          "value": "The IP addresses 5.255.11.134 and 37.10.71.188 were used for exfiltration, 167.235.225.149 hosted client login panels, and 77.37.49.40 was seen in victim intrusions."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--2a969a6f-0299-407a-bc92-cb9f7482b374"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The sentence describes the use of IP addresses for malicious purposes, which aligns with the technique of compromising infrastructure for adversarial activities."
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1587",
+      "tactic": "resource-development",
+      "score": 66,
+      "color": "",
+      "comment": "Parent of T1587.004, added so the sub-technique is visible.\nSupporting sentence(s):\nThey exploit known vulnerabilities in edge devices and other internet-exposed systems, partly through automated scripts: CVE-2020-3259 (exposure of sensitive information), CVE-2023-20269 (authentication bypass through an alternate path), CVE-2023-27532 (missing authentication for a critical function), CVE-2024-40711 (deserialization of untrusted data) and CVE-2024-40766 (improper access control).",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_quote",
+          "value": "They exploit known vulnerabilities in edge devices and other internet-exposed systems, partly through automated scripts: CVE-2020-3259 (exposure of sensitive information), CVE-2023-20269 (authentication bypass through an alternate path), CVE-2023-27532 (missing authentication for a critical function), CVE-2024-40711 (deserialization of untrusted data) and CVE-2024-40766 (improper access control)."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--2a969a6f-0299-407a-bc92-cb9f7482b374"
+        },
+        {
+          "name": "derived_from",
+          "value": "parent of T1587.004, not mapped independently"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1587.004",
+      "tactic": "resource-development",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: medium\nSupporting sentence(s):\n\"They exploit known vulnerabilities in edge devices and other internet-exposed systems, partly through automated scripts: CVE-2020-3259 (exposure of sensitive information), CVE-2023-20269 (authentication bypass through an alternate path), CVE-2023-27532 (missing authentication for a critical function), CVE-2024-40711 (deserialization of untrusted data) and CVE-2024-40766 (improper access control).\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "They exploit known vulnerabilities in edge devices and other internet-exposed systems, partly through automated scripts: CVE-2020-3259 (exposure of sensitive information), CVE-2023-20269 (authentication bypass through an alternate path), CVE-2023-27532 (missing authentication for a critical function), CVE-2024-40711 (deserialization of untrusted data) and CVE-2024-40766 (improper access control)."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--2a969a6f-0299-407a-bc92-cb9f7482b374"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The sentence explicitly mentions the exploitation of known vulnerabilities (CVEs), which aligns with the sub-technique T1587.004 - Exploits, as it describes the use of exploits to gain access."
+        },
+        {
+          "name": "evidence_level",
+          "value": "sub-technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1588",
+      "tactic": "resource-development",
+      "score": 66,
+      "color": "",
+      "comment": "Parent of T1588.006, added so the sub-technique is visible.\nSupporting sentence(s):\nThey exploit known vulnerabilities in edge devices and other internet-exposed systems, partly through automated scripts: CVE-2020-3259 (exposure of sensitive information), CVE-2023-20269 (authentication bypass through an alternate path), CVE-2023-27532 (missing authentication for a critical function), CVE-2024-40711 (deserialization of untrusted data) and CVE-2024-40766 (improper access control).",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_quote",
+          "value": "They exploit known vulnerabilities in edge devices and other internet-exposed systems, partly through automated scripts: CVE-2020-3259 (exposure of sensitive information), CVE-2023-20269 (authentication bypass through an alternate path), CVE-2023-27532 (missing authentication for a critical function), CVE-2024-40711 (deserialization of untrusted data) and CVE-2024-40766 (improper access control)."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--2a969a6f-0299-407a-bc92-cb9f7482b374"
+        },
+        {
+          "name": "derived_from",
+          "value": "parent of T1588.006, not mapped independently"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1588.006",
+      "tactic": "resource-development",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: medium\nSupporting sentence(s):\n\"They exploit known vulnerabilities in edge devices and other internet-exposed systems, partly through automated scripts: CVE-2020-3259 (exposure of sensitive information), CVE-2023-20269 (authentication bypass through an alternate path), CVE-2023-27532 (missing authentication for a critical function), CVE-2024-40711 (deserialization of untrusted data) and CVE-2024-40766 (improper access control).\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "They exploit known vulnerabilities in edge devices and other internet-exposed systems, partly through automated scripts: CVE-2020-3259 (exposure of sensitive information), CVE-2023-20269 (authentication bypass through an alternate path), CVE-2023-27532 (missing authentication for a critical function), CVE-2024-40711 (deserialization of untrusted data) and CVE-2024-40766 (improper access control)."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--2a969a6f-0299-407a-bc92-cb9f7482b374"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The sentence explicitly mentions the exploitation of known vulnerabilities, which aligns with the technique T1588.006. The specific CVEs listed provide evidence of the adversary's actions in exploiting vulnerabilities, supporting the technique at the sub-technique level."
+        },
+        {
+          "name": "evidence_level",
+          "value": "sub-technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1027",
+      "tactic": "stealth",
+      "score": 66,
+      "color": "",
+      "comment": "Parent of T1027.002, added so the sub-technique is visible.\nSupporting sentence(s):\nThey escalate privileges through a User Account Control bypass and access-token impersonation, disable security software, change user passwords so that legitimate logins fail, and hide their code with software packing.",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_quote",
+          "value": "They escalate privileges through a User Account Control bypass and access-token impersonation, disable security software, change user passwords so that legitimate logins fail, and hide their code with software packing."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--b9b5c486-a92f-49e1-a5a9-2cd3879663a2"
+        },
+        {
+          "name": "derived_from",
+          "value": "parent of T1027.002, not mapped independently"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1027.002",
+      "tactic": "stealth",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"They escalate privileges through a User Account Control bypass and access-token impersonation, disable security software, change user passwords so that legitimate logins fail, and hide their code with software packing.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S8"
+        },
+        {
+          "name": "source_quote",
+          "value": "They escalate privileges through a User Account Control bypass and access-token impersonation, disable security software, change user passwords so that legitimate logins fail, and hide their code with software packing."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--b9b5c486-a92f-49e1-a5a9-2cd3879663a2"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The sentence explicitly mentions hiding code with software packing, which matches the technique definition."
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1027.015",
+      "tactic": "stealth",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: medium\nSupporting sentence(s):\n\"Before encryption the actors compress and stage data with 7-Zip, WinRAR and Rclone, and exfiltrate it with WinSCP, Rclone, FileZilla, OneDrive and b2.exe, the Backblaze B2 command-line tool.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S11"
+        },
+        {
+          "name": "source_quote",
+          "value": "Before encryption the actors compress and stage data with 7-Zip, WinRAR and Rclone, and exfiltrate it with WinSCP, Rclone, FileZilla, OneDrive and b2.exe, the Backblaze B2 command-line tool."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--04bc6ac5-be57-4b5f-bf51-7b7094d7b6d9"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The sentence explicitly mentions the use of 7-Zip and WinRAR, which are compression tools, and Rclone, which can be used for compression and staging data. This aligns with the definition of T1027.015 - Compression, which includes the use of compression tools like 7z and RAR."
+        },
+        {
+          "name": "evidence_level",
+          "value": "sub-technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1070",
+      "tactic": "stealth",
+      "score": 66,
+      "color": "",
+      "comment": "Parent of T1070.004, added so the sub-technique is visible.\nSupporting sentence(s):\nAfter encryption the ransomware may delete itself.",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_quote",
+          "value": "After encryption the ransomware may delete itself."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--cca8e5fe-ef84-4c97-b7da-8476a76555fa"
+        },
+        {
+          "name": "derived_from",
+          "value": "parent of T1070.004, not mapped independently"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1070.004",
+      "tactic": "stealth",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: medium\nSupporting sentence(s):\n\"After encryption the ransomware may delete itself.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S18"
+        },
+        {
+          "name": "source_quote",
+          "value": "After encryption the ransomware may delete itself."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--cca8e5fe-ef84-4c97-b7da-8476a76555fa"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The sentence describes the deletion of the ransomware binary, which is a specific instance of file deletion."
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1078",
+      "tactic": "stealth",
+      "score": 66,
+      "color": "",
+      "comment": "Parent of T1078.002, added so the sub-technique is visible.\nSupporting sentence(s):\nInside the network the actors take administrative rights on existing accounts or create new accounts, and rely on built-in administration tools in a living-off-the-land style.",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_quote",
+          "value": "Inside the network the actors take administrative rights on existing accounts or create new accounts, and rely on built-in administration tools in a living-off-the-land style."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--5e305886-dc56-49af-bb4f-00d8eb3f2c0c"
+        },
+        {
+          "name": "derived_from",
+          "value": "parent of T1078.002, not mapped independently"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1078.002",
+      "tactic": "stealth",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: medium\nSupporting sentence(s):\n\"Inside the network the actors take administrative rights on existing accounts or create new accounts, and rely on built-in administration tools in a living-off-the-land style.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S6"
+        },
+        {
+          "name": "source_quote",
+          "value": "Inside the network the actors take administrative rights on existing accounts or create new accounts, and rely on built-in administration tools in a living-off-the-land style."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--5e305886-dc56-49af-bb4f-00d8eb3f2c0c"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The sentence describes taking administrative rights on existing accounts, which aligns with the technique of abusing domain accounts for privilege escalation."
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1078.003",
+      "tactic": "stealth",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Inside the network the actors take administrative rights on existing accounts or create new accounts, and rely on built-in administration tools in a living-off-the-land style.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S6"
+        },
+        {
+          "name": "source_quote",
+          "value": "Inside the network the actors take administrative rights on existing accounts or create new accounts, and rely on built-in administration tools in a living-off-the-land style."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--5e305886-dc56-49af-bb4f-00d8eb3f2c0c"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The sentence describes taking administrative rights on existing accounts, which aligns with the technique of abusing local accounts for privilege escalation or persistence."
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1679",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"SafePay encrypts files with a hybrid scheme that combines the ChaCha20 stream cipher with RSA, chooses full or partial encryption by file type and size, and appends the extension .SafePay.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S15"
+        },
+        {
+          "name": "source_quote",
+          "value": "SafePay encrypts files with a hybrid scheme that combines the ChaCha20 stream cipher with RSA, chooses full or partial encryption by file type and size, and appends the extension .SafePay."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--fe9b61fd-4d14-4d5f-b258-513fb0b33929"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The sentence describes the adversary choosing full or partial encryption based on file type and size, which aligns with the definition of T1679 - Selective Exclusion."
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    }
+  ],
+  "gradient": {
+    "colors": [
+      "#ff6666",
+      "#ffe766",
+      "#8ec843"
+    ],
+    "minValue": 0,
+    "maxValue": 100
+  },
+  "legendItems": [
+    {
+      "label": "High confidence",
+      "color": "#8ec843"
+    },
+    {
+      "label": "Medium confidence",
+      "color": "#ffe766"
+    },
+    {
+      "label": "Low confidence",
+      "color": "#ff6666"
+    }
+  ],
+  "layout": {
+    "layout": "side",
+    "showID": true,
+    "showName": true,
+    "expandedSubtechniques": "annotated"
+  },
+  "selectTechniquesAcrossTactics": true,
+  "selectSubtechniquesWithParent": false
+}
