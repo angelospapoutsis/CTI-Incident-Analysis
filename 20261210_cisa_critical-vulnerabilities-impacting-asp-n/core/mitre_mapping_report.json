@@ -1,0 +1,3457 @@
+{
+  "domain": "PHARMACEUTICAL_RD_AND_CLINICAL_TRIAL_SECURITY",
+  "cti_bundle": "validated_CTI_with_valid_ids.json",
+  "attack_catalogue": "attack_data\\enterprise-attack.json",
+  "attack_version": "19",
+  "attack_patterns_in_bundle": 14,
+  "proposed": 104,
+  "accepted": 0,
+  "rejected": 104,
+  "refuted": 0,
+  "parents_added_for_rule_7": [],
+  "layer_fields_backfilled": [],
+  "accepted_techniques": [],
+  "rejected_techniques": [
+    {
+      "entry": {
+        "techniqueID": "T1565.002",
+        "tactic": "impact",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may alter data en route to storage or other systems in order to manipulate external outcomes or hide activity, thus threatening the integrity of the data.\" (S5)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S5"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may alter data en route to storage or other systems in order to manipulate external outcomes or hide activity, thus threatening the integrity of the data."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP1"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP1' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1565.003",
+        "tactic": "impact",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"By manipulating runtime data, adversaries may attempt to affect a business process, organizational understanding, and decision making.\" (S6)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S6"
+          },
+          {
+            "name": "source_quote",
+            "value": "By manipulating runtime data, adversaries may attempt to affect a business process, organizational understanding, and decision making."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP1"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP1' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1071.002",
+        "tactic": "command-and-control",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may communicate using application layer protocols associated with transferring files to avoid detection/network filtering by blending in with existing traffic.\" (S7)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S7"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may communicate using application layer protocols associated with transferring files to avoid detection/network filtering by blending in with existing traffic."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP1"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP1' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1570",
+        "tactic": "lateral-movement",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may transfer tools or other files between systems in a compromised environment.\" (S8)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S8"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may transfer tools or other files between systems in a compromised environment."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP1"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP1' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1068",
+        "tactic": "privilege-escalation",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may exploit software vulnerabilities in an attempt to elevate privileges.\" (S9)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S9"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may exploit software vulnerabilities in an attempt to elevate privileges."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP1"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP1' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1687",
+        "tactic": "defense-impairment",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may exploit vulnerabilities in security software, infrastructure, or defensive components to degrade, disable, or otherwise continue to impair their ability to prevent, detect, or respond to malicious activity.\" (S10)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S10"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may exploit vulnerabilities in security software, infrastructure, or defensive components to degrade, disable, or otherwise continue to impair their ability to prevent, detect, or respond to malicious activity."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP1"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP1' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1092",
+        "tactic": "command-and-control",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries can perform command and control between compromised hosts on potentially disconnected networks using removable media to transfer commands from system to system.\" (S11)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S11"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries can perform command and control between compromised hosts on potentially disconnected networks using removable media to transfer commands from system to system."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP1"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP1' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1574",
+        "tactic": "stealth, execution",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may execute their own malicious payloads by hijacking the way operating systems run programs.\" (S12)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S12"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may execute their own malicious payloads by hijacking the way operating systems run programs."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP1"
+          }
+        ]
+      },
+      "reasons": [
+        "tactic 'stealth, execution' is not a valid tactic for T1574 (valid: ['stealth', 'execution'])",
+        "tactic 'stealth, execution' is not a v19 Enterprise tactic shortname",
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP1' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1608.001",
+        "tactic": "resource-development",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may upload malware to third-party or adversary controlled infrastructure to make it accessible during targeting.\" (S13)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S13"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may upload malware to third-party or adversary controlled infrastructure to make it accessible during targeting."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP1"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP1' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1565.001",
+        "tactic": "impact",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may insert, delete, or manipulate data at rest in order to influence external outcomes or hide activity, thus threatening the integrity of the data.\" (S14)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S14"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may insert, delete, or manipulate data at rest in order to influence external outcomes or hide activity, thus threatening the integrity of the data."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP1"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP1' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1071.001",
+        "tactic": "command-and-control",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may communicate using application layer protocols associated with web traffic to avoid detection/network filtering by blending in with existing traffic.\" (S1)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S1"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may communicate using application layer protocols associated with web traffic to avoid detection/network filtering by blending in with existing traffic."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP2"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP2' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1059.006",
+        "tactic": "execution",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may abuse Python commands and scripts for execution.\" (S1)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S1"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may abuse Python commands and scripts for execution."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP2"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP2' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1569.002",
+        "tactic": "execution",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may abuse the Windows service control manager to execute malicious commands or payloads.\" (S1)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S1"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may abuse the Windows service control manager to execute malicious commands or payloads."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP2"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP2' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1001.003",
+        "tactic": "command-and-control",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may impersonate legitimate protocols or web service traffic to disguise command and control activity and thwart analysis efforts.\" (S1)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S1"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may impersonate legitimate protocols or web service traffic to disguise command and control activity and thwart analysis efforts."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP2"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP2' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1102.003",
+        "tactic": "command-and-control",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may use an existing, legitimate external Web service as a means for sending commands to a compromised system without receiving return output over the Web service channel.\" (S1)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S1"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may use an existing, legitimate external Web service as a means for sending commands to a compromised system without receiving return output over the Web service channel."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP2"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP2' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1203",
+        "tactic": "execution",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may exploit software vulnerabilities in client applications to execute code.\" (S1)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S1"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may exploit software vulnerabilities in client applications to execute code."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP2"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP2' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1027.010",
+        "tactic": "stealth",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may obfuscate content during command execution to impede detection.\" (S1)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S1"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may obfuscate content during command execution to impede detection."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP2"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP2' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1048",
+        "tactic": "exfiltration",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may steal data by exfiltrating it over a different protocol than that of the existing command and control channel.\" (S1)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S1"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may steal data by exfiltrating it over a different protocol than that of the existing command and control channel."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP2"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP2' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1053",
+        "tactic": "execution, persistence, privilege-escalation",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may abuse task scheduling functionality to facilitate initial or recurring execution of malicious code.\" (S1)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S1"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may abuse task scheduling functionality to facilitate initial or recurring execution of malicious code."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP2"
+          }
+        ]
+      },
+      "reasons": [
+        "tactic 'execution, persistence, privilege-escalation' is not a valid tactic for T1053 (valid: ['execution', 'persistence', 'privilege-escalation'])",
+        "tactic 'execution, persistence, privilege-escalation' is not a v19 Enterprise tactic shortname",
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP2' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1651",
+        "tactic": "execution",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may abuse cloud management services to execute commands within virtual machines.\" (S1)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S1"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may abuse cloud management services to execute commands within virtual machines."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP2"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP2' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1505.003",
+        "tactic": "persistence",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may backdoor web servers with web shells to establish persistent access to systems.\" (S1)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S1"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may backdoor web servers with web shells to establish persistent access to systems."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP2"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP2' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1071",
+        "tactic": "command-and-control",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may communicate using OSI application layer protocols to avoid detection/network filtering by blending in with existing traffic.\" (S1)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S1"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may communicate using OSI application layer protocols to avoid detection/network filtering by blending in with existing traffic."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP2"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP2' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1001",
+        "tactic": "command-and-control",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may obfuscate command and control traffic to make it more difficult to detect.\" (S1)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S1"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may obfuscate command and control traffic to make it more difficult to detect."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP2"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP2' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1584",
+        "tactic": "resource-development",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may compromise third-party infrastructure that can be used during targeting.\" (S1)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S1"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may compromise third-party infrastructure that can be used during targeting."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP2"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP2' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1102",
+        "tactic": "command-and-control",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may use an existing, legitimate external Web service as a means for relaying data to/from a compromised system.\" (S1)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S1"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may use an existing, legitimate external Web service as a means for relaying data to/from a compromised system."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP2"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP2' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1608",
+        "tactic": "resource-development",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may upload, install, or otherwise set up capabilities that can be used during targeting.\" (S1)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S1"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may upload, install, or otherwise set up capabilities that can be used during targeting."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP2"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP2' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1027",
+        "tactic": "stealth",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may attempt to make an executable or file difficult to discover or analyze by encrypting, encoding, or otherwise obfuscating its contents on the system or in transit.\" (S1)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S1"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may attempt to make an executable or file difficult to discover or analyze by encrypting, encoding, or otherwise obfuscating its contents on the system or in transit."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP2"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP2' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1505",
+        "tactic": "persistence",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may abuse legitimate extensible development features of servers to establish persistent access to systems.\" (S1)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S1"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may abuse legitimate extensible development features of servers to establish persistent access to systems."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP2"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP2' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1136",
+        "tactic": "persistence",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may create an account to maintain access to victim systems.\" (S1)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S1"
+          },
+          {
+            "name": "source_quote",
+            "value": "Alert Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching Last Revised December 14, 2026 Update December 14, 2026: CISA has updated this Alert to include new guidance from Microsoft on the exploitation of these vulnerabilities and steps to take if compromised."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP3"
+          }
+        ]
+      },
+      "reasons": [
+        "stix_object_ref 'AP3' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1556",
+        "tactic": "defense-impairment",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may modify authentication mechanisms and processes to access user credentials or enable otherwise unwarranted access to accounts.\" (S5)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S5"
+          },
+          {
+            "name": "source_quote",
+            "value": "CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP3"
+          }
+        ]
+      },
+      "reasons": [
+        "stix_object_ref 'AP3' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1078.002",
+        "tactic": "stealth",
+        "score": 66,
+        "color": "",
+        "comment": "Confidence: medium\nSupporting sentence(s):\n\"Domain accounts are those managed by Active Directory Domain Services where access and permissions are configured across systems and services that are part of that domain.\" (S10)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "medium"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S10"
+          },
+          {
+            "name": "source_quote",
+            "value": "Domain accounts are those managed by Active Directory Domain Services where access and permissions are configured across systems and services that are part of that domain."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP3"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP3' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1213.006",
+        "tactic": "collection",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may leverage databases to mine valuable information.\" (S1)",
+        "enabled": true,
+        "showSubtechniques": true,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S1"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may leverage databases to mine valuable information."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP4"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP4' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1597.002",
+        "tactic": "reconnaissance",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may purchase technical information about victims that can be used during targeting.\" (S2)",
+        "enabled": true,
+        "showSubtechniques": true,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S2"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may purchase technical information about victims that can be used during targeting."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP4"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP4' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1602.002",
+        "tactic": "collection",
+        "score": 66,
+        "color": "",
+        "comment": "Confidence: medium\nSupporting sentence(s):\n\"Adversaries can inspect the configuration files to reveal information about the target network and its layout, the network device and its software.\" (S23)",
+        "enabled": true,
+        "showSubtechniques": true,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "medium"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S23"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries can inspect the configuration files to reveal information about the target network and its layout, the network device and its software."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP4"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP4' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1092",
+        "tactic": "command-and-control",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries can perform command and control between compromised hosts on potentially disconnected networks using removable media to transfer commands from system to system.\" (S3)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S3"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries can perform command and control between compromised hosts on potentially disconnected networks using removable media to transfer commands from system to system."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP5"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP5' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1039",
+        "tactic": "collection",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may search network shares on computers they have compromised to find files of interest.\" (S3)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S3"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may search network shares on computers they have compromised to find files of interest."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP5"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP5' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1071.002",
+        "tactic": "command-and-control",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may communicate using application layer protocols associated with transferring files to avoid detection/network filtering by blending in with existing traffic.\" (S3)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S3"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may communicate using application layer protocols associated with transferring files to avoid detection/network filtering by blending in with existing traffic."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP5"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP5' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1570",
+        "tactic": "lateral-movement",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may transfer tools or other files between systems in a compromised environment.\" (S3)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S3"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may transfer tools or other files between systems in a compromised environment."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP5"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP5' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1572",
+        "tactic": "command-and-control",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may tunnel network communications to and from a victim system within a separate protocol to avoid detection/network filtering and/or enable access to otherwise unreachable systems.\" (S3)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S3"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may tunnel network communications to and from a victim system within a separate protocol to avoid detection/network filtering and/or enable access to otherwise unreachable systems."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP5"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP5' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1584.004",
+        "tactic": "resource-development",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may compromise third-party servers that can be used during targeting.\" (S3)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S3"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may compromise third-party servers that can be used during targeting."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP5"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP5' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1071.001",
+        "tactic": "command-and-control",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may communicate using application layer protocols associated with web traffic to avoid detection/network filtering by blending in with existing traffic.\" (S3)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S3"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may communicate using application layer protocols associated with web traffic to avoid detection/network filtering by blending in with existing traffic."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP5"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP5' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1025",
+        "tactic": "collection",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may search connected removable media on computers they have compromised to find files of interest.\" (S3)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S3"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may search connected removable media on computers they have compromised to find files of interest."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP5"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP5' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1105",
+        "tactic": "command-and-control",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may transfer tools or other files from an external system into a compromised environment.\" (S3)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S3"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may transfer tools or other files from an external system into a compromised environment."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP5"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP5' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1048.003",
+        "tactic": "exfiltration",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may steal data by exfiltrating it over an un-encrypted network protocol other than that of the existing command and control channel.\" (S3)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S3"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may steal data by exfiltrating it over an un-encrypted network protocol other than that of the existing command and control channel."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP5"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP5' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1565.002",
+        "tactic": "impact",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may alter data en route to storage or other systems in order to manipulate external outcomes or hide activity, thus threatening the integrity of the data.\" (S3)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S3"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may alter data en route to storage or other systems in order to manipulate external outcomes or hide activity, thus threatening the integrity of the data."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP5"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP5' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1565.003",
+        "tactic": "impact",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may modify systems in order to manipulate the data as it is accessed and displayed to an end user, thus threatening the integrity of the data.\" (S3)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S3"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may modify systems in order to manipulate the data as it is accessed and displayed to an end user, thus threatening the integrity of the data."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP5"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP5' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1005",
+        "tactic": "collection",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may search local system sources, such as file systems, configuration files, local databases, virtual machine files, or process memory, to find files of interest and sensitive data prior to Exfiltration.\" (S3)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S3"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may search local system sources, such as file systems, configuration files, local databases, virtual machine files, or process memory, to find files of interest and sensitive data prior to Exfiltration."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP5"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP5' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1573",
+        "tactic": "command-and-control",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may employ an encryption algorithm to conceal command and control traffic rather than relying on any inherent protections provided by a communication protocol.\" (S3)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S3"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may employ an encryption algorithm to conceal command and control traffic rather than relying on any inherent protections provided by a communication protocol."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP5"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP5' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1569",
+        "tactic": "execution",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may abuse system services or daemons to execute commands or programs.\" (S3)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S3"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may abuse system services or daemons to execute commands or programs."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP5"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP5' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1608.001",
+        "tactic": "resource-development",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may upload malware to third-party or adversary controlled infrastructure to make it accessible during targeting.\" (S3)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S3"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may upload malware to third-party or adversary controlled infrastructure to make it accessible during targeting."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP5"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP5' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1036",
+        "tactic": "stealth",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may attempt to manipulate features of their artifacts to make them appear legitimate or benign to users and/or security tools.\" (S3)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S3"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may attempt to manipulate features of their artifacts to make them appear legitimate or benign to users and/or security tools."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP5"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP5' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1659",
+        "tactic": "initial-access, command-and-control",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may gain access and continuously communicate with victims by injecting malicious content into systems through online network traffic.\" (S3)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S3"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may gain access and continuously communicate with victims by injecting malicious content into systems through online network traffic."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP5"
+          }
+        ]
+      },
+      "reasons": [
+        "tactic 'initial-access, command-and-control' is not a valid tactic for T1659 (valid: ['initial-access', 'command-and-control'])",
+        "tactic 'initial-access, command-and-control' is not a v19 Enterprise tactic shortname",
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP5' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1071",
+        "tactic": "command-and-control",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may communicate using OSI application layer protocols to avoid detection/network filtering by blending in with existing traffic.\" (S3)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S3"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may communicate using OSI application layer protocols to avoid detection/network filtering by blending in with existing traffic."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP5"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP5' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1021.001",
+        "tactic": "lateral-movement",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may use [Valid Accounts](https://attack.mitre.org/techniques/T1078) to log into a computer using the Remote Desktop Protocol (RDP).\" (S3)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S3"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may use [Valid Accounts](https://attack.mitre.org/techniques/T1078) to log into a computer using the Remote Desktop Protocol (RDP)."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP5"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP5' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1584",
+        "tactic": "resource-development",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may compromise third-party infrastructure that can be used during targeting.\" (S3)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S3"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may compromise third-party infrastructure that can be used during targeting."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP5"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP5' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1048",
+        "tactic": "exfiltration",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may steal data by exfiltrating it over a different protocol than that of the existing command and control channel.\" (S3)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S3"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may steal data by exfiltrating it over a different protocol than that of the existing command and control channel."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP5"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP5' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1565",
+        "tactic": "impact",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may insert, delete, or manipulate data in order to influence external outcomes or hide activity, thus threatening the integrity of the data.\" (S3)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S3"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may insert, delete, or manipulate data in order to influence external outcomes or hide activity, thus threatening the integrity of the data."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP5"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP5' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1608",
+        "tactic": "resource-development",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may upload, install, or otherwise set up capabilities that can be used during targeting.\" (S3)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S3"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may upload, install, or otherwise set up capabilities that can be used during targeting."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP5"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP5' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1021",
+        "tactic": "lateral-movement",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may use [Valid Accounts](https://attack.mitre.org/techniques/T1078) to log into a service that accepts remote connections, such as telnet, SSH, and VNC.\" (S3)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S3"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may use [Valid Accounts](https://attack.mitre.org/techniques/T1078) to log into a service that accepts remote connections, such as telnet, SSH, and VNC."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP5"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP5' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1001.003",
+        "tactic": "command-and-control",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may impersonate legitimate protocols or web service traffic to disguise command and control activity and thwart analysis efforts.\" (S3)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S3"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may impersonate legitimate protocols or web service traffic to disguise command and control activity and thwart analysis efforts."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP6"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP6' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1556",
+        "tactic": "defense-impairment, persistence, credential-access",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may modify authentication mechanisms and processes to access user credentials or enable otherwise unwarranted access to accounts.\" (S4)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S4"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may modify authentication mechanisms and processes to access user credentials or enable otherwise unwarranted access to accounts."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP6"
+          }
+        ]
+      },
+      "reasons": [
+        "tactic 'defense-impairment, persistence, credential-access' is not a valid tactic for T1556 (valid: ['defense-impairment', 'persistence', 'credential-access'])",
+        "tactic 'defense-impairment, persistence, credential-access' is not a v19 Enterprise tactic shortname",
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP6' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1552",
+        "tactic": "credential-access",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may search compromised systems to find and obtain insecurely stored credentials.\" (S15)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S15"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may search compromised systems to find and obtain insecurely stored credentials."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP6"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP6' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1555.003",
+        "tactic": "credential-access",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may acquire credentials from web browsers by reading files specific to the target browser.\" (S16)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S16"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may acquire credentials from web browsers by reading files specific to the target browser."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP6"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP6' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1021.001",
+        "tactic": "lateral-movement",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may use [Valid Accounts](https://attack.mitre.org/techniques/T1078) to log into a computer using the Remote Desktop Protocol (RDP).\" (S17)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S17"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may use [Valid Accounts](https://attack.mitre.org/techniques/T1078) to log into a computer using the Remote Desktop Protocol (RDP)."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP6"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP6' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1553",
+        "tactic": "defense-impairment",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may undermine security controls that will either warn users of untrusted activity or prevent execution of untrusted programs.\" (S18)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S18"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may undermine security controls that will either warn users of untrusted activity or prevent execution of untrusted programs."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP6"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP6' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1021",
+        "tactic": "lateral-movement",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may use [Valid Accounts](https://attack.mitre.org/techniques/T1078) to log into a service that accepts remote connections, such as telnet, SSH, and VNC.\" (S19)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S19"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may use [Valid Accounts](https://attack.mitre.org/techniques/T1078) to log into a service that accepts remote connections, such as telnet, SSH, and VNC."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP6"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP6' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1056",
+        "tactic": "collection, credential-access",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may use methods of capturing user input to obtain credentials or collect information.\" (S20)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S20"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may use methods of capturing user input to obtain credentials or collect information."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP6"
+          }
+        ]
+      },
+      "reasons": [
+        "tactic 'collection, credential-access' is not a valid tactic for T1056 (valid: ['collection', 'credential-access'])",
+        "tactic 'collection, credential-access' is not a v19 Enterprise tactic shortname",
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP6' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1056.003",
+        "tactic": "collection, credential-access",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may install code on externally facing portals, such as a VPN login page, to capture and transmit credentials of users who attempt to log into the service.\" (S21)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S21"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may install code on externally facing portals, such as a VPN login page, to capture and transmit credentials of users who attempt to log into the service."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP6"
+          }
+        ]
+      },
+      "reasons": [
+        "tactic 'collection, credential-access' is not a valid tactic for T1056.003 (valid: ['collection', 'credential-access'])",
+        "tactic 'collection, credential-access' is not a v19 Enterprise tactic shortname",
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP6' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1606.001",
+        "tactic": "credential-access",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may forge web cookies that can be used to gain access to web applications or Internet services.\" (S22)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S22"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may forge web cookies that can be used to gain access to web applications or Internet services."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP6"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP6' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1003",
+        "tactic": "credential-access",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may attempt to dump credentials to obtain account login and credential material, normally in the form of a hash or a clear text password.\" (S23)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S23"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may attempt to dump credentials to obtain account login and credential material, normally in the form of a hash or a clear text password."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP6"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP6' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1584.006",
+        "tactic": "resource-development",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may compromise access to third-party web services that can be used during targeting.\" (S24)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S24"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may compromise access to third-party web services that can be used during targeting."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP6"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP6' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1685.003",
+        "tactic": "defense-impairment",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may spoof or manipulate security tool user interfaces (UIs) to falsely indicate tools are functioning normally and delay detection and response.\" (S25)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S25"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may spoof or manipulate security tool user interfaces (UIs) to falsely indicate tools are functioning normally and delay detection and response."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP6"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP6' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1548.004",
+        "tactic": "privilege-escalation",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may leverage the <code>AuthorizationExecuteWithPrivileges</code> API to escalate privileges by prompting the user for credentials.\" (S26)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S26"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may leverage the <code>AuthorizationExecuteWithPrivileges</code> API to escalate privileges by prompting the user for credentials."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP6"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP6' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1071.001",
+        "tactic": "command-and-control",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may communicate using application layer protocols associated with web traffic to avoid detection/network filtering by blending in with existing traffic.\" (S27)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S27"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may communicate using application layer protocols associated with web traffic to avoid detection/network filtering by blending in with existing traffic."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP6"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP6' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1136",
+        "tactic": "persistence",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may create an account to maintain access to victim systems.\" (S28)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S28"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may create an account to maintain access to victim systems."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP6"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP6' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1001",
+        "tactic": "command-and-control",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may obfuscate command and control traffic to make it more difficult to detect.\" (S29)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S29"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may obfuscate command and control traffic to make it more difficult to detect."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP6"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP6' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1555",
+        "tactic": "credential-access",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may search for common password storage locations to obtain user credentials.\" (S30)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S30"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may search for common password storage locations to obtain user credentials."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP6"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP6' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1606",
+        "tactic": "credential-access",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may forge credential materials that can be used to gain access to web applications or Internet services.\" (S31)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S31"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may forge credential materials that can be used to gain access to web applications or Internet services."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP6"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP6' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1584",
+        "tactic": "resource-development",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may compromise third-party infrastructure that can be used during targeting.\" (S32)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S32"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may compromise third-party infrastructure that can be used during targeting."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP6"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP6' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1685",
+        "tactic": "defense-impairment",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may disable, degrade, or tamper with security tools or applications (e.g., endpoint detection and response (EDR) tools, intrusion detection systems (IDS), antivirus, logging agents, sensors, etc.) to impair or reduce visibility of defensive capabilities.\" (S33)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S33"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may disable, degrade, or tamper with security tools or applications (e.g., endpoint detection and response (EDR) tools, intrusion detection systems (IDS), antivirus, logging agents, sensors, etc.) to impair or reduce visibility of defensive capabilities."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP6"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP6' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1548",
+        "tactic": "privilege-escalation",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may circumvent mechanisms designed to control privilege elevation to gain higher-level permissions.\" (S34)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S34"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may circumvent mechanisms designed to control privilege elevation to gain higher-level permissions."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP6"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP6' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1071",
+        "tactic": "command-and-control",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may communicate using OSI application layer protocols to avoid detection/network filtering by blending in with existing traffic.\" (S35)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S35"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may communicate using OSI application layer protocols to avoid detection/network filtering by blending in with existing traffic."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP6"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP6' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1587.001",
+        "tactic": "resource-development",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may develop malware and malware components that can be used during targeting.\"",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S5"
+          },
+          {
+            "name": "source_quote",
+            "value": "CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP7"
+          }
+        ]
+      },
+      "reasons": [
+        "stix_object_ref 'AP7' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1078",
+        "tactic": "initial-access",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may obtain and abuse credentials of existing accounts as a means of gaining Initial Access, Persistence, Privilege Escalation, or Defense Evasion.\"",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S5"
+          },
+          {
+            "name": "source_quote",
+            "value": "CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP7"
+          }
+        ]
+      },
+      "reasons": [
+        "stix_object_ref 'AP7' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1556",
+        "tactic": "defense-impairment",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may modify authentication mechanisms and processes to access user credentials or enable otherwise unwarranted access to accounts.\"",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S5"
+          },
+          {
+            "name": "source_quote",
+            "value": "CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP7"
+          }
+        ]
+      },
+      "reasons": [
+        "stix_object_ref 'AP7' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1553",
+        "tactic": "defense-impairment",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may undermine security controls that will either warn users of untrusted activity or prevent execution of untrusted programs.\"",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S5"
+          },
+          {
+            "name": "source_quote",
+            "value": "CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP7"
+          }
+        ]
+      },
+      "reasons": [
+        "stix_object_ref 'AP7' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1212",
+        "tactic": "credential-access",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may exploit software vulnerabilities in an attempt to collect credentials.\"",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S5"
+          },
+          {
+            "name": "source_quote",
+            "value": "CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP7"
+          }
+        ]
+      },
+      "reasons": [
+        "stix_object_ref 'AP7' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1091",
+        "tactic": "lateral-movement",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may move onto systems, possibly those on disconnected or air-gapped networks, by copying malware to removable media and taking advantage of Autorun features when the media is inserted into a system and executes.\"",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S5"
+          },
+          {
+            "name": "source_quote",
+            "value": "CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP7"
+          }
+        ]
+      },
+      "reasons": [
+        "stix_object_ref 'AP7' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1001.003",
+        "tactic": "command-and-control",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may impersonate legitimate protocols or web service traffic to disguise command and control activity and thwart analysis efforts.\"",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S5"
+          },
+          {
+            "name": "source_quote",
+            "value": "CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP7"
+          }
+        ]
+      },
+      "reasons": [
+        "stix_object_ref 'AP7' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1684",
+        "tactic": "stealth",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may use social engineering techniques to influence users to take actions that result in unauthorized access, approval of changes, disclosure of sensitive information, or execution of adversary-supplied instructions.\"",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S5"
+          },
+          {
+            "name": "source_quote",
+            "value": "CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP7"
+          }
+        ]
+      },
+      "reasons": [
+        "stix_object_ref 'AP7' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1568",
+        "tactic": "command-and-control",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"The adversary's backdoor beacons to an external address and retrieves commands from a domain the adversary controls.\"",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "AP8"
+          },
+          {
+            "name": "source_quote",
+            "value": "The adversary's backdoor beacons to an external address and retrieves commands from a domain the adversary controls."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP8"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP8' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1059",
+        "tactic": "execution",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may abuse command and script interpreters to execute commands, scripts, or binaries.\"",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "AP8"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may abuse command and script interpreters to execute commands, scripts, or binaries."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP8"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP8' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1651",
+        "tactic": "execution",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may abuse cloud management services to execute commands within virtual machines.\"",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "AP8"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may abuse cloud management services to execute commands within virtual machines."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP8"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP8' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1071.004",
+        "tactic": "command-and-control",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may communicate using the Domain Name System (DNS) application layer protocol to avoid detection/network filtering by blending in with existing traffic.\"",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "AP8"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may communicate using the Domain Name System (DNS) application layer protocol to avoid detection/network filtering by blending in with existing traffic."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP8"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP8' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1001.003",
+        "tactic": "command-and-control",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may impersonate legitimate protocols or web service traffic to disguise command and control activity and thwart analysis efforts.\"",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "AP8"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may impersonate legitimate protocols or web service traffic to disguise command and control activity and thwart analysis efforts."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP8"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP8' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1569.002",
+        "tactic": "execution",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may abuse the Windows service control manager to execute malicious commands or payloads.\"",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "AP8"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may abuse the Windows service control manager to execute malicious commands or payloads."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP8"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP8' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1105",
+        "tactic": "command-and-control",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may transfer tools or other files from an external system into a compromised environment.\"",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "AP8"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may transfer tools or other files from an external system into a compromised environment."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP8"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP8' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1518",
+        "tactic": "discovery",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may attempt to get a listing of software and software versions that are installed on a system or in a cloud environment.\"",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "AP8"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may attempt to get a listing of software and software versions that are installed on a system or in a cloud environment."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP8"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP8' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1557",
+        "tactic": "credential-access, collection",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may attempt to position themselves between two or more networked devices using an adversary-in-the-middle (AiTM) technique.\"",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "AP8"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may attempt to position themselves between two or more networked devices using an adversary-in-the-middle (AiTM) technique."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP8"
+          }
+        ]
+      },
+      "reasons": [
+        "tactic 'credential-access, collection' is not a valid tactic for T1557 (valid: ['credential-access', 'collection'])",
+        "tactic 'credential-access, collection' is not a v19 Enterprise tactic shortname",
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP8' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1078.002",
+        "tactic": "stealth, persistence, privilege-escalation, initial-access",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may obtain and abuse credentials of a domain account as a means of gaining Initial Access, Persistence, Privilege Escalation, or Defense Evasion.\"",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "AP8"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may obtain and abuse credentials of a domain account as a means of gaining Initial Access, Persistence, Privilege Escalation, or Defense Evasion."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP8"
+          }
+        ]
+      },
+      "reasons": [
+        "tactic 'stealth, persistence, privilege-escalation, initial-access' is not a valid tactic for T1078.002 (valid: ['stealth', 'persistence', 'privilege-escalation', 'initial-access'])",
+        "tactic 'stealth, persistence, privilege-escalation, initial-access' is not a v19 Enterprise tactic shortname",
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP8' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1584",
+        "tactic": "resource-development",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may compromise third-party infrastructure that can be used during targeting.\"",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "AP8"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may compromise third-party infrastructure that can be used during targeting."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP8"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP8' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1071",
+        "tactic": "command-and-control",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may communicate using OSI application layer protocols to avoid detection/network filtering by blending in with existing traffic.\"",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "AP8"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may communicate using OSI application layer protocols to avoid detection/network filtering by blending in with existing traffic."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP8"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP8' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1583",
+        "tactic": "resource-development",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may buy, lease, rent, or obtain infrastructure that can be used during targeting.\"",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "AP8"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may buy, lease, rent, or obtain infrastructure that can be used during targeting."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP8"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP8' is not an attack-pattern in the bundle"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1078",
+        "tactic": "stealth, persistence, privilege-escalation, initial-access",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may obtain and abuse credentials of existing accounts as a means of gaining Initial Access, Persistence, Privilege Escalation, or Defense Evasion.\"",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "AP8"
+          },
+          {
+            "name": "source_quote",
+            "value": "Adversaries may obtain and abuse credentials of existing accounts as a means of gaining Initial Access, Persistence, Privilege Escalation, or Defense Evasion."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "AP8"
+          }
+        ]
+      },
+      "reasons": [
+        "tactic 'stealth, persistence, privilege-escalation, initial-access' is not a valid tactic for T1078 (valid: ['stealth', 'persistence', 'privilege-escalation', 'initial-access'])",
+        "tactic 'stealth, persistence, privilege-escalation, initial-access' is not a v19 Enterprise tactic shortname",
+        "supporting sentence is not verbatim in the source text",
+        "stix_object_ref 'AP8' is not an attack-pattern in the bundle"
+      ]
+    }
+  ],
+  "refuted_techniques": []
+}

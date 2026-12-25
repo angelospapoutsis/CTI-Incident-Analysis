@@ -1,0 +1,2072 @@
+{
+  "name": "PHARMACEUTICAL_RD_AND_CLINICAL_TRIAL_SECURITY TTP Mapping",
+  "versions": {
+    "attack": "19",
+    "navigator": "5.2.0",
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "Mapped threat tactics, techniques and procedures from a pharmaceutical RD and clinical trial security report to MITRE ATT&CK v19 Enterprise.",
+  "techniques": [
+    {
+      "techniqueID": "T1078",
+      "tactic": "initial-access",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may obtain and abuse credentials of existing accounts as a means of gaining Initial Access, Persistence, Privilege Escalation, or Defense Evasion.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may obtain and abuse credentials of existing accounts as a means of gaining Initial Access, Persistence, Privilege Escalation, or Defense Evasion."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1556",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may modify authentication mechanisms and processes to access user credentials or enable otherwise unwarranted access to accounts.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may modify authentication mechanisms and processes to access user credentials or enable otherwise unwarranted access to accounts."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1553",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may undermine security controls that will either warn users of untrusted activity or prevent execution of untrusted programs.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may undermine security controls that will either warn users of untrusted activity or prevent execution of untrusted programs."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1685",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may exploit vulnerabilities in security software, infrastructure, or defensive components to degrade, disable, or otherwise continue to impair their ability to prevent, detect, or respond to malicious activity.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may exploit vulnerabilities in security software, infrastructure, or defensive components to degrade, disable, or otherwise continue to impair their ability to prevent, detect, or respond to malicious activity."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1686.002",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may disable network device-based firewall mechanisms entirely or add, delete, or modify particular rules in order to bypass controls limiting network usage.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may disable network device-based firewall mechanisms entirely or add, delete, or modify particular rules in order to bypass controls limiting network usage."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1021.001",
+      "tactic": "lateral-movement",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may use [Valid Accounts](https://attack.mitre.org/techniques/T1078) to log into a computer using the Remote Desktop Protocol (RDP).\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may use [Valid Accounts](https://attack.mitre.org/techniques/T1078) to log into a computer using the Remote Desktop Protocol (RDP)."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1195.003",
+      "tactic": "initial-access",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may manipulate hardware components in products prior to receipt by a final consumer for the purpose of data or system compromise.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may manipulate hardware components in products prior to receipt by a final consumer for the purpose of data or system compromise."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1219.003",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"An adversary may use legitimate remote access hardware to establish an interactive command and control channel to target systems within networks.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "An adversary may use legitimate remote access hardware to establish an interactive command and control channel to target systems within networks."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1573",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may employ an encryption algorithm to conceal command and control traffic rather than relying on any inherent protections provided by a communication protocol.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may employ an encryption algorithm to conceal command and control traffic rather than relying on any inherent protections provided by a communication protocol."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1211",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may exploit vulnerabilities to evade detection by hiding activity, suppressing logging, or operating within trusted or unmonitored components.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may exploit vulnerabilities to evade detection by hiding activity, suppressing logging, or operating within trusted or unmonitored components."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1564",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may attempt to hide artifacts associated with their behaviors to evade detection.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may attempt to hide artifacts associated with their behaviors to evade detection."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1001.003",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may impersonate legitimate protocols or web service traffic to disguise command and control activity and thwart analysis efforts.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may impersonate legitimate protocols or web service traffic to disguise command and control activity and thwart analysis efforts."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1684",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may use social engineering techniques to influence users to take actions that result in unauthorized access, approval of changes, disclosure of sensitive information, or execution of adversary-supplied instructions.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may use social engineering techniques to influence users to take actions that result in unauthorized access, approval of changes, disclosure of sensitive information, or execution of adversary-supplied instructions."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1212",
+      "tactic": "credential-access",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may exploit software vulnerabilities in an attempt to collect credentials.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may exploit software vulnerabilities in an attempt to collect credentials."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1091",
+      "tactic": "lateral-movement, initial-access",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may move onto systems, possibly those on disconnected or air-gapped networks, by copying malware to removable media and taking advantage of Autorun features when the media is inserted into a system and executes.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may move onto systems, possibly those on disconnected or air-gapped networks, by copying malware to removable media and taking advantage of Autorun features when the media is inserted into a system and executes."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1021",
+      "tactic": "lateral-movement",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may use [Valid Accounts](https://attack.mitre.org/techniques/T1078) to log into a service that accepts remote connections, such as telnet, SSH, and VNC.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may use [Valid Accounts](https://attack.mitre.org/techniques/T1078) to log into a service that accepts remote connections, such as telnet, SSH, and VNC."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1587.001",
+      "tactic": "resource-development",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may develop malware and malware components that can be used during targeting.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may develop malware and malware components that can be used during targeting."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1542.002",
+      "tactic": "stealth, persistence",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may modify component firmware to persist on systems.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may modify component firmware to persist on systems."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1556.002",
+      "tactic": "defense-impairment, persistence, credential-access",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may modify authentication mechanisms and processes to access user credentials or enable otherwise unwarranted access to accounts.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may modify authentication mechanisms and processes to access user credentials or enable otherwise unwarranted access to accounts."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1553.002",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may undermine security controls that will either warn users of untrusted activity or prevent execution of untrusted programs.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may undermine security controls that will either warn users of untrusted activity or prevent execution of untrusted programs."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1685.002",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may exploit vulnerabilities in security software, infrastructure, or defensive components to degrade, disable, or otherwise continue to impair their ability to prevent, detect, or respond to malicious activity.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may exploit vulnerabilities in security software, infrastructure, or defensive components to degrade, disable, or otherwise continue to impair their ability to prevent, detect, or respond to malicious activity."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1686.002",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may disable network device-based firewall mechanisms entirely or add, delete, or modify particular rules in order to bypass controls limiting network usage.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may disable network device-based firewall mechanisms entirely or add, delete, or modify particular rules in order to bypass controls limiting network usage."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1021.001",
+      "tactic": "lateral-movement",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may use [Valid Accounts](https://attack.mitre.org/techniques/T1078) to log into a computer using the Remote Desktop Protocol (RDP).\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may use [Valid Accounts](https://attack.mitre.org/techniques/T1078) to log into a computer using the Remote Desktop Protocol (RDP)."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1195.003",
+      "tactic": "initial-access",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may manipulate hardware components in products prior to receipt by a final consumer for the purpose of data or system compromise.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may manipulate hardware components in products prior to receipt by a final consumer for the purpose of data or system compromise."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1219.003",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"An adversary may use legitimate remote access hardware to establish an interactive command and control channel to target systems within networks.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "An adversary may use legitimate remote access hardware to establish an interactive command and control channel to target systems within networks."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1573",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may employ an encryption algorithm to conceal command and control traffic rather than relying on any inherent protections provided by a communication protocol.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may employ an encryption algorithm to conceal command and control traffic rather than relying on any inherent protections provided by a communication protocol."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1211",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may exploit vulnerabilities to evade detection by hiding activity, suppressing logging, or operating within trusted or unmonitored components.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may exploit vulnerabilities to evade detection by hiding activity, suppressing logging, or operating within trusted or unmonitored components."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1564",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may attempt to hide artifacts associated with their behaviors to evade detection.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may attempt to hide artifacts associated with their behaviors to evade detection."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1001.003",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may impersonate legitimate protocols or web service traffic to disguise command and control activity and thwart analysis efforts.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may impersonate legitimate protocols or web service traffic to disguise command and control activity and thwart analysis efforts."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1684",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may use social engineering techniques to influence users to take actions that result in unauthorized access, approval of changes, disclosure of sensitive information, or execution of adversary-supplied instructions.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may use social engineering techniques to influence users to take actions that result in unauthorized access, approval of changes, disclosure of sensitive information, or execution of adversary-supplied instructions."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1212",
+      "tactic": "credential-access",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may exploit software vulnerabilities in an attempt to collect credentials.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may exploit software vulnerabilities in an attempt to collect credentials."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1091",
+      "tactic": "lateral-movement, initial-access",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may move onto systems, possibly those on disconnected or air-gapped networks, by copying malware to removable media and taking advantage of Autorun features when the media is inserted into a system and executes.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may move onto systems, possibly those on disconnected or air-gapped networks, by copying malware to removable media and taking advantage of Autorun features when the media is inserted into a system and executes."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1021",
+      "tactic": "lateral-movement",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may use [Valid Accounts](https://attack.mitre.org/techniques/T1078) to log into a service that accepts remote connections, such as telnet, SSH, and VNC.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may use [Valid Accounts](https://attack.mitre.org/techniques/T1078) to log into a service that accepts remote connections, such as telnet, SSH, and VNC."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1587.001",
+      "tactic": "resource-development",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may develop malware and malware components that can be used during targeting.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may develop malware and malware components that can be used during targeting."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1542.002",
+      "tactic": "stealth, persistence",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may modify component firmware to persist on systems.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may modify component firmware to persist on systems."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1556.002",
+      "tactic": "defense-impairment, persistence, credential-access",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may modify authentication mechanisms and processes to access user credentials or enable otherwise unwarranted access to accounts.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may modify authentication mechanisms and processes to access user credentials or enable otherwise unwarranted access to accounts."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1553.002",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may undermine security controls that will either warn users of untrusted activity or prevent execution of untrusted programs.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may undermine security controls that will either warn users of untrusted activity or prevent execution of untrusted programs."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1685.002",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may exploit vulnerabilities in security software, infrastructure, or defensive components to degrade, disable, or otherwise continue to impair their ability to prevent, detect, or respond to malicious activity.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may exploit vulnerabilities in security software, infrastructure, or defensive components to degrade, disable, or otherwise continue to impair their ability to prevent, detect, or respond to malicious activity."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1686.002",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may disable network device-based firewall mechanisms entirely or add, delete, or modify particular rules in order to bypass controls limiting network usage.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may disable network device-based firewall mechanisms entirely or add, delete, or modify particular rules in order to bypass controls limiting network usage."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1021.001",
+      "tactic": "lateral-movement",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may use [Valid Accounts](https://attack.mitre.org/techniques/T1078) to log into a computer using the Remote Desktop Protocol (RDP).\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may use [Valid Accounts](https://attack.mitre.org/techniques/T1078) to log into a computer using the Remote Desktop Protocol (RDP)."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1195.003",
+      "tactic": "initial-access",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may manipulate hardware components in products prior to receipt by a final consumer for the purpose of data or system compromise.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may manipulate hardware components in products prior to receipt by a final consumer for the purpose of data or system compromise."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1219.003",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"An adversary may use legitimate remote access hardware to establish an interactive command and control channel to target systems within networks.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "An adversary may use legitimate remote access hardware to establish an interactive command and control channel to target systems within networks."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1573",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may employ an encryption algorithm to conceal command and control traffic rather than relying on any inherent protections provided by a communication protocol.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may employ an encryption algorithm to conceal command and control traffic rather than relying on any inherent protections provided by a communication protocol."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1211",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may exploit vulnerabilities to evade detection by hiding activity, suppressing logging, or operating within trusted or unmonitored components.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may exploit vulnerabilities to evade detection by hiding activity, suppressing logging, or operating within trusted or unmonitored components."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1564",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may attempt to hide artifacts associated with their behaviors to evade detection.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may attempt to hide artifacts associated with their behaviors to evade detection."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1001.003",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may impersonate legitimate protocols or web service traffic to disguise command and control activity and thwart analysis efforts.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may impersonate legitimate protocols or web service traffic to disguise command and control activity and thwart analysis efforts."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1684",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may use social engineering techniques to influence users to take actions that result in unauthorized access, approval of changes, disclosure of sensitive information, or execution of adversary-supplied instructions.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may use social engineering techniques to influence users to take actions that result in unauthorized access, approval of changes, disclosure of sensitive information, or execution of adversary-supplied instructions."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1212",
+      "tactic": "credential-access",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may exploit software vulnerabilities in an attempt to collect credentials.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may exploit software vulnerabilities in an attempt to collect credentials."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1091",
+      "tactic": "lateral-movement, initial-access",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may move onto systems, possibly those on disconnected or air-gapped networks, by copying malware to removable media and taking advantage of Autorun features when the media is inserted into a system and executes.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may move onto systems, possibly those on disconnected or air-gapped networks, by copying malware to removable media and taking advantage of Autorun features when the media is inserted into a system and executes."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1021",
+      "tactic": "lateral-movement",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may use [Valid Accounts](https://attack.mitre.org/techniques/T1078) to log into a service that accepts remote connections, such as telnet, SSH, and VNC.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may use [Valid Accounts](https://attack.mitre.org/techniques/T1078) to log into a service that accepts remote connections, such as telnet, SSH, and VNC."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1587.001",
+      "tactic": "resource-development",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may develop malware and malware components that can be used during targeting.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may develop malware and malware components that can be used during targeting."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1542.002",
+      "tactic": "stealth, persistence",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may modify component firmware to persist on systems.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may modify component firmware to persist on systems."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1556.002",
+      "tactic": "defense-impairment, persistence, credential-access",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may modify authentication mechanisms and processes to access user credentials or enable otherwise unwarranted access to accounts.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may modify authentication mechanisms and processes to access user credentials or enable otherwise unwarranted access to accounts."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1553.002",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may undermine security controls that will either warn users of untrusted activity or prevent execution of untrusted programs.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may undermine security controls that will either warn users of untrusted activity or prevent execution of untrusted programs."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1685.002",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may exploit vulnerabilities in security software, infrastructure, or defensive components to degrade, disable, or otherwise continue to impair their ability to prevent, detect, or respond to malicious activity.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may exploit vulnerabilities in security software, infrastructure, or defensive components to degrade, disable, or otherwise continue to impair their ability to prevent, detect, or respond to malicious activity."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1686.002",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may disable network device-based firewall mechanisms entirely or add, delete, or modify particular rules in order to bypass controls limiting network usage.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may disable network device-based firewall mechanisms entirely or add, delete, or modify particular rules in order to bypass controls limiting network usage."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1021.001",
+      "tactic": "lateral-movement",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may use [Valid Accounts](https://attack.mitre.org/techniques/T1078) to log into a computer using the Remote Desktop Protocol (RDP).\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may use [Valid Accounts](https://attack.mitre.org/techniques/T1078) to log into a computer using the Remote Desktop Protocol (RDP)."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1195.003",
+      "tactic": "initial-access",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may manipulate hardware components in products prior to receipt by a final consumer for the purpose of data or system compromise.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may manipulate hardware components in products prior to receipt by a final consumer for the purpose of data or system compromise."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1219.003",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"An adversary may use legitimate remote access hardware to establish an interactive command and control channel to target systems within networks.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "An adversary may use legitimate remote access hardware to establish an interactive command and control channel to target systems within networks."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1573",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may employ an encryption algorithm to conceal command and control traffic rather than relying on any inherent protections provided by a communication protocol.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may employ an encryption algorithm to conceal command and control traffic rather than relying on any inherent protections provided by a communication protocol."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1211",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may exploit vulnerabilities to evade detection by hiding activity, suppressing logging, or operating within trusted or unmonitored components.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may exploit vulnerabilities to evade detection by hiding activity, suppressing logging, or operating within trusted or unmonitored components."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1564",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may attempt to hide artifacts associated with their behaviors to evade detection.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may attempt to hide artifacts associated with their behaviors to evade detection."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1001.003",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may impersonate legitimate protocols or web service traffic to disguise command and control activity and thwart analysis efforts.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may impersonate legitimate protocols or web service traffic to disguise command and control activity and thwart analysis efforts."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1684",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may use social engineering techniques to influence users to take actions that result in unauthorized access, approval of changes, disclosure of sensitive information, or execution of adversary-supplied instructions.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may use social engineering techniques to influence users to take actions that result in unauthorized access, approval of changes, disclosure of sensitive information, or execution of adversary-supplied instructions."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1212",
+      "tactic": "credential-access",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may exploit software vulnerabilities in an attempt to collect credentials.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may exploit software vulnerabilities in an attempt to collect credentials."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1091",
+      "tactic": "lateral-movement, initial-access",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may move onto systems, possibly those on disconnected or air-gapped networks, by copying malware to removable media and taking advantage of Autorun features when the media is inserted into a system and executes.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may move onto systems, possibly those on disconnected or air-gapped networks, by copying malware to removable media and taking advantage of Autorun features when the media is inserted into a system and executes."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1021",
+      "tactic": "lateral-movement",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may use [Valid Accounts](https://attack.mitre.org/techniques/T1078) to log into a service that accepts remote connections, such as telnet, SSH, and VNC.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may use [Valid Accounts](https://attack.mitre.org/techniques/T1078) to log into a service that accepts remote connections, such as telnet, SSH, and VNC."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1587.001",
+      "tactic": "resource-development",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may develop malware and malware components that can be used during targeting.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may develop malware and malware components that can be used during targeting."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1542.002",
+      "tactic": "stealth, persistence",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may modify component firmware to persist on systems.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may modify component firmware to persist on systems."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1556.002",
+      "tactic": "defense-impairment, persistence, credential-access",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may modify authentication mechanisms and processes to access user credentials or enable otherwise unwarranted access to accounts.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may modify authentication mechanisms and processes to access user credentials or enable otherwise unwarranted access to accounts."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1553.002",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may undermine security controls that will either warn users of untrusted activity or prevent execution of untrusted programs.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may undermine security controls that will either warn users of untrusted activity or prevent execution of untrusted programs."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1685.002",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may exploit vulnerabilities in security software, infrastructure, or defensive components to degrade, disable, or otherwise continue to impair their ability to prevent, detect, or respond to malicious activity.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may exploit vulnerabilities in security software, infrastructure, or defensive components to degrade, disable, or otherwise continue to impair their ability to prevent, detect, or respond to malicious activity."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1686.002",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may disable network device-based firewall mechanisms entirely or add, delete, or modify particular rules in order to bypass controls limiting network usage.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may disable network device-based firewall mechanisms entirely or add, delete, or modify particular rules in order to bypass controls limiting network usage."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1021.001",
+      "tactic": "lateral-movement",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may use [Valid Accounts](https://attack.mitre.org/techniques/T1078) to log into a computer using the Remote Desktop Protocol (RDP).\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may use [Valid Accounts](https://attack.mitre.org/techniques/T1078) to log into a computer using the Remote Desktop Protocol (RDP)."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1195.003",
+      "tactic": "initial-access",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may manipulate hardware components in products prior to receipt by a final consumer for the purpose of data or system compromise.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may manipulate hardware components in products prior to receipt by a final consumer for the purpose of data or system compromise."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1219.003",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"An adversary may use legitimate remote access hardware to establish an interactive command and control channel to target systems within networks.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S5"
+        },
+        {
+          "name": "source_quote",
+          "value": "An adversary may use legitimate remote access hardware to establish an interactive command and control channel to target systems within networks."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP7"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1573",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may employ an encryption algorithm to conceal command and control traffic rather than relying on any inherent protections provided by a communication protocol.\" (S5)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {

@@ -1,0 +1,14 @@
+{
+  "id": "20261210_cisa_critical-vulnerabilities-impacting-asp-n",
+  "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+  "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+  "publisher": "CISA",
+  "licence": "US government work; joint advisories are marked TLP:CLEAR",
+  "published": "2026-12-10",
+  "read": "2026-12-16T15:07:39+00:00",
+  "age_days_when_read": 6,
+  "words": 685,
+  "words_on_page": 685,
+  "cut": false,
+  "sha256": "707e5a2de72fd569365832903f77641304887369d4af05a1de48067df5394aca"
+}

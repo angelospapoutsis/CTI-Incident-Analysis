@@ -1,0 +1,223 @@
+{
+  "threat-actor--ec75ac18-7757-4736-95b1-bf5243262d6f": [
+    "primary_motivation",
+    "sophistication",
+    "description"
+  ],
+  "attack-pattern--0570e335-6424-4cdf-8640-1e42561b2e07": [
+    "description"
+  ],
+  "attack-pattern--62aff33e-59a5-4cc1-9f90-80bf67d83658": [
+    "description"
+  ],
+  "attack-pattern--408e97aa-2171-4bad-8bba-091404e77549": [
+    "description"
+  ],
+  "attack-pattern--d23cccb2-7634-4366-bfbd-0fc333da387a": [
+    "description"
+  ],
+  "attack-pattern--2109b9be-ed93-4ec6-875c-185d0707348c": [
+    "description"
+  ],
+  "vulnerability--f61e804e-a04b-444d-9495-ef1834ea88e1": [
+    "description"
+  ],
+  "infrastructure--2b62d85e-d1bd-4e5f-b026-2ae63e9dbc00": [
+    "description"
+  ],
+  "indicator--847bf770-d1a8-4702-9da2-856814d58903": [
+    "pattern_version",
+    "name",
+    "indicator_types",
+    "description"
+  ],
+  "ipv4-addr--c5ea5d49-d2f6-5f70-af5b-c7bd780a9f0d": [
+    "spec_version"
+  ],
+  "domain-name--a35f1585-85d2-5212-b6e6-874f555a9bab": [
+    "spec_version"
+  ],
+  "relationship--6643c5cc-6704-4392-855d-43fa1317475e": [
+    "modified",
+    "created"
+  ],
+  "relationship--693928c6-26cd-4614-8fb2-e682abb31835": [
+    "modified",
+    "created"
+  ],
+  "relationship--248243f8-d7bd-4f3e-9d56-9fe7e40c5f5e": [
+    "modified",
+    "created"
+  ],
+  "relationship--0d4b9651-7667-4c79-9cbb-81b7a5bc1372": [
+    "modified",
+    "created"
+  ],
+  "relationship--0d0b5509-aed8-49da-b589-d219ca90a9d3": [
+    "modified",
+    "created"
+  ],
+  "relationship--405a655c-b099-4384-a560-7dba143b1787": [
+    "modified",
+    "created"
+  ],
+  "relationship--df118ef0-bc90-4852-b9ac-715ea67dc35b": [
+    "modified",
+    "created"
+  ],
+  "relationship--94e43c30-63db-45e0-a5d9-010c291db22e": [
+    "modified",
+    "created"
+  ],
+  "relationship--7de2c1a6-60ad-45ee-887c-bd5bf94a2f86": [
+    "modified",
+    "created"
+  ],
+  "threat-actor--f77867c3-7734-4cf1-bf49-274e3056d02c": [
+    "primary_motivation",
+    "sophistication",
+    "description"
+  ],
+  "attack-pattern--892df027-0ff3-40df-8967-dfd1e55b160c": [
+    "description"
+  ],
+  "attack-pattern--19a76035-17be-4b82-8b8b-f1f163c4b86b": [
+    "description"
+  ],
+  "attack-pattern--f5d50043-3cc9-4f8f-97d6-a19373f95f93": [
+    "description"
+  ],
+  "attack-pattern--1ff1995b-89c1-4666-a536-de8409151286": [
+    "description"
+  ],
+  "attack-pattern--a85f3d1a-02a0-4245-9c1d-6bd30f6e377f": [
+    "description"
+  ],
+  "vulnerability--55a7e21e-85bb-403c-b81a-565da977eff9": [
+    "description"
+  ],
+  "malware--dfb59d06-f0cb-41f6-aee1-54855048ecc2": [
+    "is_family",
+    "name",
+    "description"
+  ],
+  "indicator--028797ee-b3e9-42e5-9b98-2cb45369c953": [
+    "pattern_version",
+    "name",
+    "indicator_types",
+    "description"
+  ],
+  "ipv4-addr--f6e9e0f5-6e52-59a9-86fb-5a3b57c8facf": [
+    "spec_version"
+  ],
+  "domain-name--f1b821d8-281f-500d-bb63-df7fbe8096f5": [
+    "spec_version"
+  ],
+  "relationship--c2d40ac1-1bc3-4acf-a528-be1179a00551": [
+    "modified",
+    "created"
+  ],
+  "relationship--83043e6d-b687-41b7-a116-1e8877d07f2e": [
+    "modified",
+    "created"
+  ],
+  "relationship--fea70376-0b50-45ba-81f0-09e9ce59feb1": [
+    "modified",
+    "created"
+  ],
+  "relationship--7d9a5197-6774-4fdc-8a8a-ce16b5ff7d0f": [
+    "modified",
+    "created"
+  ],
+  "relationship--ac083ebd-9fa2-4581-b1c3-e7501582d9e4": [
+    "modified",
+    "created"
+  ],
+  "relationship--91ea97e4-039c-425c-9c42-9a90d0d9d59d": [
+    "modified",
+    "created"
+  ],
+  "relationship--82b7855d-4126-4768-80b9-3e03f85d5a77": [
+    "modified",
+    "created"
+  ],
+  "relationship--67eec135-1271-4d74-aa88-543a019c2a1c": [
+    "modified",
+    "created"
+  ],
+  "relationship--38c402ef-106f-433b-9549-af7351289232": [
+    "modified",
+    "created"
+  ],
+  "relationship--90f87d88-88e6-4278-b2bf-8e730e518bcb": [
+    "modified",
+    "created"
+  ],
+  "threat-actor--ffb5bc51-44f0-4734-8658-25c0834c7998": [
+    "primary_motivation",
+    "sophistication",
+    "description"
+  ],
+  "attack-pattern--05f7b4b5-0b8a-4fe3-8db2-973badd84ebd": [
+    "description"
+  ],
+  "attack-pattern--f36029b7-a74a-425a-a046-ad50f3bd4814": [
+    "description"
+  ],
+  "attack-pattern--7a5ccd2f-9cde-4a7e-9909-63ea58cfe191": [
+    "description"
+  ],
+  "attack-pattern--d6760755-4321-4b4b-8023-1b16567a496f": [
+    "description"
+  ],
+  "vulnerability--f578038a-4fd3-46cd-8cba-50ba5a5535a2": [
+    "description"
+  ],
+  "tool--a2995919-09de-4d90-8379-ee4444f1368c": [
+    "description"
+  ],
+  "indicator--8a34a7d1-8942-461c-a678-4bdd7fa7a5aa": [
+    "pattern_version",
+    "name",
+    "indicator_types",
+    "description"
+  ],
+  "ipv4-addr--d9666b03-b85c-5a43-b8ea-ce67b48b9e6d": [
+    "spec_version"
+  ],
+  "domain-name--7bfef58e-349b-5e5e-a447-0d22c3216194": [
+    "spec_version"
+  ],
+  "relationship--ccad2650-0682-4b61-9a63-096b7ce76377": [
+    "modified",
+    "created"
+  ],
+  "relationship--25cdcd63-904b-45cc-a123-45869ee61fb2": [
+    "modified",
+    "created"
+  ],
+  "relationship--3c75b3f0-c2db-4408-8dc5-4726750fad8d": [
+    "modified",
+    "created"
+  ],
+  "relationship--33bc3381-4ce1-47db-b52b-e579c10526cf": [
+    "modified",
+    "created"
+  ],
+  "relationship--63b53d8d-18d2-47f2-ae8e-34c35eb50528": [
+    "modified",
+    "created"
+  ],
+  "relationship--5a8b8290-7317-4a35-8bee-098e0456510d": [
+    "modified",
+    "created"
+  ],
+  "relationship--e58d7e51-ec42-4978-a420-c5c432900f79": [
+    "modified",
+    "created"
+  ],
+  "relationship--28a1dcf3-e865-4ed1-a52b-968c77b9aeef": [
+    "modified",
+    "created"
+  ]
+}

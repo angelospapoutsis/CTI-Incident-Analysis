@@ -1,0 +1,739 @@
+{
+  "type": "bundle",
+  "id": "bundle--97421160-2a30-412e-a8e8-986a4f752e2b",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "spec_version": "2.1",
+      "id": "threat-actor--ad470d52-a410-49a1-91ac-b84e341d5e38",
+      "created": "2026-03-04T09:00:00.000Z",
+      "modified": "2026-03-04T09:00:00.000Z",
+      "name": "LedgerMire",
+      "description": "Financially motivated criminal group that exploits internet-facing file-transfer systems to steal payment card and account data.",
+      "threat_actor_types": [
+        "crime-syndicate"
+      ],
+      "sophistication": "intermediate",
+      "primary_motivation": "personal-gain",
+      "personal_motivations": [
+        "financial gain"
+      ],
+      "labels": [
+        "criminal group",
+        "financially motivated"
+      ],
+      "resource_level": "low",
+      "aliases": [
+        "LedgerMire Group"
+      ],
+      "lang": "en-US",
+      "confidence": 0.8,
+      "last_seen": "2026-03-04T09:00:00.000Z",
+      "first_seen": "2026-02-20T09:00:00.000Z",
+      "roles": [
+        "exploiter"
+      ],
+      "external_references": [
+        {
+          "source_name": "Threat Intelligence Platform",
+          "url": "https://example.com/threat-intelligence-platform"
+        }
+      ],
+      "revoked": false,
+      "goals": [
+        "steal payment card and account data"
+      ],
+      "secondary_motivations": [
+        "gain financial advantage"
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--8fce184d-daf4-4358-94e6-ef061cf12cfc",
+      "created": "2026-03-04T09:00:00.000Z",
+      "modified": "2026-03-04T09:00:00.000Z",
+      "name": "File Transfer Gateway Path Traversal Exploitation",
+      "description": "The adversary sends crafted upload requests that abuse a path-traversal flaw in the file-transfer gateway to write files outside the intended directory.",
+      "labels": [
+        "exploit",
+        "path traversal"
+      ],
+      "aliases": [
+        "FTG PTE"
+      ],
+      "lang": "en-US",
+      "confidence": 0.9,
+      "external_references": [
+        {
+          "source_name": "Vulnerability Database",
+          "url": "https://example.com/vulnerability-database"
+        }
+      ],
+      "revoked": false
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--3b637773-dfd5-4c6b-ad82-4ff8124b1839",
+      "created": "2026-03-04T09:00:00.000Z",
+      "modified": "2026-03-04T09:00:00.000Z",
+      "name": "Web Shell Placement in Gateway Web Root",
+      "description": "The adversary writes a web shell into the gateway's web root so that it can run commands on the host through HTTP requests.",
+      "labels": [
+        "exploit",
+        "web shell"
+      ],
+      "aliases": [
+        "WSWG WR"
+      ],
+      "lang": "en-US",
+      "confidence": 0.8,
+      "external_references": [
+        {
+          "source_name": "Threat Intelligence Platform",
+          "url": "https://example.com/threat-intelligence-platform"
+        }
+      ],
+      "revoked": false
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--bcc65790-159d-4c63-9879-f971f73982a0",
+      "created": "2026-03-04T09:00:00.000Z",
+      "modified": "2026-03-04T09:00:00.000Z",
+      "name": "Local Service Account Creation",
+      "description": "The adversary creates a local service account on the compromised gateway to keep access independently of the exploited flaw.",
+      "labels": [
+        "exploit",
+        "local service account"
+      ],
+      "aliases": [
+        "LSAC"
+      ],
+      "lang": "en-US",
+      "confidence": 0.9,
+      "external_references": [
+        {
+          "source_name": "Vulnerability Database",
+          "url": "https://example.com/vulnerability-database"
+        }
+      ],
+      "revoked": false
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--487d4cb9-0075-4e1d-9f50-3d8c42651941",
+      "created": "2026-03-04T09:00:00.000Z",
+      "modified": "2026-03-04T09:00:00.000Z",
+      "name": "Payments Database Record Querying",
+      "description": "The adversary queries the payments database to collect customer account and card records.",
+      "labels": [
+        "exploit",
+        "payments database"
+      ],
+      "aliases": [
+        "PDBRQ"
+      ],
+      "lang": "en-US",
+      "confidence": 0.8,
+      "external_references": [
+        {
+          "source_name": "Threat Intelligence Platform",
+          "url": "https://example.com/threat-intelligence-platform"
+        }
+      ],
+      "revoked": false
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--90e3cd1b-51e3-4dcb-b9f4-240103a78bb5",
+      "created": "2026-03-04T09:00:00.000Z",
+      "modified": "2026-03-04T09:00:00.000Z",
+      "name": "Exfiltration over HTTPS to Staging Server",
+      "description": "The adversary transfers the collected records over HTTPS to an external server it controls.",
+      "labels": [
+        "exploit",
+        "exfiltration"
+      ],
+      "aliases": [
+        "EoH2SS"
+      ],
+      "lang": "en-US",
+      "confidence": 0.9,
+      "external_references": [
+        {
+          "source_name": "Vulnerability Database",
+          "url": "https://example.com/vulnerability-database"
+        }
+      ],
+      "revoked": false
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--f3e7afbd-7fd1-47ad-8426-7c02fabfa650",
+      "created": "2026-03-04T09:00:00.000Z",
+      "modified": "2026-03-04T09:00:00.000Z",
+      "name": "CVE-2026-31407",
+      "description": "Path-traversal flaw in the managed file-transfer gateway's upload handler that allows files to be written outside the intended directory.",
+      "labels": [
+        "vulnerability",
+        "path traversal"
+      ],
+      "lang": "en-US",
+      "confidence": 0.8,
+      "external_references": [
+        {
+          "source_name": "Vulnerability Database",
+          "url": "https://example.com/vulnerability-database"
+        }
+      ],
+      "revoked": false
+    },
+    {
+      "type": "infrastructure",
+      "spec_version": "2.1",
+      "id": "infrastructure--920cdc05-2f23-4166-8857-12661482a56c",
+      "created": "2026-03-04T09:00:00.000Z",
+      "modified": "2026-03-04T09:00:00.000Z",
+      "name": "LedgerMire Staging Server",
+      "description": "Actor-controlled server that received the exfiltrated payment records over HTTPS.",
+      "labels": [
+        "infrastructure",
+        "staging server"
+      ],
+      "aliases": [
+        "LMS Srvr"
+      ],
+      "lang": "en-US",
+      "confidence": 0.9,
+      "external_references": [
+        {
+          "source_name": "Threat Intelligence Platform",
+          "url": "https://example.com/threat-intelligence-platform"
+        }
+      ],
+      "revoked": false
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6b43cd9c-fef8-4080-84b6-d781e41a3c0f",
+      "created": "2026-03-04T09:00:00.000Z",
+      "modified": "2026-03-04T09:00:00.000Z",
+      "name": "LedgerMire staging server indicator",
+      "description": "Network indicator for the server that received the exfiltrated payment records.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '203.0.113.118']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-03-03T00:00:00.000Z",
+      "labels": [
+        "indicator",
+        "malicious activity"
+      ],
+      "lang": "en-US",
+      "confidence": 0.8,
+      "external_references": [
+        {
+          "source_name": "Threat Intelligence Platform",
+          "url": "https://example.com/threat-intelligence-platform"
+        }
+      ],
+      "revoked": false
+    },
+    {
+      "type": "ipv4-addr",
+      "spec_version": "2.1",
+      "id": "ipv4-addr--3e48e98c-cbd8-43ce-9d8c-af1fdc2ad599",
+      "value": "203.0.113.118"
+    },
+    {
+      "type": "domain-name",
+      "spec_version": "2.1",
+      "id": "domain-name--29ec63d5-36e3-4a3c-a5a4-35e0ea0d4e16",
+      "value": "vault-drop.ledgermire.example"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d65722f6-13de-4400-b004-57b30661b708",
+      "created": "2026-03-04T09:00:00.000Z",
+      "modified": "2026-03-04T09:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--ad470d52-a410-49a1-91ac-b84e341d5e38",
+      "target_ref": "infrastructure--920cdc05-2f23-4166-8857-12661482a56c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--fd421779-d4e9-43ab-b2a1-ede167e82df0",
+      "created": "2026-03-04T09:00:00.000Z",
+      "modified": "2026-03-04T09:00:00.000Z",
+      "relationship_type": "communicates-with",
+      "source_ref": "infrastructure--920cdc05-2f23-4166-8857-12661482a56c",
+      "target_ref": "ipv4-addr--3e48e98c-cbd8-43ce-9d8c-af1fdc2ad599"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--fb733009-959f-4f87-993c-b380668ad3c9",
+      "created": "2026-03-04T09:00:00.000Z",
+      "modified": "2026-03-04T09:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--6b43cd9c-fef8-4080-84b6-d781e41a3c0f",
+      "target_ref": "threat-actor--ad470d52-a410-49a1-91ac-b84e341d5e38"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e1db1c03-9413-484d-834d-0c375b17f607",
+      "created": "2026-03-04T09:00:00.000Z",
+      "modified": "2026-03-04T09:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--ad470d52-a410-49a1-91ac-b84e341d5e38",
+      "target_ref": "attack-pattern--8fce184d-daf4-4358-94e6-ef061cf12cfc"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--5abfe2df-d5e6-439d-9653-475be9b3f602",
+      "created": "2026-03-04T09:00:00.000Z",
+      "modified": "2026-03-04T09:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--ad470d52-a410-49a1-91ac-b84e341d5e38",
+      "target_ref": "attack-pattern--3b637773-dfd5-4c6b-ad82-4ff8124b1839"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--78d13374-a955-4b12-80d3-d09e0ab50cc2",
+      "created": "2026-03-04T09:00:00.000Z",
+      "modified": "2026-03-04T09:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--ad470d52-a410-49a1-91ac-b84e341d5e38",
+      "target_ref": "attack-pattern--bcc65790-159d-4c63-9879-f971f73982a0"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--83a96d9c-ff50-4d80-9389-b11914203250",
+      "created": "2026-03-04T09:00:00.000Z",
+      "modified": "2026-03-04T09:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--ad470d52-a410-49a1-91ac-b84e341d5e38",
+      "target_ref": "attack-pattern--487d4cb9-0075-4e1d-9f50-3d8c42651941"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e7d1f122-b385-4585-9f25-877137e79299",
+      "created": "2026-03-04T09:00:00.000Z",
+      "modified": "2026-03-04T09:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--ad470d52-a410-49a1-91ac-b84e341d5e38",
+      "target_ref": "attack-pattern--90e3cd1b-51e3-4dcb-b9f4-240103a78bb5"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--30bbe4a4-7f47-47b2-8896-1edcc633e5de",
+      "created": "2026-03-04T09:00:00.000Z",
+      "modified": "2026-03-04T09:00:00.000Z",
+      "relationship_type": "exploits",
+      "source_ref": "attack-pattern--8fce184d-daf4-4358-94e6-ef061cf12cfc",
+      "target_ref": "vulnerability--f3e7afbd-7fd1-47ad-8426-7c02fabfa650"
+    },
+    {
+      "type": "threat-actor",
+      "spec_version": "2.1",
+      "id": "threat-actor--dd335636-f7f1-44b8-9980-8e79e0e2f841",
+      "created": "2026-05-13T09:00:00.000Z",
+      "modified": "2026-05-13T09:00:00.000Z",
+      "name": "KilnShade",
+      "description": "State-sponsored group that targets industrial process systems in food and beverage manufacturing.",
+      "threat_actor_types": [
+        "nation-state"
+      ],
+      "sophistication": "advanced",
+      "primary_motivation": "organizational-gain"
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--237c88d5-c888-421b-8b47-3743da0b15e8",
+      "created": "2026-05-13T09:00:00.000Z",
+      "modified": "2026-05-13T09:00:00.000Z",
+      "name": "Historian Web Interface Authentication Bypass",
+      "description": "The adversary sends requests that bypass authentication on the process historian's web interface to gain access to it."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--e37dab2a-cb17-475a-9b06-d499794d227f",
+      "created": "2026-05-13T09:00:00.000Z",
+      "modified": "2026-05-13T09:00:00.000Z",
+      "name": "Backdoor Installation on Historian Host",
+      "description": "The adversary installs a backdoor on the historian host to keep remote access to it."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--0d6b4ce8-5515-4df1-9379-bac304accab1",
+      "created": "2026-05-13T09:00:00.000Z",
+      "modified": "2026-05-13T09:00:00.000Z",
+      "name": "Backdoor Command-and-Control Beaconing",
+      "description": "The adversary's backdoor beacons to an external address and retrieves commands from a domain the adversary controls."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--88aed077-8cf3-4ddc-b7ae-0f9e5eda6e04",
+      "created": "2026-05-13T09:00:00.000Z",
+      "modified": "2026-05-13T09:00:00.000Z",
+      "name": "Process Setpoint Modification",
+      "description": "The adversary changes the temperature setpoints that are sent to the production-line controllers."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--456cab3c-684b-4f64-8332-ace443c308b2",
+      "created": "2026-05-13T09:00:00.000Z",
+      "modified": "2026-05-13T09:00:00.000Z",
+      "name": "Audit Trail Clearing",
+      "description": "The adversary deletes the historian's audit trail records to remove evidence of its changes."
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--da958d60-afe6-41c9-af8b-606e460a26aa",
+      "created": "2026-05-13T09:00:00.000Z",
+      "modified": "2026-05-13T09:00:00.000Z",
+      "name": "CVE-2026-27719",
+      "description": "Authentication-bypass weakness in the process historian's web interface that grants access without valid credentials."
+    },
+    {
+      "type": "malware",
+      "spec_version": "2.1",
+      "id": "malware--f5cdd148-997c-4135-a2f5-222dc68556f4",
+      "created": "2026-05-13T09:00:00.000Z",
+      "modified": "2026-05-13T09:00:00.000Z",
+      "name": "BrineHook",
+      "description": "Backdoor installed on the process historian host that beacons to an external address and fetches commands from an actor-controlled domain.",
+      "malware_types": [
+        "backdoor"
+      ],
+      "is_family": true
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9821005f-709d-4c3c-90ca-1b783a2a0107",
+      "created": "2026-05-13T09:00:00.000Z",
+      "modified": "2026-05-13T09:00:00.000Z",
+      "name": "BrineHook C2 domain indicator",
+      "description": "Network indicator for the domain BrineHook fetches commands from.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'relay.kilnshade.example']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-05-12T00:00:00.000Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "spec_version": "2.1",
+      "id": "ipv4-addr--b6913e27-38d6-4f06-bebd-d50db8141fed",
+      "value": "198.51.100.73"
+    },
+    {
+      "type": "domain-name",
+      "spec_version": "2.1",
+      "id": "domain-name--528b4a53-a4c1-400e-9fb1-614924cf2dbc",
+      "value": "relay.kilnshade.example"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--20c52243-b375-4cd7-838b-816adcccc8e1",
+      "created": "2026-05-13T09:00:00.000Z",
+      "modified": "2026-05-13T09:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--dd335636-f7f1-44b8-9980-8e79e0e2f841",
+      "target_ref": "malware--f5cdd148-997c-4135-a2f5-222dc68556f4"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f7ad8428-1e11-4e72-b8ce-bdea492ef29b",
+      "created": "2026-05-13T09:00:00.000Z",
+      "modified": "2026-05-13T09:00:00.000Z",
+      "relationship_type": "targets",
+      "source_ref": "threat-actor--dd335636-f7f1-44b8-9980-8e79e0e2f841",
+      "target_ref": "vulnerability--da958d60-afe6-41c9-af8b-606e460a26aa"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--05dc6caa-c30f-4f81-b2c3-8d529eac1e70",
+      "created": "2026-05-13T09:00:00.000Z",
+      "modified": "2026-05-13T09:00:00.000Z",
+      "relationship_type": "communicates-with",
+      "source_ref": "malware--f5cdd148-997c-4135-a2f5-222dc68556f4",
+      "target_ref": "ipv4-addr--b6913e27-38d6-4f06-bebd-d50db8141fed"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--5469fc5f-2acc-4721-bc4e-d9e0c1e891a2",
+      "created": "2026-05-13T09:00:00.000Z",
+      "modified": "2026-05-13T09:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--9821005f-709d-4c3c-90ca-1b783a2a0107",
+      "target_ref": "malware--f5cdd148-997c-4135-a2f5-222dc68556f4"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--698bc24a-3651-4008-adbd-578574d17bcc",
+      "created": "2026-05-13T09:00:00.000Z",
+      "modified": "2026-05-13T09:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--dd335636-f7f1-44b8-9980-8e79e0e2f841",
+      "target_ref": "attack-pattern--237c88d5-c888-421b-8b47-3743da0b15e8"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--db8266be-1a7c-4817-98cc-c77baf5e8e0d",
+      "created": "2026-05-13T09:00:00.000Z",
+      "modified": "2026-05-13T09:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--dd335636-f7f1-44b8-9980-8e79e0e2f841",
+      "target_ref": "attack-pattern--e37dab2a-cb17-475a-9b06-d499794d227f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--4cbc5c31-a6bf-4303-9f3e-3558d1316f28",
+      "created": "2026-05-13T09:00:00.000Z",
+      "modified": "2026-05-13T09:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--dd335636-f7f1-44b8-9980-8e79e0e2f841",
+      "target_ref": "attack-pattern--0d6b4ce8-5515-4df1-9379-bac304accab1"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--cc8b5007-8124-47bd-a9f3-e19202076cbf",
+      "created": "2026-05-13T09:00:00.000Z",
+      "modified": "2026-05-13T09:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--dd335636-f7f1-44b8-9980-8e79e0e2f841",
+      "target_ref": "attack-pattern--88aed077-8cf3-4ddc-b7ae-0f9e5eda6e04"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--83f9366f-7f7c-475f-a53f-5cc634c918db",
+      "created": "2026-05-13T09:00:00.000Z",
+      "modified": "2026-05-13T09:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--dd335636-f7f1-44b8-9980-8e79e0e2f841",
+      "target_ref": "attack-pattern--456cab3c-684b-4f64-8332-ace443c308b2"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1c310e40-ee91-42f2-8c02-70268bf92327",
+      "created": "2026-05-13T09:00:00.000Z",
+      "modified": "2026-05-13T09:00:00.000Z",
+      "relationship_type": "exploits",
+      "source_ref": "attack-pattern--237c88d5-c888-421b-8b47-3743da0b15e8",
+      "target_ref": "vulnerability--da958d60-afe6-41c9-af8b-606e460a26aa"
+    },
+    {
+      "type": "threat-actor",
+      "spec_version": "2.1",
+      "id": "threat-actor--f23fec7e-cc08-4b25-a05d-b4ddc31dd4cd",
+      "created": "2026-08-20T09:00:00.000Z",
+      "modified": "2026-08-20T09:00:00.000Z",
+      "name": "HarborLull",
+      "description": "Criminal group that steals high-value cargo by tampering with logistics booking systems.",
+      "threat_actor_types": [
+        "criminal"
+      ],
+      "sophistication": "intermediate",
+      "primary_motivation": "personal-gain"
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--1b70cae7-b545-4cf7-90be-b0de79fe7766",
+      "created": "2026-08-20T09:00:00.000Z",
+      "modified": "2026-08-20T09:00:00.000Z",
+      "name": "Forged Single Sign-On Assertion Submission",
+      "description": "The adversary submits a forged, unsigned login assertion that the portal's single sign-on plugin accepts as valid for an administrator account."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--35ca6f69-707a-4945-bbbc-693e1ac2403a",
+      "created": "2026-08-20T09:00:00.000Z",
+      "modified": "2026-08-20T09:00:00.000Z",
+      "name": "Network Tunnel Establishment with Tunnelling Utility",
+      "description": "The adversary runs a tunnelling utility on the compromised portal server to relay traffic between its own infrastructure and the internal network."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--f14bf2db-fc5b-461d-821b-e7edfddc8f2b",
+      "created": "2026-08-20T09:00:00.000Z",
+      "modified": "2026-08-20T09:00:00.000Z",
+      "name": "Shipment Record Delivery Address Modification",
+      "description": "The adversary edits shipment records to replace the delivery addresses of selected bookings."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--f6cb76e9-9576-4c6d-aeed-9d7f1a8790fd",
+      "created": "2026-08-20T09:00:00.000Z",
+      "modified": "2026-08-20T09:00:00.000Z",
+      "name": "Portal Access Log Deletion",
+      "description": "The adversary deletes the portal's access logs to remove evidence of its activity."
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--e2660b71-b9d9-48ef-a21c-d01a87005024",
+      "created": "2026-08-20T09:00:00.000Z",
+      "modified": "2026-08-20T09:00:00.000Z",
+      "name": "CVE-2026-38862",
+      "description": "Flaw in the customer portal's single sign-on plugin that accepts unsigned login assertions."
+    },
+    {
+      "type": "tool",
+      "spec_version": "2.1",
+      "id": "tool--669750cb-3b77-490a-84d4-033e204b152e",
+      "created": "2026-08-20T09:00:00.000Z",
+      "modified": "2026-08-20T09:00:00.000Z",
+      "name": "TunnelKite",
+      "description": "Open-source tunnelling utility run on the compromised portal server to relay traffic to the actor's infrastructure."
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4fa1d1f7-1abb-4713-b768-744b45513055",
+      "created": "2026-08-20T09:00:00.000Z",
+      "modified": "2026-08-20T09:00:00.000Z",
+      "name": "TunnelKite relay indicator",
+      "description": "Network indicator for the relay address TunnelKite connected to.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '192.0.2.140']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "spec_version": "2.1",
+      "id": "ipv4-addr--a18df011-ca51-4a91-a5b4-3f49c8f6c5dc",
+      "value": "192.0.2.140"
+    },
+    {
+      "type": "domain-name",
+      "spec_version": "2.1",
+      "id": "domain-name--43a9d773-df69-4c63-aeef-7ba13c6e1ffb",
+      "value": "manifests.harborlull.example"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--cf384286-9316-4250-bebf-9eb1398aa4b4",
+      "created": "2026-08-20T09:00:00.000Z",
+      "modified": "2026-08-20T09:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--f23fec7e-cc08-4b25-a05d-b4ddc31dd4cd",
+      "target_ref": "tool--669750cb-3b77-490a-84d4-033e204b152e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0ec47b1a-58d9-466d-aaed-e94a03372a3b",
+      "created": "2026-08-20T09:00:00.000Z",
+      "modified": "2026-08-20T09:00:00.000Z",
+      "relationship_type": "communicates-with",
+      "source_ref": "tool--669750cb-3b77-490a-84d4-033e204b152e",
+      "target_ref": "ipv4-addr--a18df011-ca51-4a91-a5b4-3f49c8f6c5dc"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b45c6e46-4f0d-415b-a4e3-d9b692a9746f",
+      "created": "2026-08-20T09:00:00.000Z",
+      "modified": "2026-08-20T09:00:00.000Z",
+      "relationship_type": "targets",
+      "source_ref": "threat-actor--f23fec7e-cc08-4b25-a05d-b4ddc31dd4cd",
+      "target_ref": "vulnerability--e2660b71-b9d9-48ef-a21c-d01a87005024"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--9000ebe3-c95c-434f-91fb-326f771d2f82",
+      "created": "2026-08-20T09:00:00.000Z",
+      "modified": "2026-08-20T09:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--f23fec7e-cc08-4b25-a05d-b4ddc31dd4cd",
+      "target_ref": "attack-pattern--1b70cae7-b545-4cf7-90be-b0de79fe7766"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--70c1d4a4-81f9-43d5-9e26-ec165ab66d52",
+      "created": "2026-08-20T09:00:00.000Z",
+      "modified": "2026-08-20T09:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--f23fec7e-cc08-4b25-a05d-b4ddc31dd4cd",
+      "target_ref": "attack-pattern--35ca6f69-707a-4945-bbbc-693e1ac2403a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--fdcda0fb-e584-4ff6-918d-fed3bc64b351",
+      "created": "2026-08-20T09:00:00.000Z",
+      "modified": "2026-08-20T09:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--f23fec7e-cc08-4b25-a05d-b4ddc31dd4cd",
+      "target_ref": "attack-pattern--f14bf2db-fc5b-461d-821b-e7edfddc8f2b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--5c4123c8-5592-453e-bfdc-ba15ab8cea85",
+      "created": "2026-08-20T09:00:00.000Z",
+      "modified": "2026-08-20T09:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--f23fec7e-cc08-4b25-a05d-b4ddc31dd4cd",
+      "target_ref": "attack-pattern--f6cb76e9-9576-4c6d-aeed-9d7f1a8790fd"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--3f19ab17-0d28-472c-a27e-1b8c33a76eee",
+      "created": "2026-08-20T09:00:00.000Z",
+      "modified": "2026-08-20T09:00:00.000Z",
+      "relationship_type": "exploits",
+      "source_ref": "attack-pattern--1b70cae7-b545-4cf7-90be-b0de79fe7766",
+      "target_ref": "vulnerability--e2660b71-b9d9-48ef-a21c-d01a87005024"
+    }
+  ]
+}

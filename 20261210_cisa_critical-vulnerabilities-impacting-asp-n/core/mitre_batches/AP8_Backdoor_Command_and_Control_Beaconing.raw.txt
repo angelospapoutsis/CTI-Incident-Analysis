@@ -1,0 +1,417 @@
+{
+  "name": "PHARMACEUTICAL_RD_AND_CLINICAL_TRIAL_SECURITY TTP Mapping",
+  "versions": {
+    "attack": "19",
+    "navigator": "5.2.0",
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "Mapped threat tactics, techniques and procedures from a pharmaceutical RD and clinical trial security report.",
+  "techniques": [
+    {
+      "techniqueID": "T1568",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"The adversary's backdoor beacons to an external address and retrieves commands from a domain the adversary controls.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "AP8"
+        },
+        {
+          "name": "source_quote",
+          "value": "The adversary's backdoor beacons to an external address and retrieves commands from a domain the adversary controls."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP8"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1059",
+      "tactic": "execution",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may abuse command and script interpreters to execute commands, scripts, or binaries.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "AP8"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may abuse command and script interpreters to execute commands, scripts, or binaries."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP8"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1651",
+      "tactic": "execution",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may abuse cloud management services to execute commands within virtual machines.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "AP8"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may abuse cloud management services to execute commands within virtual machines."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP8"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1071.004",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may communicate using the Domain Name System (DNS) application layer protocol to avoid detection/network filtering by blending in with existing traffic.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "AP8"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may communicate using the Domain Name System (DNS) application layer protocol to avoid detection/network filtering by blending in with existing traffic."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP8"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1001.003",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may impersonate legitimate protocols or web service traffic to disguise command and control activity and thwart analysis efforts.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "AP8"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may impersonate legitimate protocols or web service traffic to disguise command and control activity and thwart analysis efforts."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP8"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1569.002",
+      "tactic": "execution",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may abuse the Windows service control manager to execute malicious commands or payloads.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "AP8"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may abuse the Windows service control manager to execute malicious commands or payloads."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP8"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1105",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may transfer tools or other files from an external system into a compromised environment.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "AP8"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may transfer tools or other files from an external system into a compromised environment."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP8"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1518",
+      "tactic": "discovery",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may attempt to get a listing of software and software versions that are installed on a system or in a cloud environment.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "AP8"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may attempt to get a listing of software and software versions that are installed on a system or in a cloud environment."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP8"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1557",
+      "tactic": "credential-access, collection",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may attempt to position themselves between two or more networked devices using an adversary-in-the-middle (AiTM) technique.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "AP8"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may attempt to position themselves between two or more networked devices using an adversary-in-the-middle (AiTM) technique."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP8"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1078.002",
+      "tactic": "stealth, persistence, privilege-escalation, initial-access",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may obtain and abuse credentials of a domain account as a means of gaining Initial Access, Persistence, Privilege Escalation, or Defense Evasion.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "AP8"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may obtain and abuse credentials of a domain account as a means of gaining Initial Access, Persistence, Privilege Escalation, or Defense Evasion."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP8"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1584",
+      "tactic": "resource-development",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may compromise third-party infrastructure that can be used during targeting.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "AP8"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may compromise third-party infrastructure that can be used during targeting."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP8"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1071",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may communicate using OSI application layer protocols to avoid detection/network filtering by blending in with existing traffic.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "AP8"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may communicate using OSI application layer protocols to avoid detection/network filtering by blending in with existing traffic."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP8"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1583",
+      "tactic": "resource-development",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may buy, lease, rent, or obtain infrastructure that can be used during targeting.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "AP8"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may buy, lease, rent, or obtain infrastructure that can be used during targeting."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP8"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1078",
+      "tactic": "stealth, persistence, privilege-escalation, initial-access",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Adversaries may obtain and abuse credentials of existing accounts as a means of gaining Initial Access, Persistence, Privilege Escalation, or Defense Evasion.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "AP8"
+        },
+        {
+          "name": "source_quote",
+          "value": "Adversaries may obtain and abuse credentials of existing accounts as a means of gaining Initial Access, Persistence, Privilege Escalation, or Defense Evasion."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP8"
+        }
+      ]
+    }
+  ],
+  "gradient": {
+    "colors": ["#ff6666", "#ffe766", "#8ec843"],
+    "minValue": 0,
+    "maxValue": 100
+  },
+  "legendItems": [
+    {
+      "label": "High confidence",
+      "color": "#8ec843"
+    },
+    {
+      "label": "Medium confidence",
+      "color": "#ffe766"
+    },
+    {
+      "label": "Low confidence",
+      "color": "#ff6666"
+    }
+  ],
+  "layout": {
+    "layout": "side",
+    "showID": true,
+    "showName": true,
+    "expandedSubtechniques": "annotated"
+  },
+  "selectTechniquesAcrossTactics": true,
+  "selectSubtechniquesWithParent": false
+}
