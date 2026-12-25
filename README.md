@@ -13,3 +13,4 @@ Each incident folder states its source and the exact input the pipeline was give
 | 2026-12-10 | 2026-025: Critical Vulnerability in F5 BIG-IP Access Policy Manager, CERT-EU | [20261210_cert-eu_2026-025-critical-vulnerability-in-f5-bi](20261210_cert-eu_2026-025-critical-vulnerability-in-f5-bi/README.md) |
 | 2026-12-10 | 2026-026: Critical Code Injection Vulnerability in Cisco Secure Email Gateway, CERT-EU | [20261210_cert-eu_2026-026-critical-code-injection-vulnera](20261210_cert-eu_2026-026-critical-code-injection-vulnera/README.md) |
 | 2026-12-10 | 2026-027: Critical Vulnerabilities in Citrix NetScaler Products, CERT-EU | [20261210_cert-eu_2026-027-critical-vulnerabilities-in-cit](20261210_cert-eu_2026-027-critical-vulnerabilities-in-cit/README.md) |
+| 2026-12-17 | 2026-028: Critical Vulnerability in Cisco ASA and FTD, CERT-EU | [20261217_cert-eu_2026-028-critical-vulnerability-in-cisco](20261217_cert-eu_2026-028-critical-vulnerability-in-cisco/README.md) |
