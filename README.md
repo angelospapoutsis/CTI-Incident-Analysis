@@ -2,7 +2,30 @@
 
 Cyber threat intelligence products generated from public incident reports by a local LLM pipeline. For each incident the pipeline builds a validated STIX 2.1 bundle mapped to MITRE ATT&CK, then tactical, operational and strategic products on top of it. Only results are published here, not the pipeline.
 
-Each incident folder states its source and the exact input the pipeline was given, and shows the output of every step, with what the step does and why.
+## What the pipeline does
+
+```mermaid
+flowchart TD
+    R["Public report<br/>CISA, CERT-EU, NCSC UK"] --> G
+    subgraph CORE["Core: from report to STIX bundle"]
+        G["Generation<br/>the model writes a STIX 2.1 bundle from the report"]
+        V["Validation and repair<br/>schema checks, the model repairs, second check"]
+        H["Hallucination check, valid identifiers, score"]
+        M["ATT&amp;CK mapping<br/>candidates by embedding search, the model picks, code checks"]
+        E["Enrichment<br/>ATT&amp;CK mitigations and groups, MISP tags"]
+        G --> V --> H --> M --> E
+    end
+    E --> B[("Final STIX 2.1 bundle")]
+    B --> T["Tactical<br/>for detection engineers and hunters<br/>hunt leads, hypotheses, detection rules"]
+    B --> O["Operational<br/>for the SOC lead, incident response and the TI team<br/>threat assessment, actor profile, attack flow, mitigation plan"]
+    B --> S["Strategic<br/>for the CISO and the board<br/>executive brief, exposure checklist, resilience gaps"]
+    T -. reports .-> S
+    O -. reports .-> S
+```
+
+## Incidents
+
+Each incident folder states its source, the result of the run and the problems found in it, and links the final STIX 2.1 bundle and the reports of the other stages.
 
 | Published by source | Incident | Folder |
 |---|---|---|
