@@ -1,0 +1,14 @@
+{
+  "id": "20261210_cert-eu_2026-026-critical-code-injection-vulnera",
+  "url": "https://cert.europa.eu/publications/security-advisories/2026-026/",
+  "title": "2026-026: Critical Code Injection Vulnerability in Cisco Secure Email Gateway",
+  "publisher": "CERT-EU",
+  "licence": "CC BY 4.0",
+  "published": "2026-12-10",
+  "read": "2026-12-22T15:52:09+00:00",
+  "age_days_when_read": 12,
+  "words": 917,
+  "words_on_page": 917,
+  "cut": false,
+  "sha256": "fbdc26a8878ec30661d212efdeeda3a8aa48a9466c0707c2779ecec08ba0e064"
+}

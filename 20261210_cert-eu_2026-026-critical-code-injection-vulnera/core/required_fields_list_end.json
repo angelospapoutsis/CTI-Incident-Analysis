@@ -1,0 +1,109 @@
+{
+  "threat-actor--98ee0266-ef36-43cd-90ca-c57074a99467": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name",
+    "threat_actor_types"
+  ],
+  "attack-pattern--58460989-95ed-4ea5-b33a-76832bc947e8": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "attack-pattern--ae4374ad-dfce-4a83-a734-9f9c2a09368c": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "vulnerability--789484d5-23b1-4083-b699-df4762aa29ef": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "infrastructure--f4ab4a97-f873-4a58-8084-8f87c8f88570": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name",
+    "infrastructure_types"
+  ],
+  "software--0fadc575-6a0a-416e-b4ea-d6b2b391c5e2": [
+    "type",
+    "id",
+    "name"
+  ],
+  "indicator--001da022-7f6e-4c22-9b0d-960326ab2774": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "pattern",
+    "pattern_type",
+    "valid_from"
+  ],
+  "indicator--dff09e1e-7e1e-4306-b39d-f830645a1814": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "pattern",
+    "pattern_type",
+    "valid_from"
+  ],
+  "indicator--e238f347-9422-4a8d-8374-ba90d9f02306": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "pattern",
+    "pattern_type",
+    "valid_from"
+  ],
+  "tool--96f6e226-8195-455b-89f9-937e81fb273c": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name",
+    "tool_types"
+  ],
+  "tool--bc16e1af-7092-44fb-bcba-385bb4d8fb60": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name",
+    "tool_types"
+  ],
+  "email-message--9b487df2-2c4f-411f-a903-a32246450561": [
+    "type",
+    "id"
+  ],
+  "email-message--fc2f00d0-b2fc-4610-8f51-29a31c1cbb5c": [
+    "type",
+    "id"
+  ],
+  "email-message--a3b10128-3c0b-4306-a672-c7ecbbbe3d14": [
+    "type",
+    "id"
+  ]
+}

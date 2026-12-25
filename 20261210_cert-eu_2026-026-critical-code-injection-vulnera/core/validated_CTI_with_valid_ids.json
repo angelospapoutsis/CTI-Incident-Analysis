@@ -1,0 +1,639 @@
+{
+  "type": "bundle",
+  "id": "bundle--763b3728-71f8-4f26-981a-144e39ee70e0",
+  "spec_version": "2.1",
+  "created_by_ref": "organization--c8f2e4d1-7b6a-4f8d-a1e2-9c3d4f5e6a7b",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--98ee0266-ef36-43cd-90ca-c57074a99467",
+      "spec_version": "2.1",
+      "created": "2026-12-10T13:36:06Z",
+      "modified": "2026-12-10T13:36:06Z",
+      "name": "Unknown Threat Actor (Cisco Secure Email Gateway Exploiter)",
+      "description": "Unauthenticated remote attacker exploiting CVE-2026-131530 in Cisco AsyncOS Software for Secure Email Gateway to execute arbitrary code with root privileges.",
+      "threat_actor_types": [
+        "criminal"
+      ],
+      "sophistication": "intermediate",
+      "primary_motivation": "financial-gain",
+      "goals": [
+        "privilege-escalation",
+        "data-theft"
+      ],
+      "confidence": "high",
+      "external_references": [
+        {
+          "source_name": "Cisco Security Advisory",
+          "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
+        }
+      ],
+      "lang": "en"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--58460989-95ed-4ea5-b33a-76832bc947e8",
+      "spec_version": "2.1",
+      "created": "2026-12-10T13:36:06Z",
+      "modified": "2026-12-10T13:36:06Z",
+      "name": "Crafted Email with Arbitrary Code in SMTP Headers",
+      "description": "The adversary sends a crafted email containing arbitrary code hidden in certain SMTP headers to exploit the Anti-Spam engine's parsing logic.",
+      "confidence": 100,
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1659",
+          "url": "https://attack.mitre.org/techniques/T1659",
+          "description": "Content Injection"
+        }
+      ],
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "initial-access"
+        }
+      ],
+      "labels": [
+        "misp-galaxy:mitre-attack-pattern=\"Content Injection - T1659\""
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--ae4374ad-dfce-4a83-a734-9f9c2a09368c",
+      "spec_version": "2.1",
+      "created": "2026-12-10T13:36:06Z",
+      "modified": "2026-12-10T13:36:06Z",
+      "name": "Arbitrary Code Injection via Anti-Spam Engine",
+      "description": "The adversary injects arbitrary code into the Anti-Spam engine, leading to command execution with root privileges on the underlying operating system.",
+      "confidence": 66,
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1569",
+          "url": "https://attack.mitre.org/techniques/T1569",
+          "description": "System Services"
+        }
+      ],
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "execution"
+        }
+      ],
+      "labels": [
+        "misp-galaxy:mitre-attack-pattern=\"System Services - T1569\""
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--789484d5-23b1-4083-b699-df4762aa29ef",
+      "spec_version": "2.1",
+      "created": "2026-12-10T13:36:06Z",
+      "modified": "2026-12-10T13:36:06Z",
+      "name": "CVE-2026-131530",
+      "description": "Code injection vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Secure Email Gateway due to insufficient protections in email headers parsing logic.",
+      "cvss_score_source": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+      "cvss_version": "3.1",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "confidence": "high"
+    },
+    {
+      "type": "infrastructure",
+      "id": "infrastructure--f4ab4a97-f873-4a58-8084-8f87c8f88570",
+      "spec_version": "2.1",
+      "created": "2026-12-10T13:36:06Z",
+      "modified": "2026-12-10T13:36:06Z",
+      "name": "Cisco Secure Email Gateway Appliance",
+      "description": "Physical or virtual appliance running Cisco AsyncOS Software for Secure Email Gateway with vulnerable Anti-Spam engine versions.",
+      "infrastructure_types": [
+        "command-and-control"
+      ],
+      "confidence": "high"
+    },
+    {
+      "type": "software",
+      "id": "software--0fadc575-6a0a-416e-b4ea-d6b2b391c5e2",
+      "spec_version": "2.1",
+      "created": "2026-12-10T13:36:06Z",
+      "modified": "2026-12-10T13:36:06Z",
+      "name": "Cisco AsyncOS Software for Secure Email Gateway Anti-Spam Engine (versions < 3.13.3-118)",
+      "description": "Anti-Spam engine component of Cisco AsyncOS Software for Secure Email Gateway with insufficient protections in email headers parsing logic.",
+      "version": "< 3.13.3-118",
+      "vendor": "Cisco"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--001da022-7f6e-4c22-9b0d-960326ab2774",
+      "spec_version": "2.1",
+      "created": "2026-12-10T13:36:06Z",
+      "modified": "2026-12-10T13:36:06Z",
+      "name": "Cisco Secure Email Gateway Anti-Spam Engine Version Check Command",
+      "description": "Command used to check the version of the Anti-Spam engine running on Cisco Secure Email Gateway.",
+      "indicator_types": [
+        "administrative"
+      ],
+      "pattern": "[cli-command:value = 'antispamstatus ironport' OR cli-command:value = 'antispamstatus multiscan']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-12-09T00:00:00Z"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--dff09e1e-7e1e-4306-b39d-f830645a1814",
+      "spec_version": "2.1",
+      "created": "2026-12-10T13:36:06Z",
+      "modified": "2026-12-10T13:36:06Z",
+      "name": "Cisco Secure Email Gateway Compromise Indicator",
+      "description": "Log message indicating a suspected compromise on Cisco Secure Email Gateway.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[log-message:value = 'System Security: Suspected compromise indicator was found. Contact TAC for further recommendations.' OR log-message:value = 'System Security: Security scan did not complete. Contact TAC for further recommendations.']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-12-09T00:00:00Z"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--e238f347-9422-4a8d-8374-ba90d9f02306",
+      "spec_version": "2.1",
+      "created": "2026-12-10T13:36:06Z",
+      "modified": "2026-12-10T13:36:06Z",
+      "name": "Cisco Secure Email Gateway No Compromise Indicator",
+      "description": "Log message indicating no compromise was detected on Cisco Secure Email Gateway.",
+      "indicator_types": [
+        "benign"
+      ],
+      "pattern": "[log-message:value = 'System Security: No compromise indicator was found.']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-12-09T00:00:00Z"
+    },
+    {
+      "type": "tool",
+      "id": "tool--96f6e226-8195-455b-89f9-937e81fb273c",
+      "spec_version": "2.1",
+      "created": "2026-12-10T13:36:06Z",
+      "modified": "2026-12-10T13:36:06Z",
+      "name": "antispamstatus ironport",
+      "description": "Command to check the version of IronPort Anti-Spam engine.",
+      "tool_types": [
+        "information-gathering"
+      ],
+      "confidence": "high"
+    },
+    {
+      "type": "tool",
+      "id": "tool--bc16e1af-7092-44fb-bcba-385bb4d8fb60",
+      "spec_version": "2.1",
+      "created": "2026-12-10T13:36:06Z",
+      "modified": "2026-12-10T13:36:06Z",
+      "name": "antispamstatus multiscan",
+      "description": "Command to check the version of Cisco Intelligent Multi-Scan Anti-Spam engine.",
+      "tool_types": [
+        "information-gathering"
+      ],
+      "confidence": "high"
+    },
+    {
+      "type": "email-message",
+      "id": "email-message--9b487df2-2c4f-411f-a903-a32246450561",
+      "spec_version": "2.1",
+      "created": "2026-12-10T13:36:06Z",
+      "modified": "2026-12-10T13:36:06Z",
+      "value": "System Security: Suspected compromise indicator was found. Contact TAC for further recommendations."
+    },
+    {
+      "type": "email-message",
+      "id": "email-message--fc2f00d0-b2fc-4610-8f51-29a31c1cbb5c",
+      "spec_version": "2.1",
+      "created": "2026-12-10T13:36:06Z",
+      "modified": "2026-12-10T13:36:06Z",
+      "value": "System Security: Security scan did not complete. Contact TAC for further recommendations."
+    },
+    {
+      "type": "email-message",
+      "id": "email-message--a3b10128-3c0b-4306-a672-c7ecbbbe3d14",
+      "spec_version": "2.1",
+      "created": "2026-12-10T13:36:06Z",
+      "modified": "2026-12-10T13:36:06Z",
+      "value": "System Security: No compromise indicator was found."
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--fbcbf65b-3a3e-5a5a-a308-67d0db245d8b",
+      "created": "2026-12-22T16:23:51.613Z",
+      "modified": "2026-12-22T16:23:51.613Z",
+      "abstract": "ATT&CK v19 mapping evidence: T1569 (System Services)",
+      "content": "The vulnerability could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system by sending a crafted email through an affected device [1].",
+      "confidence": 66,
+      "object_refs": [
+        "attack-pattern--ae4374ad-dfce-4a83-a734-9f9c2a09368c"
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--3dfb5ed9-93ff-5f05-b398-0caaa2379fd0",
+      "created": "2026-12-22T16:23:51.613Z",
+      "modified": "2026-12-22T16:23:51.613Z",
+      "abstract": "ATT&CK v19 mapping evidence: T1659 (Content Injection)",
+      "content": "An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device.",
+      "confidence": 100,
+      "object_refs": [
+        "attack-pattern--58460989-95ed-4ea5-b33a-76832bc947e8"
+      ]
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--3e1752f8-0826-50b4-9362-f6d4a5774aa9",
+      "created": "2026-12-22T16:23:51.613Z",
+      "modified": "2026-12-22T16:23:51.613Z",
+      "name": "MoustachedBouncer",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "G1019",
+          "url": "https://attack.mitre.org/groups/G1019"
+        }
+      ],
+      "description": "[MoustachedBouncer](https://attack.mitre.org/groups/G1019) is a cyberespionage group that has been active since at least 2014 targeting foreign embassies in Belarus.(Citation: MoustachedBouncer ESET August 2023)",
+      "labels": [
+        "misp-galaxy:mitre-intrusion-set=\"MoustachedBouncer - G1019\""
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--573a6732-e8e3-5299-b0b4-d11d940a571d",
+      "created": "2026-12-22T16:23:51.613Z",
+      "modified": "2026-12-22T16:23:51.613Z",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--3e1752f8-0826-50b4-9362-f6d4a5774aa9",
+      "target_ref": "attack-pattern--58460989-95ed-4ea5-b33a-76832bc947e8",
+      "description": "G1019 uses T1659 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--c2c71207-d8fe-5cd9-9d09-09453b5b544a",
+      "created": "2026-12-22T16:23:51.613Z",
+      "modified": "2026-12-22T16:23:51.613Z",
+      "name": "Storm-1811",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "G1046",
+          "url": "https://attack.mitre.org/groups/G1046"
+        }
+      ],
+      "labels": [
+        "misp-galaxy:mitre-intrusion-set=\"Storm-1811 - G1046\""
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--e09f01d6-7e03-5c0c-8bf7-231960ad3a95",
+      "created": "2026-12-22T16:23:51.613Z",
+      "modified": "2026-12-22T16:23:51.613Z",
+      "abstract": "G1046 was matched by resemblance, not by a MITRE ATT&CK relationship",
+      "content": "MITRE ATT&CK v19 records no link between G1046 and any technique confirmed in this report. It appears here because its ATT&CK description resembles the behaviour as restated for the search, at a cosine similarity of 0.486. That is a suggestion to consider, not a recorded fact.",
+      "object_refs": [
+        "intrusion-set--c2c71207-d8fe-5cd9-9d09-09453b5b544a"
+      ]
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--6fa1f8f0-78ef-5d2a-ab6a-eb7bf7ae464e",
+      "created": "2026-12-22T16:23:51.613Z",
+      "modified": "2026-12-22T16:23:51.613Z",
+      "name": "TA578",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "G1038",
+          "url": "https://attack.mitre.org/groups/G1038"
+        }
+      ],
+      "labels": [
+        "misp-galaxy:mitre-intrusion-set=\"TA578 - G1038\""
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--1203de97-acc5-5f61-a5cd-d0f0398c1839",
+      "created": "2026-12-22T16:23:51.613Z",
+      "modified": "2026-12-22T16:23:51.613Z",
+      "abstract": "G1038 was matched by resemblance, not by a MITRE ATT&CK relationship",
+      "content": "MITRE ATT&CK v19 records no link between G1038 and any technique confirmed in this report. It appears here because its ATT&CK description resembles the behaviour as restated for the search, at a cosine similarity of 0.459. That is a suggestion to consider, not a recorded fact.",
+      "object_refs": [
+        "intrusion-set--6fa1f8f0-78ef-5d2a-ab6a-eb7bf7ae464e"
+      ]
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--7025901b-a8bb-5601-b305-767a6fef5b76",
+      "created": "2026-12-22T16:23:51.613Z",
+      "modified": "2026-12-22T16:23:51.613Z",
+      "name": "User Account Management",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "M1018",
+          "url": "https://attack.mitre.org/mitigations/M1018"
+        }
+      ],
+      "description": "User Account Management involves implementing and enforcing policies for the lifecycle of user accounts, including creation, modification, and deactivation. Proper account management reduces the attack surface by limiting unauthorized access, managing account privileges, and ensuring accounts are used according to organizational policies. This mitigation can be implemented through the following measures: Enforcing the Principle of Least Privilege - Implementation: Assign users only the minimum permissions required to perform their job functions. Regularly audit accounts to ensure no excess permissions are granted. - Use Case: Reduces the risk of privilege escalation by ensuring accounts cannot perform unauthorized actions. Implementing Strong Password Policies - Implementation: Enforce password complexity requirements (e.g., length, character types). Require password expiration every 90 days and disallow password reuse. - Use Case: Prevents adversaries from gaining unauthorized access through password guessing or brute force attacks. Managing Dormant and Orphaned Accounts - Implementation: Implement automated workflows to disable accounts after a set period of inactivity (e.g., 30 days). Remove orphaned accounts (e.g., accounts without an assigned owner) during regular account audits. - Use Case: Eliminates dormant accounts that could be exploited by attackers. Account Lockout Policies - Implementation: Configure account lockout thresholds (e.g., lock accounts after five failed login attempts). Set lockout durations to a minimum of 15 minutes. - Use Case: Mitigates automated attack techniques that rely on repeated login attempts. Multi-Factor Authentication (MFA) for High-Risk Accounts - Implementation: Require MFA for all administrative accounts and high-risk users. Use MFA mechanisms like hardware tokens, authenticator apps, or biometrics. - Use Case: Prevents unauthorized access, even if credentials are stolen. Restricting Interactive Logins - Implementation: Restrict interactive logins for privileged accounts to specific secure systems or management consoles. Use group policies to enforce logon restrictions. - Use Case: Protects sensitive accounts from misuse or exploitation. *Tools for Implementation* Built-in Tools: - Microsoft Active Directory (AD): Centralized account management and RBAC enforcement. - Group Policy Object (GPO): Enforce password policies, logon restrictions, and account lockout policies. Identity and Access Management (IAM) Tools: - Okta: Centralized user provisioning, MFA, and SSO integration. - Microsoft Azure Active Directory: Provides advanced account lifecycle management, role-based access, and conditional access policies. Privileged Account Management (PAM): - CyberArk, BeyondTrust, Thycotic: Manage and monitor privileged account usage, enforce session recording, and JIT access.",
+      "labels": [
+        "misp-galaxy:mitre-course-of-action=\"User Account Management - M1018\""
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0846ab73-e329-5c7e-ba99-ebc4ca0fff10",
+      "created": "2026-12-22T16:23:51.613Z",
+      "modified": "2026-12-22T16:23:51.613Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--7025901b-a8bb-5601-b305-767a6fef5b76",
+      "target_ref": "attack-pattern--ae4374ad-dfce-4a83-a734-9f9c2a09368c",
+      "description": "M1018 mitigates T1569 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--563a9353-5c53-596f-b35f-3b905c7a34fa",
+      "created": "2026-12-22T16:23:51.613Z",
+      "modified": "2026-12-22T16:23:51.613Z",
+      "name": "Restrict Web-Based Content",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "M1021",
+          "url": "https://attack.mitre.org/mitigations/M1021"
+        }
+      ],
+      "description": "Restricting web-based content involves enforcing policies and technologies that limit access to potentially malicious websites, unsafe downloads, and unauthorized browser behaviors. This can include URL filtering, download restrictions, script blocking, and extension control to protect against exploitation, phishing, and malware delivery. This mitigation can be implemented through the following measures: Deploy Web Proxy Filtering: - Use solutions to filter web traffic based on categories, reputation, and content types. - Enforce policies that block unsafe websites or file types at the gateway level. Enable DNS-Based Filtering: - Implement tools to restrict access to domains associated with malware or phishing campaigns. - Use public DNS filtering services to enhance protection. Enforce Content Security Policies (CSP): - Configure CSP headers on internal and external web applications to restrict script execution, iframe embedding, and cross-origin requests. Control Browser Features: - Disable unapproved browser features like automatic downloads, developer tools, or unsafe scripting. - Enforce policies through tools like Group Policy Management to control browser settings. Monitor and Alert on Web-Based Threats: - Use SIEM tools to collect and analyze web proxy logs for signs of anomalous or malicious activity. - Configure alerts for access attempts to blocked domains or repeated file download failures.",
+      "labels": [
+        "misp-galaxy:mitre-course-of-action=\"Restrict Web-Based Content - M1021\""
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--65046e5b-569f-58ec-9875-ad9db7a06019",
+      "created": "2026-12-22T16:23:51.613Z",
+      "modified": "2026-12-22T16:23:51.613Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--563a9353-5c53-596f-b35f-3b905c7a34fa",
+      "target_ref": "attack-pattern--58460989-95ed-4ea5-b33a-76832bc947e8",
+      "description": "M1021 mitigates T1659 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--2d044551-9907-59c7-bec7-a45829cfeb4b",
+      "created": "2026-12-22T16:23:51.613Z",
+      "modified": "2026-12-22T16:23:51.613Z",
+      "name": "Restrict File and Directory Permissions",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "M1022",
+          "url": "https://attack.mitre.org/mitigations/M1022"
+        }
+      ],
+      "description": "Restricting file and directory permissions involves setting access controls at the file system level to limit which users, groups, or processes can read, write, or execute files. By configuring permissions appropriately, organizations can reduce the attack surface for adversaries seeking to access sensitive data, plant malicious code, or tamper with system files. Enforce Least Privilege Permissions: - Remove unnecessary write permissions on sensitive files and directories. - Use file ownership and groups to control access for specific roles. Example (Windows): Right-click the shared folder → Properties → Security tab → Adjust permissions for NTFS ACLs. Harden File Shares: - Disable anonymous access to shared folders. - Enforce NTFS permissions for shared folders on Windows. Example: Set permissions to restrict write access to critical files, such as system executables (e.g., `/bin` or `/sbin` on Linux). Use tools like `chown` and `chmod` to assign file ownership and limit access. On Linux, apply: `chmod 750 /etc/sensitive.conf` `chown root:admin /etc/sensitive.conf` File Integrity Monitoring (FIM): - Use tools like Tripwire, Wazuh, or OSSEC to monitor changes to critical file permissions. Audit File System Access: - Enable auditing to track permission changes or unauthorized access attempts. - Use auditd (Linux) or Event Viewer (Windows) to log activities. Restrict Startup Directories: - Configure permissions to prevent unauthorized writes to directories like `C:\\ProgramData\\Microsoft\\Windows\\Start Menu`. Example: Restrict write access to critical directories like `/etc/`, `/usr/local/`, and Windows directories such as `C:\\Windows\\System32`. - On Windows, use icacls to modify permissions: `icacls \"C:\\Windows\\System32\" /inheritance:r /grant:r SYSTEM:(OI)(CI)F` - On Linux, monitor permissions using tools like `lsattr` or `auditd`.",
+      "labels": [
+        "misp-galaxy:mitre-course-of-action=\"Restrict File and Directory Permissions - M1022\""
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--00fadb0d-1a89-5876-8684-c68832c3ca79",
+      "created": "2026-12-22T16:23:51.613Z",
+      "modified": "2026-12-22T16:23:51.613Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--2d044551-9907-59c7-bec7-a45829cfeb4b",
+      "target_ref": "attack-pattern--ae4374ad-dfce-4a83-a734-9f9c2a09368c",
+      "description": "M1022 mitigates T1569 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--694c386c-a9d1-5707-a2f7-a20ab9759bde",
+      "created": "2026-12-22T16:23:51.613Z",
+      "modified": "2026-12-22T16:23:51.613Z",
+      "name": "Privileged Account Management",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "M1026",
+          "url": "https://attack.mitre.org/mitigations/M1026"
+        }
+      ],
+      "description": "Privileged Account Management focuses on implementing policies, controls, and tools to securely manage privileged accounts (e.g., SYSTEM, root, or administrative accounts). This includes restricting access, limiting the scope of permissions, monitoring privileged account usage, and ensuring accountability through logging and auditing.This mitigation can be implemented through the following measures: Account Permissions and Roles: - Implement RBAC and least privilege principles to allocate permissions securely. - Use tools like Active Directory Group Policies to enforce access restrictions. Credential Security: - Deploy password vaulting tools like CyberArk, HashiCorp Vault, or KeePass for secure storage and rotation of credentials. - Enforce password policies for complexity, uniqueness, and expiration using tools like Microsoft Group Policy Objects (GPO). Multi-Factor Authentication (MFA): - Enforce MFA for all privileged accounts using Duo Security, Okta, or Microsoft Azure AD MFA. Privileged Access Management (PAM): - Use PAM solutions like CyberArk, BeyondTrust, or Thycotic to manage, monitor, and audit privileged access. Auditing and Monitoring: - Integrate activity monitoring into your SIEM (e.g., Splunk or QRadar) to detect and alert on anomalous privileged account usage. Just-In-Time Access: - Deploy JIT solutions like Azure Privileged Identity Management (PIM) or configure ephemeral roles in AWS and GCP to grant time-limited elevated permissions. *Tools for Implementation* Privileged Access Management (PAM): - CyberArk, BeyondTrust, Thycotic, HashiCorp Vault. Credential Management: - Microsoft LAPS (Local Admin Password Solution), Password Safe, HashiCorp Vault, KeePass. Multi-Factor Authentication: - Duo Security, Okta, Microsoft Azure MFA, Google Authenticator. Linux Privilege Management: - sudo configuration, SELinux, AppArmor. Just-In-Time Access: - Azure Privileged Identity Management (PIM), AWS IAM Roles with session constraints, GCP Identity-Aware Proxy.",
+      "labels": [
+        "misp-galaxy:mitre-course-of-action=\"Privileged Account Management - M1026\""
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--96fcc3e5-35e9-55f3-a536-105a8f227830",
+      "created": "2026-12-22T16:23:51.613Z",
+      "modified": "2026-12-22T16:23:51.613Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--694c386c-a9d1-5707-a2f7-a20ab9759bde",
+      "target_ref": "attack-pattern--ae4374ad-dfce-4a83-a734-9f9c2a09368c",
+      "description": "M1026 mitigates T1569 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--b330bf72-09e7-58a0-a555-4244a92e4f7b",
+      "created": "2026-12-22T16:23:51.613Z",
+      "modified": "2026-12-22T16:23:51.613Z",
+      "name": "Behavior Prevention on Endpoint",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "M1040",
+          "url": "https://attack.mitre.org/mitigations/M1040"
+        }
+      ],
+      "description": "Behavior Prevention on Endpoint refers to the use of technologies and strategies to detect and block potentially malicious activities by analyzing the behavior of processes, files, API calls, and other endpoint events. Rather than relying solely on known signatures, this approach leverages heuristics, machine learning, and real-time monitoring to identify anomalous patterns indicative of an attack. This mitigation can be implemented through the following measures: Suspicious Process Behavior: - Implementation: Use Endpoint Detection and Response (EDR) tools to monitor and block processes exhibiting unusual behavior, such as privilege escalation attempts. - Use Case: An attacker uses a known vulnerability to spawn a privileged process from a user-level application. The endpoint tool detects the abnormal parent-child process relationship and blocks the action. Unauthorized File Access: - Implementation: Leverage Data Loss Prevention (DLP) or endpoint tools to block processes attempting to access sensitive files without proper authorization. - Use Case: A process tries to read or modify a sensitive file located in a restricted directory, such as /etc/shadow on Linux or the SAM registry hive on Windows. The endpoint tool identifies this anomalous behavior and prevents it. Abnormal API Calls: - Implementation: Implement runtime analysis tools to monitor API calls and block those associated with malicious activities. - Use Case: A process dynamically injects itself into another process to hijack its execution. The endpoint detects the abnormal use of APIs like `OpenProcess` and `WriteProcessMemory` and terminates the offending process. Exploit Prevention: - Implementation: Use behavioral exploit prevention tools to detect and block exploits attempting to gain unauthorized access. - Use Case: A buffer overflow exploit is launched against a vulnerable application. The endpoint detects the anomalous memory write operation and halts the process.",
+      "labels": [
+        "misp-galaxy:mitre-course-of-action=\"Behavior Prevention on Endpoint - M1040\""
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a0206144-9b93-5b73-98c7-31669a04e938",
+      "created": "2026-12-22T16:23:51.613Z",
+      "modified": "2026-12-22T16:23:51.613Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--b330bf72-09e7-58a0-a555-4244a92e4f7b",
+      "target_ref": "attack-pattern--ae4374ad-dfce-4a83-a734-9f9c2a09368c",
+      "description": "M1040 mitigates T1569 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--2b287e7e-0e61-5548-a5a5-1ac9815c6630",
+      "created": "2026-12-22T16:23:51.613Z",
+      "modified": "2026-12-22T16:23:51.613Z",
+      "name": "Encrypt Sensitive Information",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "M1041",
+          "url": "https://attack.mitre.org/mitigations/M1041"
+        }
+      ],
+      "description": "Protect sensitive information at rest, in transit, and during processing by using strong encryption algorithms. Encryption ensures the confidentiality and integrity of data, preventing unauthorized access or tampering. This mitigation can be implemented through the following measures: Encrypt Data at Rest: - Use Case: Use full-disk encryption or file-level encryption to secure sensitive data stored on devices. - Implementation: Implement BitLocker for Windows systems or FileVault for macOS devices to encrypt hard drives. Encrypt Data in Transit: - Use Case: Use secure communication protocols (e.g., TLS, HTTPS) to encrypt sensitive data as it travels over networks. - Implementation: Enable HTTPS for all web applications and configure mail servers to enforce STARTTLS for email encryption. Encrypt Backups: - Use Case: Ensure that backup data is encrypted both during storage and transfer to prevent unauthorized access. - Implementation: Encrypt cloud backups using AES-256 before uploading them to Amazon S3 or Google Cloud. Encrypt Application Secrets: - Use Case: Store sensitive credentials, API keys, and configuration files in encrypted vaults. - Implementation: Use HashiCorp Vault or AWS Secrets Manager to manage and encrypt secrets. Database Encryption: - Use Case: Enable Transparent Data Encryption (TDE) or column-level encryption in database management systems. - Implementation: Use MySQL’s built-in encryption features to encrypt sensitive database fields such as social security numbers.",
+      "labels": [
+        "misp-galaxy:mitre-course-of-action=\"Encrypt Sensitive Information - M1041\""
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1a4fe6bf-0deb-5618-9855-913a7bbf1294",
+      "created": "2026-12-22T16:23:51.613Z",
+      "modified": "2026-12-22T16:23:51.613Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--2b287e7e-0e61-5548-a5a5-1ac9815c6630",
+      "target_ref": "attack-pattern--58460989-95ed-4ea5-b33a-76832bc947e8",
+      "description": "M1041 mitigates T1659 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--33ddf78a-a00c-5540-9a57-f8ed5be0f38c",
+      "created": "2026-12-22T16:23:51.613Z",
+      "modified": "2026-12-22T16:23:51.613Z",
+      "name": "Privileged Process Integrity",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "M1025",
+          "url": "https://attack.mitre.org/mitigations/M1025"
+        }
+      ],
+      "labels": [
+        "misp-galaxy:mitre-course-of-action=\"Privileged Process Integrity - M1025\""
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--c2fe270e-2deb-5ce1-94dc-ebe2ef305943",
+      "created": "2026-12-22T16:23:51.613Z",
+      "modified": "2026-12-22T16:23:51.613Z",
+      "abstract": "M1025 was matched by resemblance, not by a MITRE ATT&CK relationship",
+      "content": "MITRE ATT&CK v19 records no link between M1025 and any technique confirmed in this report. It appears here because its ATT&CK description resembles the behaviour as restated for the search, at a cosine similarity of 0.582. That is a suggestion to consider, not a recorded fact.",
+      "object_refs": [
+        "course-of-action--33ddf78a-a00c-5540-9a57-f8ed5be0f38c"
+      ]
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--e5afc4e6-ca85-5481-988e-e3417cb43166",
+      "created": "2026-12-22T16:23:51.613Z",
+      "modified": "2026-12-22T16:23:51.613Z",
+      "name": "Out-of-Band Communications Channel",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "M1060",
+          "url": "https://attack.mitre.org/mitigations/M1060"
+        }
+      ],
+      "labels": [
+        "misp-galaxy:mitre-course-of-action=\"Out-of-Band Communications Channel - M1060\""
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--90b1220c-3721-5ea6-a532-d13c5ce31afb",
+      "created": "2026-12-22T16:23:51.613Z",
+      "modified": "2026-12-22T16:23:51.613Z",
+      "abstract": "M1060 was matched by resemblance, not by a MITRE ATT&CK relationship",
+      "content": "MITRE ATT&CK v19 records no link between M1060 and any technique confirmed in this report. It appears here because its ATT&CK description resembles the behaviour as restated for the search, at a cosine similarity of 0.537. That is a suggestion to consider, not a recorded fact.",
+      "object_refs": [
+        "course-of-action--e5afc4e6-ca85-5481-988e-e3417cb43166"
+      ]
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--2f961912-6e00-5be5-9f0a-c4f812e39912",
+      "created": "2026-12-22T16:23:51.613Z",
+      "modified": "2026-12-22T16:23:51.613Z",
+      "name": "Exploit Protection",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "M1050",
+          "url": "https://attack.mitre.org/mitigations/M1050"
+        }
+      ],
+      "labels": [
+        "misp-galaxy:mitre-course-of-action=\"Exploit Protection - M1050\""
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--b6f8bb0c-c46d-5181-af3b-933046a3d0b5",
+      "created": "2026-12-22T16:23:51.613Z",
+      "modified": "2026-12-22T16:23:51.613Z",
+      "abstract": "M1050 was matched by resemblance, not by a MITRE ATT&CK relationship",
+      "content": "MITRE ATT&CK v19 records no link between M1050 and any technique confirmed in this report. It appears here because its ATT&CK description resembles the behaviour as restated for the search, at a cosine similarity of 0.528. That is a suggestion to consider, not a recorded fact.",
+      "object_refs": [
+        "course-of-action--2f961912-6e00-5be5-9f0a-c4f812e39912"
+      ]
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--3aebe796-04d0-5006-bdc6-b5eaf4c6574a",
+      "created": "2026-12-22T16:23:51.613Z",
+      "modified": "2026-12-22T16:23:51.613Z",
+      "name": "Execution Prevention",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "M1038",
+          "url": "https://attack.mitre.org/mitigations/M1038"
+        }
+      ],
+      "labels": [
+        "misp-galaxy:mitre-course-of-action=\"Execution Prevention - M1038\""
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--6a8bf586-058e-5542-bce2-b3d7f9c9c80f",
+      "created": "2026-12-22T16:23:51.613Z",
+      "modified": "2026-12-22T16:23:51.613Z",
+      "abstract": "M1038 was matched by resemblance, not by a MITRE ATT&CK relationship",
+      "content": "MITRE ATT&CK v19 records no link between M1038 and any technique confirmed in this report. It appears here because its ATT&CK description resembles the behaviour as restated for the search, at a cosine similarity of 0.51. That is a suggestion to consider, not a recorded fact.",
+      "object_refs": [
+        "course-of-action--3aebe796-04d0-5006-bdc6-b5eaf4c6574a"
+      ]
+    }
+  ]
+}

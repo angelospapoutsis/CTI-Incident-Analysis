@@ -1,0 +1,189 @@
+{
+  "type": "bundle",
+  "id": "bundle--763b3728-71f8-4f26-981a-144e39ee70e0",
+  "spec_version": "2.1",
+  "created_by_ref": "organization--c8f2e4d1-7b6a-4f8d-a1e2-9c3d4f5e6a7b",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--98ee0266-ef36-43cd-90ca-c57074a99467",
+      "spec_version": "2.1",
+      "created": "2026-12-10T13:36:06Z",
+      "modified": "2026-12-10T13:36:06Z",
+      "name": "Unknown Threat Actor (Cisco Secure Email Gateway Exploiter)",
+      "description": "Unauthenticated remote attacker exploiting CVE-2026-131530 in Cisco AsyncOS Software for Secure Email Gateway to execute arbitrary code with root privileges.",
+      "threat_actor_types": [
+        "criminal"
+      ],
+      "sophistication": "intermediate",
+      "primary_motivation": "financial-gain",
+      "goals": [
+        "privilege-escalation",
+        "data-theft"
+      ],
+      "confidence": "high",
+      "external_references": [
+        {
+          "source_name": "Cisco Security Advisory",
+          "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
+        }
+      ],
+      "lang": "en"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--58460989-95ed-4ea5-b33a-76832bc947e8",
+      "spec_version": "2.1",
+      "created": "2026-12-10T13:36:06Z",
+      "modified": "2026-12-10T13:36:06Z",
+      "name": "Crafted Email with Arbitrary Code in SMTP Headers",
+      "description": "The adversary sends a crafted email containing arbitrary code hidden in certain SMTP headers to exploit the Anti-Spam engine's parsing logic.",
+      "confidence": "high"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--ae4374ad-dfce-4a83-a734-9f9c2a09368c",
+      "spec_version": "2.1",
+      "created": "2026-12-10T13:36:06Z",
+      "modified": "2026-12-10T13:36:06Z",
+      "name": "Arbitrary Code Injection via Anti-Spam Engine",
+      "description": "The adversary injects arbitrary code into the Anti-Spam engine, leading to command execution with root privileges on the underlying operating system.",
+      "confidence": "high"
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--789484d5-23b1-4083-b699-df4762aa29ef",
+      "spec_version": "2.1",
+      "created": "2026-12-10T13:36:06Z",
+      "modified": "2026-12-10T13:36:06Z",
+      "name": "CVE-2026-131530",
+      "description": "Code injection vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Secure Email Gateway due to insufficient protections in email headers parsing logic.",
+      "cvss_score_source": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+      "cvss_version": "3.1",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "confidence": "high"
+    },
+    {
+      "type": "infrastructure",
+      "id": "infrastructure--f4ab4a97-f873-4a58-8084-8f87c8f88570",
+      "spec_version": "2.1",
+      "created": "2026-12-10T13:36:06Z",
+      "modified": "2026-12-10T13:36:06Z",
+      "name": "Cisco Secure Email Gateway Appliance",
+      "description": "Physical or virtual appliance running Cisco AsyncOS Software for Secure Email Gateway with vulnerable Anti-Spam engine versions.",
+      "infrastructure_types": [
+        "command-and-control"
+      ],
+      "confidence": "high"
+    },
+    {
+      "type": "software",
+      "id": "software--0fadc575-6a0a-416e-b4ea-d6b2b391c5e2",
+      "spec_version": "2.1",
+      "created": "2026-12-10T13:36:06Z",
+      "modified": "2026-12-10T13:36:06Z",
+      "name": "Cisco AsyncOS Software for Secure Email Gateway Anti-Spam Engine (versions < 3.13.3-118)",
+      "description": "Anti-Spam engine component of Cisco AsyncOS Software for Secure Email Gateway with insufficient protections in email headers parsing logic.",
+      "version": "< 3.13.3-118",
+      "vendor": "Cisco"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--001da022-7f6e-4c22-9b0d-960326ab2774",
+      "spec_version": "2.1",
+      "created": "2026-12-10T13:36:06Z",
+      "modified": "2026-12-10T13:36:06Z",
+      "name": "Cisco Secure Email Gateway Anti-Spam Engine Version Check Command",
+      "description": "Command used to check the version of the Anti-Spam engine running on Cisco Secure Email Gateway.",
+      "indicator_types": [
+        "administrative"
+      ],
+      "pattern": "[cli-command:value = 'antispamstatus ironport' OR cli-command:value = 'antispamstatus multiscan']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-12-09T00:00:00Z"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--dff09e1e-7e1e-4306-b39d-f830645a1814",
+      "spec_version": "2.1",
+      "created": "2026-12-10T13:36:06Z",
+      "modified": "2026-12-10T13:36:06Z",
+      "name": "Cisco Secure Email Gateway Compromise Indicator",
+      "description": "Log message indicating a suspected compromise on Cisco Secure Email Gateway.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[log-message:value = 'System Security: Suspected compromise indicator was found. Contact TAC for further recommendations.' OR log-message:value = 'System Security: Security scan did not complete. Contact TAC for further recommendations.']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-12-09T00:00:00Z"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--e238f347-9422-4a8d-8374-ba90d9f02306",
+      "spec_version": "2.1",
+      "created": "2026-12-10T13:36:06Z",
+      "modified": "2026-12-10T13:36:06Z",
+      "name": "Cisco Secure Email Gateway No Compromise Indicator",
+      "description": "Log message indicating no compromise was detected on Cisco Secure Email Gateway.",
+      "indicator_types": [
+        "benign"
+      ],
+      "pattern": "[log-message:value = 'System Security: No compromise indicator was found.']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-12-09T00:00:00Z"
+    },
+    {
+      "type": "tool",
+      "id": "tool--96f6e226-8195-455b-89f9-937e81fb273c",
+      "spec_version": "2.1",
+      "created": "2026-12-10T13:36:06Z",
+      "modified": "2026-12-10T13:36:06Z",
+      "name": "antispamstatus ironport",
+      "description": "Command to check the version of IronPort Anti-Spam engine.",
+      "tool_types": [
+        "information-gathering"
+      ],
+      "confidence": "high"
+    },
+    {
+      "type": "tool",
+      "id": "tool--bc16e1af-7092-44fb-bcba-385bb4d8fb60",
+      "spec_version": "2.1",
+      "created": "2026-12-10T13:36:06Z",
+      "modified": "2026-12-10T13:36:06Z",
+      "name": "antispamstatus multiscan",
+      "description": "Command to check the version of Cisco Intelligent Multi-Scan Anti-Spam engine.",
+      "tool_types": [
+        "information-gathering"
+      ],
+      "confidence": "high"
+    },
+    {
+      "type": "email-message",
+      "id": "email-message--9b487df2-2c4f-411f-a903-a32246450561",
+      "spec_version": "2.1",
+      "created": "2026-12-10T13:36:06Z",
+      "modified": "2026-12-10T13:36:06Z",
+      "value": "System Security: Suspected compromise indicator was found. Contact TAC for further recommendations."
+    },
+    {
+      "type": "email-message",
+      "id": "email-message--fc2f00d0-b2fc-4610-8f51-29a31c1cbb5c",
+      "spec_version": "2.1",
+      "created": "2026-12-10T13:36:06Z",
+      "modified": "2026-12-10T13:36:06Z",
+      "value": "System Security: Security scan did not complete. Contact TAC for further recommendations."
+    },
+    {
+      "type": "email-message",
+      "id": "email-message--a3b10128-3c0b-4306-a672-c7ecbbbe3d14",
+      "spec_version": "2.1",
+      "created": "2026-12-10T13:36:06Z",
+      "modified": "2026-12-10T13:36:06Z",
+      "value": "System Security: No compromise indicator was found."
+    }
+  ]
+}

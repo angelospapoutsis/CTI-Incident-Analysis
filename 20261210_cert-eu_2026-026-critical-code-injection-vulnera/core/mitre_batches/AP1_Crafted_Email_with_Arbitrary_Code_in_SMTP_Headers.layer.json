@@ -1,0 +1,70 @@
+{
+  "name": "PHARMACEUTICAL_RD_AND_CLINICAL_TRIAL_SECURITY TTP Mapping",
+  "versions": {
+    "attack": "19",
+    "navigator": "5.2.0",
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "Mapping of crafted email-based code injection attack targeting Cisco Secure Email Gateway.",
+  "techniques": [
+    {
+      "techniqueID": "T1659",
+      "tactic": "initial-access",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S6"
+        },
+        {
+          "name": "source_quote",
+          "value": "An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP1"
+        }
+      ]
+    }
+  ],
+  "gradient": {
+    "colors": [
+      "#ff6666",
+      "#ffe766",
+      "#8ec843"
+    ],
+    "minValue": 0,
+    "maxValue": 100
+  },
+  "legendItems": [
+    {
+      "label": "High confidence",
+      "color": "#8ec843"
+    },
+    {
+      "label": "Medium confidence",
+      "color": "#ffe766"
+    },
+    {
+      "label": "Low confidence",
+      "color": "#ff6666"
+    }
+  ],
+  "layout": {
+    "layout": "side",
+    "showID": true,
+    "showName": true,
+    "expandedSubtechniques": "annotated"
+  },
+  "selectTechniquesAcrossTactics": true,
+  "selectSubtechniquesWithParent": false
+}

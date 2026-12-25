@@ -1,0 +1,1355 @@
+{
+  "bundle--9f1d7e8b-3c2a-46d1-bf8e-0a1b5c7d9e3f": {
+    "object_type": "bundle",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type bundle"
+      }
+    }
+  },
+  "threat-actor--0a1b2c3d-4e5f-6a7b-8c9d-0e1f2a3b4c5d": {
+    "object_type": "threat-actor",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type threat-actor"
+      }
+    }
+  },
+  "attack-pattern--1a2b3c4d-5e6f-7g8h-9i0j-1k2l3m4n5o6p": {
+    "object_type": "attack-pattern",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type attack-pattern"
+      }
+    }
+  },
+  "attack-pattern--2a3b4c5d-6e7f-8g9h-0i1j-2k3l4m5n6o7p": {
+    "object_type": "attack-pattern",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type attack-pattern"
+      }
+    }
+  },
+  "vulnerability--3a4b5c6d-7e8f-9g0h-1i2j-3k4l5m6n7o8p": {
+    "object_type": "vulnerability",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type vulnerability"
+      }
+    }
+  },
+  "infrastructure--4a5b6c7d-8e9f-0g1h-2i3j-4k5l6m7n8o9p": {
+    "object_type": "infrastructure",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type infrastructure"
+      }
+    }
+  },
+  "software--5a6b7c8d-9e0f-1g2h-3i4j-5k6l7m8n9o0p": {
+    "object_type": "software",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type software"
+      }
+    }
+  },
+  "indicator--6a7b8c9d-0e1f-2g3h-4i5j-6k7l8m9n0o1p": {
+    "object_type": "indicator",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "indicator",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['indicator']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "indicator--6a7b8c9d-0e1f-2g3h-4i5j-6k7l8m9n0o1p",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^indicator--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'indicator--6a7b8c9d-0e1f-2g3h-4i5j-6k7l8m9n0o1p' does not match required pattern: ^indicator--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created": {
+        "actual_value": "2026-12-10T13:36:06Z",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[0-9]{4}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):([0-5][0-9]):([0-5][0-9]|60)(\\.[0-9]+)?Z$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "modified": {
+        "actual_value": "2026-12-10T13:36:06Z",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[0-9]{4}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):([0-5][0-9]):([0-5][0-9]|60)(\\.[0-9]+)?Z$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "pattern": {
+        "actual_value": "[cli-command:value = 'antispamstatus ironport' OR cli-command:value = 'antispamstatus multiscan']",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "pattern_type": {
+        "actual_value": "stix",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "valid_from": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "required field",
+        "passed": false,
+        "counts_toward_status": false,
+        "error_message": "attribute not presented"
+      },
+      "name": {
+        "actual_value": "Cisco Secure Email Gateway Anti-Spam Engine Version Check Command",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'name' (custom properties must start with 'x_')"
+      },
+      "description": {
+        "actual_value": "Command used to check the version of the Anti-Spam engine running on Cisco Secure Email Gateway.",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'description' (custom properties must start with 'x_')"
+      },
+      "indicator_types": {
+        "actual_value": [
+          "administrative"
+        ],
+        "is_present": true,
+        "field_category": "optional",
+        "validation_rule": "type: array; array constraints",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "pattern_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'pattern_version' (custom properties must start with 'x_')"
+      }
+    }
+  },
+  "indicator--7a8b9c0d-1e2f-3g4h-5i6j-7k8l9m0n1o2p": {
+    "object_type": "indicator",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "indicator",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['indicator']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "indicator--7a8b9c0d-1e2f-3g4h-5i6j-7k8l9m0n1o2p",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^indicator--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'indicator--7a8b9c0d-1e2f-3g4h-5i6j-7k8l9m0n1o2p' does not match required pattern: ^indicator--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created": {
+        "actual_value": "2026-12-10T13:36:06Z",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[0-9]{4}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):([0-5][0-9]):([0-5][0-9]|60)(\\.[0-9]+)?Z$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "modified": {
+        "actual_value": "2026-12-10T13:36:06Z",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[0-9]{4}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):([0-5][0-9]):([0-5][0-9]|60)(\\.[0-9]+)?Z$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "pattern": {
+        "actual_value": "[log-message:value = 'System Security: Suspected compromise indicator was found. Contact TAC for further recommendations.' OR log-message:value = 'System Security: Security scan did not complete. Contact TAC for further recommendations.']",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "pattern_type": {
+        "actual_value": "stix",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "valid_from": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "required field",
+        "passed": false,
+        "counts_toward_status": false,
+        "error_message": "attribute not presented"
+      },
+      "name": {
+        "actual_value": "Cisco Secure Email Gateway Compromise Indicator",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'name' (custom properties must start with 'x_')"
+      },
+      "description": {
+        "actual_value": "Log message indicating a suspected compromise on Cisco Secure Email Gateway.",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'description' (custom properties must start with 'x_')"
+      },
+      "indicator_types": {
+        "actual_value": [
+          "malicious-activity"
+        ],
+        "is_present": true,
+        "field_category": "optional",
+        "validation_rule": "type: array; array constraints",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "pattern_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'pattern_version' (custom properties must start with 'x_')"
+      }
+    }
+  },
+  "indicator--8a9b0c1d-2e3f-4g5h-6i7j-8k9l0m1n2o3p": {
+    "object_type": "indicator",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "indicator",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['indicator']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "indicator--8a9b0c1d-2e3f-4g5h-6i7j-8k9l0m1n2o3p",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^indicator--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'indicator--8a9b0c1d-2e3f-4g5h-6i7j-8k9l0m1n2o3p' does not match required pattern: ^indicator--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created": {
+        "actual_value": "2026-12-10T13:36:06Z",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[0-9]{4}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):([0-5][0-9]):([0-5][0-9]|60)(\\.[0-9]+)?Z$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "modified": {
+        "actual_value": "2026-12-10T13:36:06Z",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[0-9]{4}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):([0-5][0-9]):([0-5][0-9]|60)(\\.[0-9]+)?Z$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "pattern": {
+        "actual_value": "[log-message:value = 'System Security: No compromise indicator was found.']",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "pattern_type": {
+        "actual_value": "stix",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "valid_from": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "required field",
+        "passed": false,
+        "counts_toward_status": false,
+        "error_message": "attribute not presented"
+      },
+      "name": {
+        "actual_value": "Cisco Secure Email Gateway No Compromise Indicator",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'name' (custom properties must start with 'x_')"
+      },
+      "description": {
+        "actual_value": "Log message indicating no compromise was detected on Cisco Secure Email Gateway.",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'description' (custom properties must start with 'x_')"
+      },
+      "indicator_types": {
+        "actual_value": [
+          "benign"
+        ],
+        "is_present": true,
+        "field_category": "optional",
+        "validation_rule": "type: array; array constraints",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "pattern_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'pattern_version' (custom properties must start with 'x_')"
+      }
+    }
+  },
+  "cli-command--9a0b1c2d-3e4f-5g6h-7i8j-9k0l1m2n3o4p": {
+    "object_type": "cli-command",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "cli-command",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "enum: valid STIX 2.1 object types (42 known types)",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "'cli-command' \u03b4\u03b5\u03bd \u03b5\u03af\u03bd\u03b1\u03b9 \u03b1\u03bd\u03b1\u03b3\u03bd\u03c9\u03c1\u03b9\u03c3\u03bc\u03ad\u03bd\u03bf\u03c2 \u03c4\u03cd\u03c0\u03bf\u03c2 STIX 2.1 object"
+      },
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type cli-command"
+      }
+    }
+  },
+  "cli-command--a0b1c2d3-4e5f-6g7h-8i9j-0k1l2m3n4o5p": {
+    "object_type": "cli-command",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "cli-command",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "enum: valid STIX 2.1 object types (42 known types)",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "'cli-command' \u03b4\u03b5\u03bd \u03b5\u03af\u03bd\u03b1\u03b9 \u03b1\u03bd\u03b1\u03b3\u03bd\u03c9\u03c1\u03b9\u03c3\u03bc\u03ad\u03bd\u03bf\u03c2 \u03c4\u03cd\u03c0\u03bf\u03c2 STIX 2.1 object"
+      },
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type cli-command"
+      }
+    }
+  },
+  "log-message--b1c2d3e4-5f6g-7h8i-9j0k-1l2m3n4o5p6q": {
+    "object_type": "log-message",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "log-message",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "enum: valid STIX 2.1 object types (42 known types)",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "'log-message' \u03b4\u03b5\u03bd \u03b5\u03af\u03bd\u03b1\u03b9 \u03b1\u03bd\u03b1\u03b3\u03bd\u03c9\u03c1\u03b9\u03c3\u03bc\u03ad\u03bd\u03bf\u03c2 \u03c4\u03cd\u03c0\u03bf\u03c2 STIX 2.1 object"
+      },
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type log-message"
+      }
+    }
+  },
+  "log-message--c2d3e4f5-6g7h-8i9j-0k1l-2m3n4o5p6q7r": {
+    "object_type": "log-message",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "log-message",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "enum: valid STIX 2.1 object types (42 known types)",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "'log-message' \u03b4\u03b5\u03bd \u03b5\u03af\u03bd\u03b1\u03b9 \u03b1\u03bd\u03b1\u03b3\u03bd\u03c9\u03c1\u03b9\u03c3\u03bc\u03ad\u03bd\u03bf\u03c2 \u03c4\u03cd\u03c0\u03bf\u03c2 STIX 2.1 object"
+      },
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type log-message"
+      }
+    }
+  },
+  "log-message--d3e4f5g6-7h8i-9j0k-1l2m-3n4o5p6q7r8s": {
+    "object_type": "log-message",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "log-message",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "enum: valid STIX 2.1 object types (42 known types)",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "'log-message' \u03b4\u03b5\u03bd \u03b5\u03af\u03bd\u03b1\u03b9 \u03b1\u03bd\u03b1\u03b3\u03bd\u03c9\u03c1\u03b9\u03c3\u03bc\u03ad\u03bd\u03bf\u03c2 \u03c4\u03cd\u03c0\u03bf\u03c2 STIX 2.1 object"
+      },
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type log-message"
+      }
+    }
+  },
+  "relationship--e4f5g6h7-8i9j-0k1l-2m3n-4o5p6q7r8s9t": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--e4f5g6h7-8i9j-0k1l-2m3n-4o5p6q7r8s9t",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--e4f5g6h7-8i9j-0k1l-2m3n-4o5p6q7r8s9t' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "uses",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "threat-actor--0a1b2c3d-4e5f-6a7b-8c9d-0e1f2a3b4c5d",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'threat-actor--0a1b2c3d-4e5f-6a7b-8c9d-0e1f2a3b4c5d' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "target_ref": {
+        "actual_value": "attack-pattern--1a2b3c4d-5e6f-7g8h-9i0j-1k2l3m4n5o6p",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'attack-pattern--1a2b3c4d-5e6f-7g8h-9i0j-1k2l3m4n5o6p' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created": {
+        "actual_value": "2026-12-10T13:36:06Z",
+        "is_present": true,
+        "field_category": "optional",
+        "validation_rule": "type: string; pattern: \"^[0-9]{4}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):([0-5][0-9]):([0-5][0-9]|60)(\\.[0-9]+)?Z$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "modified": {
+        "actual_value": "2026-12-10T13:36:06Z",
+        "is_present": true,
+        "field_category": "optional",
+        "validation_rule": "type: string; pattern: \"^[0-9]{4}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):([0-5][0-9]):([0-5][0-9]|60)(\\.[0-9]+)?Z$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      }
+    }
+  },
+  "relationship--f5g6h7i8-j9k0-l1m2-n3o4-p5q6r7s8t9u": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--f5g6h7i8-j9k0-l1m2-n3o4-p5q6r7s8t9u",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--f5g6h7i8-j9k0-l1m2-n3o4-p5q6r7s8t9u' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "uses",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "threat-actor--0a1b2c3d-4e5f-6a7b-8c9d-0e1f2a3b4c5d",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'threat-actor--0a1b2c3d-4e5f-6a7b-8c9d-0e1f2a3b4c5d' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "target_ref": {
+        "actual_value": "attack-pattern--2a3b4c5d-6e7f-8g9h-0i1j-2k3l4m5n6o7p",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'attack-pattern--2a3b4c5d-6e7f-8g9h-0i1j-2k3l4m5n6o7p' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created": {
+        "actual_value": "2026-12-10T13:36:06Z",
+        "is_present": true,
+        "field_category": "optional",
+        "validation_rule": "type: string; pattern: \"^[0-9]{4}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):([0-5][0-9]):([0-5][0-9]|60)(\\.[0-9]+)?Z$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "modified": {
+        "actual_value": "2026-12-10T13:36:06Z",
+        "is_present": true,
+        "field_category": "optional",
+        "validation_rule": "type: string; pattern: \"^[0-9]{4}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):([0-5][0-9]):([0-5][0-9]|60)(\\.[0-9]+)?Z$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      }
+    }
+  },
+  "relationship--g6h7i8j9-k0l1-m2n3-o4p5-q6r7s8t9u0v": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--g6h7i8j9-k0l1-m2n3-o4p5-q6r7s8t9u0v",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--g6h7i8j9-k0l1-m2n3-o4p5-q6r7s8t9u0v' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "exploits",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "attack-pattern--1a2b3c4d-5e6f-7g8h-9i0j-1k2l3m4n5o6p",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'attack-pattern--1a2b3c4d-5e6f-7g8h-9i0j-1k2l3m4n5o6p' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "target_ref": {
+        "actual_value": "vulnerability--3a4b5c6d-7e8f-9g0h-1i2j-3k4l5m6n7o8p",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'vulnerability--3a4b5c6d-7e8f-9g0h-1i2j-3k4l5m6n7o8p' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created": {
+        "actual_value": "2026-12-10T13:36:06Z",
+        "is_present": true,
+        "field_category": "optional",
+        "validation_rule": "type: string; pattern: \"^[0-9]{4}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):([0-5][0-9]):([0-5][0-9]|60)(\\.[0-9]+)?Z$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "modified": {
+        "actual_value": "2026-12-10T13:36:06Z",
+        "is_present": true,
+        "field_category": "optional",
+        "validation_rule": "type: string; pattern: \"^[0-9]{4}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):([0-5][0-9]):([0-5][0-9]|60)(\\.[0-9]+)?Z$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      }
+    }
+  },
+  "relationship--h7i8j9k0-l1m2-n3o4-p5q6-r7s8t9u0v1w": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--h7i8j9k0-l1m2-n3o4-p5q6-r7s8t9u0v1w",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--h7i8j9k0-l1m2-n3o4-p5q6-r7s8t9u0v1w' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "targets",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "threat-actor--0a1b2c3d-4e5f-6a7b-8c9d-0e1f2a3b4c5d",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'threat-actor--0a1b2c3d-4e5f-6a7b-8c9d-0e1f2a3b4c5d' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "target_ref": {
+        "actual_value": "infrastructure--4a5b6c7d-8e9f-0g1h-2i3j-4k5l6m7n8o9p",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'infrastructure--4a5b6c7d-8e9f-0g1h-2i3j-4k5l6m7n8o9p' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created": {
+        "actual_value": "2026-12-10T13:36:06Z",
+        "is_present": true,
+        "field_category": "optional",
+        "validation_rule": "type: string; pattern: \"^[0-9]{4}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):([0-5][0-9]):([0-5][0-9]|60)(\\.[0-9]+)?Z$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "modified": {
+        "actual_value": "2026-12-10T13:36:06Z",
+        "is_present": true,
+        "field_category": "optional",
+        "validation_rule": "type: string; pattern: \"^[0-9]{4}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):([0-5][0-9]):([0-5][0-9]|60)(\\.[0-9]+)?Z$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      }
+    }
+  },
+  "relationship--i8j9k0l1-m2n3-o4p5-q6r7-s8t9u0v1w2x": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--i8j9k0l1-m2n3-o4p5-q6r7-s8t9u0v1w2x",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--i8j9k0l1-m2n3-o4p5-q6r7-s8t9u0v1w2x' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "uses",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "threat-actor--0a1b2c3d-4e5f-6a7b-8c9d-0e1f2a3b4c5d",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'threat-actor--0a1b2c3d-4e5f-6a7b-8c9d-0e1f2a3b4c5d' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "target_ref": {
+        "actual_value": "software--5a6b7c8d-9e0f-1g2h-3i4j-5k6l7m8n9o0p",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'software--5a6b7c8d-9e0f-1g2h-3i4j-5k6l7m8n9o0p' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created": {
+        "actual_value": "2026-12-10T13:36:06Z",
+        "is_present": true,
+        "field_category": "optional",
+        "validation_rule": "type: string; pattern: \"^[0-9]{4}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):([0-5][0-9]):([0-5][0-9]|60)(\\.[0-9]+)?Z$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "modified": {
+        "actual_value": "2026-12-10T13:36:06Z",
+        "is_present": true,
+        "field_category": "optional",
+        "validation_rule": "type: string; pattern: \"^[0-9]{4}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):([0-5][0-9]):([0-5][0-9]|60)(\\.[0-9]+)?Z$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      }
+    }
+  },
+  "relationship--j9k0l1m2-n3o4-p5q6-r7s8-t9u0v1w2x3y": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--j9k0l1m2-n3o4-p5q6-r7s8-t9u0v1w2x3y",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--j9k0l1m2-n3o4-p5q6-r7s8-t9u0v1w2x3y' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "indicates",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "indicator--6a7b8c9d-0e1f-2g3h-4i5j-6k7l8m9n0o1p",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'indicator--6a7b8c9d-0e1f-2g3h-4i5j-6k7l8m9n0o1p' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "target_ref": {
+        "actual_value": "threat-actor--0a1b2c3d-4e5f-6a7b-8c9d-0e1f2a3b4c5d",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'threat-actor--0a1b2c3d-4e5f-6a7b-8c9d-0e1f2a3b4c5d' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created": {
+        "actual_value": "2026-12-10T13:36:06Z",
+        "is_present": true,
+        "field_category": "optional",
+        "validation_rule": "type: string; pattern: \"^[0-9]{4}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):([0-5][0-9]):([0-5][0-9]|60)(\\.[0-9]+)?Z$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "modified": {
+        "actual_value": "2026-12-10T13:36:06Z",
+        "is_present": true,
+        "field_category": "optional",
+        "validation_rule": "type: string; pattern: \"^[0-9]{4}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):([0-5][0-9]):([0-5][0-9]|60)(\\.[0-9]+)?Z$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      }
+    }
+  },
+  "relationship--k0l1m2n3-o4p5-q6r7-s8t9-u0v1w2x3y4z": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--k0l1m2n3-o4p5-q6r7-s8t9-u0v1w2x3y4z",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--k0l1m2n3-o4p5-q6r7-s8t9-u0v1w2x3y4z' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "indicates",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "indicator--7a8b9c0d-1e2f-3g4h-5i6j-7k8l9m0n1o2p",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'indicator--7a8b9c0d-1e2f-3g4h-5i6j-7k8l9m0n1o2p' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "target_ref": {
+        "actual_value": "threat-actor--0a1b2c3d-4e5f-6a7b-8c9d-0e1f2a3b4c5d",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'threat-actor--0a1b2c3d-4e5f-6a7b-8c9d-0e1f2a3b4c5d' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created": {
+        "actual_value": "2026-12-10T13:36:06Z",
+        "is_present": true,
+        "field_category": "optional",
+        "validation_rule": "type: string; pattern: \"^[0-9]{4}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):([0-5][0-9]):([0-5][0-9]|60)(\\.[0-9]+)?Z$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "modified": {
+        "actual_value": "2026-12-10T13:36:06Z",
+        "is_present": true,
+        "field_category": "optional",
+        "validation_rule": "type: string; pattern: \"^[0-9]{4}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):([0-5][0-9]):([0-5][0-9]|60)(\\.[0-9]+)?Z$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      }
+    }
+  },
+  "relationship--l1m2n3o4-p5q6-r7s8-t9u0-v1w2x3y4z5a": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--l1m2n3o4-p5q6-r7s8-t9u0-v1w2x3y4z5a",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--l1m2n3o4-p5q6-r7s8-t9u0-v1w2x3y4z5a' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "indicates",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "indicator--8a9b0c1d-2e3f-4g5h-6i7j-8k9l0m1n2o3p",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'indicator--8a9b0c1d-2e3f-4g5h-6i7j-8k9l0m1n2o3p' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "target_ref": {
+        "actual_value": "threat-actor--0a1b2c3d-4e5f-6a7b-8c9d-0e1f2a3b4c5d",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'threat-actor--0a1b2c3d-4e5f-6a7b-8c9d-0e1f2a3b4c5d' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created": {
+        "actual_value": "2026-12-10T13:36:06Z",
+        "is_present": true,
+        "field_category": "optional",
+        "validation_rule": "type: string; pattern: \"^[0-9]{4}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):([0-5][0-9]):([0-5][0-9]|60)(\\.[0-9]+)?Z$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "modified": {
+        "actual_value": "2026-12-10T13:36:06Z",
+        "is_present": true,
+        "field_category": "optional",
+        "validation_rule": "type: string; pattern: \"^[0-9]{4}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):([0-5][0-9]):([0-5][0-9]|60)(\\.[0-9]+)?Z$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      }
+    }
+  },
+  "relationship--m2n3o4p5-q6r7-s8t9-u0v1-w2x3y4z5a6b": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--m2n3o4p5-q6r7-s8t9-u0v1-w2x3y4z5a6b",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--m2n3o4p5-q6r7-s8t9-u0v1-w2x3y4z5a6b' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "indicates",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "cli-command--9a0b1c2d-3e4f-5g6h-7i8j-9k0l1m2n3o4p",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'cli-command--9a0b1c2d-3e4f-5g6h-7i8j-9k0l1m2n3o4p' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "target_ref": {
+        "actual_value": "software--5a6b7c8d-9e0f-1g2h-3i4j-5k6l7m8n9o0p",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'software--5a6b7c8d-9e0f-1g2h-3i4j-5k6l7m8n9o0p' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created": {
+        "actual_value": "2026-12-10T13:36:06Z",
+        "is_present": true,
+        "field_category": "optional",
+        "validation_rule": "type: string; pattern: \"^[0-9]{4}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):([0-5][0-9]):([0-5][0-9]|60)(\\.[0-9]+)?Z$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "modified": {
+        "actual_value": "2026-12-10T13:36:06Z",
+        "is_present": true,
+        "field_category": "optional",
+        "validation_rule": "type: string; pattern: \"^[0-9]{4}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):([0-5][0-9]):([0-5][0-9]|60)(\\.[0-9]+)?Z$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      }
+    }
+  },
+  "relationship--n3o4p5q6-r7s8-t9u0-v1w2-x3y4z5a6b7c": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--n3o4p5q6-r7s8-t9u0-v1w2-x3y4z5a6b7c",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--n3o4p5q6-r7s8-t9u0-v1w2-x3y4z5a6b7c' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "indicates",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "cli-command--a0b1c2d3-4e5f-6g7h-8i9j-0k1l2m3n4o5p",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'cli-command--a0b1c2d3-4e5f-6g7h-8i9j-0k1l2m3n4o5p' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "target_ref": {
+        "actual_value": "software--5a6b7c8d-9e0f-1g2h-3i4j-5k6l7m8n9o0p",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'software--5a6b7c8d-9e0f-1g2h-3i4j-5k6l7m8n9o0p' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created": {
+        "actual_value": "2026-12-10T13:36:06Z",
+        "is_present": true,
+        "field_category": "optional",
+        "validation_rule": "type: string; pattern: \"^[0-9]{4}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):([0-5][0-9]):([0-5][0-9]|60)(\\.[0-9]+)?Z$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "modified": {
+        "actual_value": "2026-12-10T13:36:06Z",
+        "is_present": true,
+        "field_category": "optional",
+        "validation_rule": "type: string; pattern: \"^[0-9]{4}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):([0-5][0-9]):([0-5][0-9]|60)(\\.[0-9]+)?Z$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      }
+    }
+  }
+}

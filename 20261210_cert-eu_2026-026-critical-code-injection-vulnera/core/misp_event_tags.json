@@ -1,0 +1,73 @@
+{
+  "domain": "PHARMACEUTICAL_RD_AND_CLINICAL_TRIAL_SECURITY",
+  "attack_version": "19",
+  "galaxy_versions": {
+    "mitre-attack-pattern": 36,
+    "mitre-intrusion-set": 40,
+    "mitre-course-of-action": 34
+  },
+  "event_tags": [
+    "misp-galaxy:mitre-attack-pattern=\"Content Injection - T1659\"",
+    "misp-galaxy:mitre-attack-pattern=\"System Services - T1569\"",
+    "misp-galaxy:mitre-course-of-action=\"Behavior Prevention on Endpoint - M1040\"",
+    "misp-galaxy:mitre-course-of-action=\"Encrypt Sensitive Information - M1041\"",
+    "misp-galaxy:mitre-course-of-action=\"Execution Prevention - M1038\"",
+    "misp-galaxy:mitre-course-of-action=\"Exploit Protection - M1050\"",
+    "misp-galaxy:mitre-course-of-action=\"Out-of-Band Communications Channel - M1060\"",
+    "misp-galaxy:mitre-course-of-action=\"Privileged Account Management - M1026\"",
+    "misp-galaxy:mitre-course-of-action=\"Privileged Process Integrity - M1025\"",
+    "misp-galaxy:mitre-course-of-action=\"Restrict File and Directory Permissions - M1022\"",
+    "misp-galaxy:mitre-course-of-action=\"Restrict Web-Based Content - M1021\"",
+    "misp-galaxy:mitre-course-of-action=\"User Account Management - M1018\"",
+    "misp-galaxy:mitre-intrusion-set=\"MoustachedBouncer - G1019\"",
+    "misp-galaxy:mitre-intrusion-set=\"Storm-1811 - G1046\"",
+    "misp-galaxy:mitre-intrusion-set=\"TA578 - G1038\""
+  ],
+  "per_object": {
+    "attack-pattern--58460989-95ed-4ea5-b33a-76832bc947e8": [
+      "misp-galaxy:mitre-attack-pattern=\"Content Injection - T1659\""
+    ],
+    "attack-pattern--ae4374ad-dfce-4a83-a734-9f9c2a09368c": [
+      "misp-galaxy:mitre-attack-pattern=\"System Services - T1569\""
+    ],
+    "intrusion-set--3e1752f8-0826-50b4-9362-f6d4a5774aa9": [
+      "misp-galaxy:mitre-intrusion-set=\"MoustachedBouncer - G1019\""
+    ],
+    "intrusion-set--c2c71207-d8fe-5cd9-9d09-09453b5b544a": [
+      "misp-galaxy:mitre-intrusion-set=\"Storm-1811 - G1046\""
+    ],
+    "intrusion-set--6fa1f8f0-78ef-5d2a-ab6a-eb7bf7ae464e": [
+      "misp-galaxy:mitre-intrusion-set=\"TA578 - G1038\""
+    ],
+    "course-of-action--7025901b-a8bb-5601-b305-767a6fef5b76": [
+      "misp-galaxy:mitre-course-of-action=\"User Account Management - M1018\""
+    ],
+    "course-of-action--563a9353-5c53-596f-b35f-3b905c7a34fa": [
+      "misp-galaxy:mitre-course-of-action=\"Restrict Web-Based Content - M1021\""
+    ],
+    "course-of-action--2d044551-9907-59c7-bec7-a45829cfeb4b": [
+      "misp-galaxy:mitre-course-of-action=\"Restrict File and Directory Permissions - M1022\""
+    ],
+    "course-of-action--694c386c-a9d1-5707-a2f7-a20ab9759bde": [
+      "misp-galaxy:mitre-course-of-action=\"Privileged Account Management - M1026\""
+    ],
+    "course-of-action--b330bf72-09e7-58a0-a555-4244a92e4f7b": [
+      "misp-galaxy:mitre-course-of-action=\"Behavior Prevention on Endpoint - M1040\""
+    ],
+    "course-of-action--2b287e7e-0e61-5548-a5a5-1ac9815c6630": [
+      "misp-galaxy:mitre-course-of-action=\"Encrypt Sensitive Information - M1041\""
+    ],
+    "course-of-action--33ddf78a-a00c-5540-9a57-f8ed5be0f38c": [
+      "misp-galaxy:mitre-course-of-action=\"Privileged Process Integrity - M1025\""
+    ],
+    "course-of-action--e5afc4e6-ca85-5481-988e-e3417cb43166": [
+      "misp-galaxy:mitre-course-of-action=\"Out-of-Band Communications Channel - M1060\""
+    ],
+    "course-of-action--2f961912-6e00-5be5-9f0a-c4f812e39912": [
+      "misp-galaxy:mitre-course-of-action=\"Exploit Protection - M1050\""
+    ],
+    "course-of-action--3aebe796-04d0-5006-bdc6-b5eaf4c6574a": [
+      "misp-galaxy:mitre-course-of-action=\"Execution Prevention - M1038\""
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "threat-actor--0a1b2c3d-4e5f-6a7b-8c9d-0e1f2a3b4c5d": [
+    null
+  ],
+  "attack-pattern--1a2b3c4d-5e6f-7g8h-9i0j-1k2l3m4n5o6p": [
+    null
+  ],
+  "attack-pattern--2a3b4c5d-6e7f-8g9h-0i1j-2k3l4m5n6o7p": [
+    null
+  ],
+  "vulnerability--3a4b5c6d-7e8f-9g0h-1i2j-3k4l5m6n7o8p": [
+    null
+  ],
+  "infrastructure--4a5b6c7d-8e9f-0g1h-2i3j-4k5l6m7n8o9p": [
+    null
+  ],
+  "software--5a6b7c8d-9e0f-1g2h-3i4j-5k6l7m8n9o0p": [
+    null
+  ],
+  "indicator--6a7b8c9d-0e1f-2g3h-4i5j-6k7l8m9n0o1p": [
+    null
+  ],
+  "indicator--7a8b9c0d-1e2f-3g4h-5i6j-7k8l9m0n1o2p": [
+    null
+  ],
+  "indicator--8a9b0c1d-2e3f-4g5h-6i7j-8k9l0m1n2o3p": [
+    null
+  ],
+  "tool--9a0b1c2d-3e4f-5g6h-7i8j-9k0l1m2n3o4p": [
+    null
+  ],
+  "tool--a0b1c2d3-4e5f-6g7h-8i9j-0k1l2m3n4o5p": [
+    null
+  ],
+  "email-message--b1c2d3e4-5f6g-7h8i-9j0k-1l2m3n4o5p6q": [
+    null
+  ],
+  "email-message--c2d3e4f5-6g7h-8i9j-0k1l-2m3n4o5p6q7r": [
+    null
+  ],
+  "email-message--d3e4f5g6-7h8i-9j0k-1l2m-3n4o5p6q7r8s": [
+    null
+  ],
+  "relationship--e4f5g6h7-8i9j-0k1l-2m3n-4o5p6q7r8s9t": [
+    null
+  ],
+  "relationship--f5g6h7i8-j9k0-l1m2-n3o4-p5q6r7s8t9u": [
+    null
+  ],
+  "relationship--g6h7i8j9-k0l1-m2n3-o4p5-q6r7s8t9u0v": [
+    null
+  ],
+  "relationship--h7i8j9k0-l1m2-n3o4-p5q6-r7s8t9u0v1w": [
+    null
+  ],
+  "relationship--i8j9k0l1-m2n3-o4p5-q6r7-s8t9u0v1w2x": [
+    null
+  ],
+  "relationship--j9k0l1m2-n3o4-p5q6-r7s8-t9u0v1w2x3y": [
+    null
+  ],
+  "relationship--k0l1m2n3-o4p5-q6r7-s8t9-u0v1w2x3y4z": [
+    null
+  ],
+  "relationship--l1m2n3o4-p5q6-r7s8-t9u0-v1w2x3y4z5a": [
+    null
+  ],
+  "relationship--m2n3o4p5-q6r7-s8t9-u0v1-w2x3y4z5a6b": [
+    null
+  ],
+  "relationship--n3o4p5q6-r7s8-t9u0-v1w2-x3y4z5a6b7c": [
+    null
+  ]
+}
