@@ -6,8 +6,6 @@
 | Input | the report's text, 685 words |
 | Run | 2026-12-17, local LLM (llama3.1:8b) on one 8 GB GPU |
 
-This folder is what the pipeline wrote, as it wrote it. Nobody has reviewed the content: a level that ended without an error has run, which does not show that its reports are right. The problems found by rule in this run are listed below.
-
 ## Result
 
 | run | hours | objects | attack-patterns | IOCs | IOCs not in text | ATT&CK accepted | shared with server | error cells | LLM calls | max prompt tok | truncated |
@@ -32,56 +30,7 @@ Found by run_problems.py from the run's own files. The checks look at form, not 
 ## Files
 
 **core** (ended: yes):
-- [attack_navigator_layer.json](core/attack_navigator_layer.json)
-- [Downloads/generated_bundle_final.json](core/Downloads/generated_bundle_final.json)
-- [Downloads/generated_CTI_bundle.json](core/Downloads/generated_CTI_bundle.json)
-- [Downloads/Missing_optional_fields.json](core/Downloads/Missing_optional_fields.json)
-- [Downloads/missing_required_fields.json](core/Downloads/missing_required_fields.json)
-- [Downloads/missing_required_fields_final.json](core/Downloads/missing_required_fields_final.json)
-- [Downloads/multi_gpu_memory_log.json](core/Downloads/multi_gpu_memory_log.json)
-- [Downloads/optional_fields_included.json](core/Downloads/optional_fields_included.json)
-- [Downloads/optional_fields_included_final.json](core/Downloads/optional_fields_included_final.json)
-- [Downloads/required_fields_list.json](core/Downloads/required_fields_list.json)
-- [Downloads/required_fields_list_final.json](core/Downloads/required_fields_list_final.json)
-- [Downloads/text_to_generate_cti.json](core/Downloads/text_to_generate_cti.json)
-- [Downloads/Validation and missing fields extraction.json](core/Downloads/Validation%20and%20missing%20fields%20extraction.json)
-- [Downloads/validation_errors.json](core/Downloads/validation_errors.json)
-- [Downloads/validation_errors_final.json](core/Downloads/validation_errors_final.json)
-- [enhanced_required_fields_validation_results.json](core/enhanced_required_fields_validation_results.json)
-- [misp_event_tags.json](core/misp_event_tags.json)
-- [Missing_optional_fields_schema_values_evaluation.json](core/Missing_optional_fields_schema_values_evaluation.json)
-- [missing_required_fields_end.json](core/missing_required_fields_end.json)
-- [mitre_batches/AP1_File_Transfer_Gateway_Path_Traversal_Exploitation.layer.json](core/mitre_batches/AP1_File_Transfer_Gateway_Path_Traversal_Exploitation.layer.json)
-- [mitre_batches/AP1_File_Transfer_Gateway_Path_Traversal_Exploitation.raw.txt](core/mitre_batches/AP1_File_Transfer_Gateway_Path_Traversal_Exploitation.raw.txt)
-- [mitre_batches/AP2_Web_Shell_Placement_in_Gateway_Web_Root.layer.json](core/mitre_batches/AP2_Web_Shell_Placement_in_Gateway_Web_Root.layer.json)
-- [mitre_batches/AP2_Web_Shell_Placement_in_Gateway_Web_Root.raw.txt](core/mitre_batches/AP2_Web_Shell_Placement_in_Gateway_Web_Root.raw.txt)
-- [mitre_batches/AP3_Local_Service_Account_Creation.layer.json](core/mitre_batches/AP3_Local_Service_Account_Creation.layer.json)
-- [mitre_batches/AP3_Local_Service_Account_Creation.raw.txt](core/mitre_batches/AP3_Local_Service_Account_Creation.raw.txt)
-- [mitre_batches/AP4_Payments_Database_Record_Querying.layer.json](core/mitre_batches/AP4_Payments_Database_Record_Querying.layer.json)
-- [mitre_batches/AP4_Payments_Database_Record_Querying.raw.txt](core/mitre_batches/AP4_Payments_Database_Record_Querying.raw.txt)
-- [mitre_batches/AP5_Exfiltration_over_HTTPS_to_Staging_Server.layer.json](core/mitre_batches/AP5_Exfiltration_over_HTTPS_to_Staging_Server.layer.json)
-- [mitre_batches/AP5_Exfiltration_over_HTTPS_to_Staging_Server.raw.txt](core/mitre_batches/AP5_Exfiltration_over_HTTPS_to_Staging_Server.raw.txt)
-- [mitre_batches/AP6_Historian_Web_Interface_Authentication_Bypass.layer.json](core/mitre_batches/AP6_Historian_Web_Interface_Authentication_Bypass.layer.json)
-- [mitre_batches/AP6_Historian_Web_Interface_Authentication_Bypass.raw.txt](core/mitre_batches/AP6_Historian_Web_Interface_Authentication_Bypass.raw.txt)
-- [mitre_batches/AP7_Backdoor_Installation_on_Historian_Host.layer.json](core/mitre_batches/AP7_Backdoor_Installation_on_Historian_Host.layer.json)
-- [mitre_batches/AP7_Backdoor_Installation_on_Historian_Host.raw.txt](core/mitre_batches/AP7_Backdoor_Installation_on_Historian_Host.raw.txt)
-- [mitre_batches/AP8_Backdoor_Command_and_Control_Beaconing.layer.json](core/mitre_batches/AP8_Backdoor_Command_and_Control_Beaconing.layer.json)
-- [mitre_batches/AP8_Backdoor_Command_and_Control_Beaconing.raw.txt](core/mitre_batches/AP8_Backdoor_Command_and_Control_Beaconing.raw.txt)
-- [mitre_batches/AP9_Process_Setpoint_Modification.raw.txt](core/mitre_batches/AP9_Process_Setpoint_Modification.raw.txt)
-- [mitre_mapping_raw_output.txt](core/mitre_mapping_raw_output.txt)
-- [mitre_mapping_report.json](core/mitre_mapping_report.json)
-- [optional_fields_included_end.json](core/optional_fields_included_end.json)
-- [required_fields_list_end.json](core/required_fields_list_end.json)
-- [required_fields_list_schema_values_evaluation.json](core/required_fields_list_schema_values_evaluation.json)
-- [text_to_generate_cti.json](core/text_to_generate_cti.json)
-- [updated_CTI_bundle.json](core/updated_CTI_bundle.json)
-- [validated_CTI_bundle.json](core/validated_CTI_bundle.json)
-- [validated_CTI_first_round.json](core/validated_CTI_first_round.json)
-- [validated_CTI_with_valid_ids.json](core/validated_CTI_with_valid_ids.json)
-- [Validation and missing fields extraction_end.json](core/Validation%20and%20missing%20fields%20extraction_end.json)
-- [Validation and missing fields extraction_final.json](core/Validation%20and%20missing%20fields%20extraction_final.json)
-- [validation_errors_end.json](core/validation_errors_end.json)
-- [validation_errors_schema_values_evaluation.json](core/validation_errors_schema_values_evaluation.json)
+- [final_bundle.json](core/final_bundle.json)
 
 **tactical** (ended: did not run)
 
