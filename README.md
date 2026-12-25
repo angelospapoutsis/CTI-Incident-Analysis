@@ -7,3 +7,4 @@ Each incident folder states its source and the exact input the pipeline was give
 | Published by source | Incident | Folder |
 |---|---|---|
 | 2026-10-20 | SafePay ransomware, CISA AA26-293A | [aa26-293a](aa26-293a/README.md) |
+| 2026-12-09 | Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET, NCSC UK | [20261209_ncsc-uk_active-exploitation-of-vulnerability-aff](20261209_ncsc-uk_active-exploitation-of-vulnerability-aff/README.md) |
