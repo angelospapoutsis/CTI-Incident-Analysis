@@ -7,19 +7,19 @@
 | Run | 2026-12-15, local LLM (Mistral Small 3.2 24B, Q5_K_M, llama.cpp) on one GPU, MITRE ATT&CK Enterprise v19; the three web-search sections of the strategic stage use an OpenAI model (gpt-5.5) with live web search |
 | Viewpoint | products are written for a pharmaceutical organisation, the pipeline's sector setting |
 
-The pipeline runs in four stages. The core turns the report into a validated STIX 2.1 bundle mapped to ATT&CK; the tactical, operational and strategic stages each read that bundle and write products for a different audience. Every step below names what it does, why, and the file it produced.
+The pipeline runs in four stages. The core turns the report into a validated STIX 2.1 bundle mapped to ATT&CK; the tactical, operational and strategic stages each read that bundle and write products for a different audience. Every step below names what it does, why, and what it produced. The core's intermediate files are not published.
 
 ## Core: from report to STIX bundle
 
 | Step | What it does and why | Output |
 |---|---|---|
-| 1. Generation | The model reads the report and writes a STIX 2.1 bundle: threat actor, malware, attack patterns, indicators, vulnerabilities, observables and the relationships between them. This is the structured form every later step works on. | [01_generated_bundle.json](core/01_generated_bundle.json), 97 objects |
-| 2. Schema validation | Every object is checked against the STIX 2.1 schemas, held in a vector store, for required fields, optional fields and value formats, so that problems are found by code rather than by eye. | [findings](core/02_validation_findings.json), [required fields](core/02_required_fields.json), [optional fields](core/02_optional_fields.json) |
-| 3. Repair | The model rewrites the bundle with the step 2 findings in front of it. | [03_repaired_bundle.json](core/03_repaired_bundle.json), 97 objects |
-| 4. Second validation | The repaired bundle goes through the same checks, focused on what step 2 flagged. | [04_validation_findings.json](core/04_validation_findings.json) |
+| 1. Generation | The model reads the report and writes a STIX 2.1 bundle: threat actor, malware, attack patterns, indicators, vulnerabilities, observables and the relationships between them. This is the structured form every later step works on. | 97 objects |
+| 2. Schema validation | Every object is checked against the STIX 2.1 schemas, held in a vector store, for required fields, optional fields and value formats, so that problems are found by code rather than by eye. | findings |
+| 3. Repair | The model rewrites the bundle with the step 2 findings in front of it. | 97 objects |
+| 4. Second validation | The repaired bundle goes through the same checks, focused on what step 2 flagged. | findings |
 | 5. Hallucination check | The model is prompted again to correct the objects that still fail validation, and the result is parsed again. Here it changed nothing, so the bundle is the same as step 3. | none |
-| 6. Identifiers and score | Every STIX identifier is replaced with a valid UUID, references to objects that do not exist are removed, and every remaining reference is checked to resolve. The bundle is then scored: completeness 100%, correctness 95.08%. | [06_bundle_with_valid_ids.json](core/06_bundle_with_valid_ids.json), [findings](core/06_validation_findings.json) |
-| 7. ATT&CK mapping | For each of the 29 attack patterns, candidate techniques are retrieved from the ATT&CK catalogue by embedding search, and the model picks from that list instead of recalling IDs from memory. Code then checks that each chosen ID exists in v19 and fits the behaviour: 72 proposed, 46 accepted. | [Navigator layer](core/07_attack_navigator_layer.json), [mapping report](core/07_mitre_mapping_report.json), [matrix figure](core/07_mitre_attack_mapping.png) |
+| 6. Identifiers and score | Every STIX identifier is replaced with a valid UUID, references to objects that do not exist are removed, and every remaining reference is checked to resolve. The bundle is then scored: completeness 100%, correctness 95.08%. | bundle with valid identifiers |
+| 7. ATT&CK mapping | For each of the 29 attack patterns, candidate techniques are retrieved from the ATT&CK catalogue by embedding search, and the model picks from that list instead of recalling IDs from memory. Code then checks that each chosen ID exists in v19 and fits the behaviour: 72 proposed, 46 accepted. | [Navigator layer](core/07_attack_navigator_layer.json), [matrix figure](core/07_mitre_attack_mapping.png) |
 | 8. Enrichment | The confirmed techniques are written back into the bundle together with ATT&CK mitigations and the ATT&CK groups recorded using the same techniques (context, not attribution), and MISP galaxy tags are added for other platforms. | [08_final_bundle.json](core/08_final_bundle.json), 453 objects, 39 distinct techniques; [MISP tags](core/08_misp_event_tags.json) |
 
 ![ATT&CK techniques mapped for this incident](core/07_mitre_attack_mapping.png)

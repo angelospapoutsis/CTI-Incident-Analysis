@@ -31,6 +31,8 @@ Found by run_problems.py from the run's own files. The checks look at form, not 
 
 **core** (ended: yes):
 - [final_bundle.json](core/final_bundle.json)
+- [attack_navigator_layer.json](core/attack_navigator_layer.json)
+- [misp_event_tags.json](core/misp_event_tags.json)
 
 **tactical** (ended: did not run)
 
