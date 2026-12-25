@@ -1,0 +1,328 @@
+{
+  "domain": "PHARMACEUTICAL_RD_AND_CLINICAL_TRIAL_SECURITY",
+  "cti_bundle": "validated_CTI_with_valid_ids.json",
+  "attack_catalogue": "attack_data\\enterprise-attack.json",
+  "attack_version": "19",
+  "attack_patterns_in_bundle": 3,
+  "proposed": 9,
+  "accepted": 2,
+  "rejected": 2,
+  "refuted": 5,
+  "parents_added_for_rule_7": [],
+  "layer_fields_backfilled": [],
+  "accepted_techniques": [
+    {
+      "techniqueID": "T1203",
+      "tactic": "execution",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"[New] The vulnerability CVE-2026-105519 , with a CVSS score of 8.1, is due to improper resolution of path equivalence in Microsoft Internet Information Services (IIS) allows an unauthorised attacker to execute code over a network.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S15"
+        },
+        {
+          "name": "source_quote",
+          "value": "[New] The vulnerability CVE-2026-105519 , with a CVSS score of 8.1, is due to improper resolution of path equivalence in Microsoft Internet Information Services (IIS) allows an unauthorised attacker to execute code over a network."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The observed behaviour involves exploiting a software vulnerability (CVE-2026-105519) in IIS to achieve remote code execution, which directly aligns with the definition of T1203. The sentence explicitly states that the vulnerability allows 'unauthorised attacker[s] to execute code over a network,' c"
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1068",
+      "tactic": "privilege-escalation",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Depending on how an application is configured, exploitation could expose sensitive information, allow access to protected functionality, cause a denial of service, or lead to remote code execution [7, 8].\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S17"
+        },
+        {
+          "name": "source_quote",
+          "value": "Depending on how an application is configured, exploitation could expose sensitive information, allow access to protected functionality, cause a denial of service, or lead to remote code execution [7, 8]."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The observed behaviour (exploiting IIS path equivalence bypass for privilege escalation/remote code execution) aligns with the definition of T1068, which explicitly includes software exploitation to elevate privileges or circumvent restrictions. The sentence confirms that exploitation can lead to re"
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    }
+  ],
+  "rejected_techniques": [
+    {
+      "entry": {
+        "techniqueID": "T1566.003",
+        "tactic": "initial-access",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Specially crafted characters in the URL path, such as encoded quotation marks or line separators, can break out of compiler directives in the source code that ASP.NET generates, allowing attacker-controlled code to be compiled and executed on the server [1].\"",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S9"
+          },
+          {
+            "name": "source_quote",
+            "value": "Specially crafted characters in the URL path, such as encoded quotation marks or line separators, can break out of compiler directives in the source code that ASP.NET generates, allowing attacker-controlled code to be compiled and executed on the server [1]."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "attack-pattern--927a44f4-e0d8-4731-8b2e-3c053c0a1701"
+          }
+        ]
+      },
+      "reasons": [
+        "technique T1566.003 was not among the candidates offered for this behaviour"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1027.018",
+        "tactic": "stealth",
+        "score": 66,
+        "color": "",
+        "comment": "Confidence: medium\nSupporting sentence(s):\n\"Specially crafted characters in the URL path, such as encoded quotation marks or line separators...\" (S9) and \"unusually long URL paths containing /.../ or \\..\\ sequences, cookieless tokens such as (X(A)), or encoded Unicode quotation marks and line separators (e.g. %E2%80%A8) in IIS and HTTP.sys logs [3].\" (S45)",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "medium"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S9,S45"
+          },
+          {
+            "name": "source_quote",
+            "value": "\"Specially crafted characters in the URL path, such as encoded quotation marks or line separators...\" and \"unusually long URL paths containing /.../ or \\..\\ sequences, cookieless tokens such as (X(A)), or encoded Unicode quotation marks and line separators (e.g. %E2%80%A8) in IIS and HTTP.sys logs [3].\""
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "attack-pattern--927a44f4-e0d8-4731-8b2e-3c053c0a1701"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text"
+      ]
+    }
+  ],
+  "refuted_techniques": [
+    {
+      "techniqueID": "T1071.002",
+      "tactic": "command-and-control",
+      "score": 33,
+      "color": "",
+      "comment": "Confidence: low\nSupporting sentence(s):\n\"Any application serving HTTP/2 or HTTP/3 through HTTP.sys may be affected, not only IIS [5].\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "low"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S25"
+        },
+        {
+          "name": "source_quote",
+          "value": "Any application serving HTTP/2 or HTTP/3 through HTTP.sys may be affected, not only IIS [5]."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--3741a33a-feab-4c85-b671-1d1c75a73f1c"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The observed behaviour involves exploiting a vulnerability in HTTP/2 or HTTP/3 range requests to leak data (file over-read), not file transfer protocols for command-and-control. The sentence only describes the affected software stack, not any use of file transfer protocols."
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1574.005",
+      "tactic": "execution",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: medium\nSupporting sentence(s):\n\"Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S27"
+        },
+        {
+          "name": "source_quote",
+          "value": "Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The observed behaviour (IIS Path Equivalence Bypass) involves exploiting path resolution flaws in IIS to bypass access restrictions, not file permissions weaknesses in installer binaries. The cited sentence describes a prerequisite for exploitation (ASP.NET Forms auth + config-based restrictions), w"
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1048",
+      "tactic": "exfiltration",
+      "score": 33,
+      "color": "",
+      "comment": "Confidence: low\nSupporting sentence(s):\n\"Leaking web.config requires HTTP/2 or HTTP/3 to be enabled (HTTP/2 is enabled by default for HTTPS sites on IIS 10), an 8.3 short name to exist for web.config , and runAllManagedModulesForAllRequests not to be set to true [5].\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "low"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S12"
+        },
+        {
+          "name": "source_quote",
+          "value": "Leaking web.config requires HTTP/2 or HTTP/3 to be enabled (HTTP/2 is enabled by default for HTTPS sites on IIS 10), an 8.3 short name to exist for web.config , and runAllManagedModulesForAllRequests not to be set to true [5]."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--3741a33a-feab-4c85-b671-1d1c75a73f1c"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The observed behaviour involves exploiting a vulnerability (CVE-2026-145705) to read past file boundaries via HTTP/2 or HTTP/3 range requests, which is not described by T1048. The sentence focuses on technical prerequisites for the exploit (HTTP/2/3 enabled, 8.3 short names, IIS configuration), not "
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1048.003",
+      "tactic": "exfiltration",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: medium\nSupporting sentence(s):\n\"If web.config also contains an explicit machineKey , the leaked key can be used to execute code with the identity of the application pool; auto-generated keys are not exposed [5].\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S13"
+        },
+        {
+          "name": "source_quote",
+          "value": "If web.config also contains an explicit machineKey , the leaked key can be used to execute code with the identity of the application pool; auto-generated keys are not exposed [5]."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--3741a33a-feab-4c85-b671-1d1c75a73f1c"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The observed behaviour involves a vulnerability (CVE-2026-145705) where HTTP/2 or HTTP/3 range requests are abused to read past file boundaries in IIS, leaking sensitive data (e.g., web.config contents). While this *could* be framed as exfiltration over an unencrypted protocol (HTTP/2/3), the senten"
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1574.006",
+      "tactic": "stealth",
+      "score": 33,
+      "color": "",
+      "comment": "Confidence: low\nSupporting sentence(s):\n\"The vulnerability does not depend on a specific application [2]: the exploit chain uses .aspx files present on every standard Windows installation, so a server does not need to run a custom ASP.NET site to be affected [3].\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "low"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S10"
+        },
+        {
+          "name": "source_quote",
+          "value": "The vulnerability does not depend on a specific application [2]: the exploit chain uses .aspx files present on every standard Windows installation, so a server does not need to run a custom ASP.NET site to be affected [3]."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--927a44f4-e0d8-4731-8b2e-3c053c0a1701"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The observed behaviour involves code injection via ASP.NET dynamic compilation (CVE-2026-142748), which is unrelated to dynamic linker hijacking (T1574.006). The sentence describes a vulnerability in .aspx files and ASP.NET compiler directives, not environment variable manipulation or shared library"
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "type": "bundle",
+  "id": "bundle--9f1d7e8b-3c4a-46d2-b8f7-a1e0d4f5c6a1",
+  "spec_version": "2.1",
+  "created_by_ref": null,
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--3b9f8d7e-2c1a-456b-9e0f-a1b2c3d4e5f6",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T12:00:00Z",
+      "name": "Unknown Microsoft IIS Exploiter Group",
+      "description": "Generic threat actor exploiting critical vulnerabilities in Microsoft IIS, .NET Framework, and HTTP.sys. Likely financially motivated or state-sponsored actors targeting unpatched systems.",
+      "threat_actor_types": [
+        {
+          "threat_actor_type": "unknown"
+        }
+      ],
+      "sophistication": "intermediate",
+      "primary_motivation": "financial-gain"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--a1b2c3d4-e5f6-4789-a0b1-c2d3e4f5a6b7",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T12:00:00Z",
+      "name": "ASP.NET Dynamic Compilation Pipeline Code Injection (CVE-2026-142748)",
+      "description": "The adversary crafts malicious URL paths containing encoded characters to break out of ASP.NET compiler directives, allowing attacker-controlled code to be compiled and executed on the server.",
+      "attack_pattern_types": [
+        {
+          "attack_pattern_type": "code-injection"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "Microsoft Security Advisory",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+          "external_reference_confidence": "high"
+        },
+        {
+          "source_name": "Searchlight Cyber Research",
+          "url": "https://www.slcyber.io/research/nemesiis-writeup",
+          "external_reference_confidence": "high"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--b2c3d4e5-f6a7-4890-b1c2-d3e4f5a6b7c8",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T12:00:00Z",
+      "name": "HTTP.sys HTTP/2 and HTTP/3 Range Request Over-read (CVE-2026-145705)",
+      "description": "The adversary sends crafted HTTP/2 or HTTP/3 range requests to read past the end of files in IIS file cache, leaking web.config contents.",
+      "attack_pattern_types": [
+        {
+          "attack_pattern_type": "information-disclosure"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "iis2bleed Research",
+          "url": "https://iis2bleed.com/",
+          "external_reference_confidence": "high"
+        },
+        {
+          "source_name": "Microsoft Security Advisory",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705",
+          "external_reference_confidence": "high"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--c3d4e5f6-a7b8-4901-c2d3-e4f5a6b7c8d9",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T12:00:00Z",
+      "name": "IIS Path Equivalence Bypass (CVE-2026-105519)",
+      "description": "The adversary exploits improper path equivalence resolution in IIS to bypass application access restrictions, potentially leading to remote code execution.",
+      "attack_pattern_types": [
+        {
+          "attack_pattern_type": "access-control-bypass"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "Microsoft Security Advisory",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+          "external_reference_confidence": "high"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--d4e5f6a7-b8c9-4012-d3e4-f5a6b7c8d9e0",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T12:00:00Z",
+      "name": "CVE-2026-142748 (NemesIIS)",
+      "description": "Critical remote code execution vulnerability in ASP.NET dynamic compilation pipeline on .NET Framework 3.5 and 4.6.2 to 4.8.1.",
+      "cvss_score_source": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+      "cvss_version": "3.1",
+      "cvss_score": 9.8,
+      "vulnerable_software_countries": [
+        {
+          "country": "US"
+        },
+        {
+          "country": "EU"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "Microsoft Security Advisory",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+          "external_reference_confidence": "high"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--e5f6a7b8-c9d0-4123-e4f5-a6b7c8d9e0f1",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T12:00:00Z",
+      "name": "CVE-2026-145705 (iis2bleed)",
+      "description": "High severity information disclosure vulnerability in HTTP.sys allowing out-of-bounds read of files in IIS file cache.",
+      "cvss_score_source": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705",
+      "cvss_version": "3.1",
+      "cvss_score": 7.5,
+      "external_references": [
+        {
+          "source_name": "Microsoft Security Advisory",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705",
+          "external_reference_confidence": "high"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--f6a7b8c9-d0e1-4234-f5a6-b7c8d9e0f1g2",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T12:00:00Z",
+      "name": "CVE-2026-105519 (IIS Path Equivalence Bypass)",
+      "description": "Critical vulnerability allowing unauthenticated attackers to bypass application access restrictions in IIS, potentially leading to remote code execution.",
+      "cvss_score_source": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+      "cvss_version": "3.1",
+      "cvss_score": 8.1,
+      "external_references": [
+        {
+          "source_name": "Microsoft Security Advisory",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+          "external_reference_confidence": "high"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--g7h8i9j0-k1l2-4345-g6h7-i8j9k0l1m2n3",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T12:00:00Z",
+      "name": "IIS Exploitation Hunting Leads",
+      "description": "Indicators for detecting exploitation attempts of IIS vulnerabilities. Includes unusual URL patterns and encoded characters.",
+      "indicator_types": [
+        {
+          "indicator_type": "malicious-activity"
+        }
+      ],
+      "pattern": "[ipv4-addr:value = '139.59.207.218'] OR [url-value:endswith='/.../' OR contains='%E2%80%A8' OR contains='(X(A))']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-12-08T00:00:00Z"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--h8i9j0k1-l2m3-4456-h7i8-j9k0l1m2n3o4",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T12:00:00Z",
+      "name": "HTTP/2 HTTP.sys Exploitation Indicator",
+      "description": "Indicators for detecting exploitation of CVE-2026-145705 via HTTP/2 range requests.",
+      "indicator_types": [
+        {
+          "indicator_type": "malicious-activity"
+        }
+      ],
+      "pattern": "[http-method:value = 'RANGE'] AND [url-value:endswith='WEB~1.CON'] AND [http-response-status-code:value = 404]",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-12-08T00:00:00Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--i9j0k1l2-m3n4-4567-i8j9-k0l1m2n3o4p5",
+      "spec_version": "2.1",
+      "value": "139.59.207.218"
+    },
+    {
+      "type": "url",
+      "id": "url--j0k1l2m3-n4o5-4678-j9k0-l1m2n3o4p5q6",
+      "spec_version": "2.1",
+      "value": "http://example.com/../%E2%80%A8"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--k1l2m3n4-o5p6-4789-k1l2-m3n4o5p6q7r8",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T12:00:00Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--3b9f8d7e-2c1a-456b-9e0f-a1b2c3d4e5f6",
+      "target_ref": "attack-pattern--a1b2c3d4-e5f6-4789-a0b1-c2d3e4f5a6b7"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--l2m3n4o5-p6q7-4890-l2m3-n4o5p6q7r8s9",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T12:00:00Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--3b9f8d7e-2c1a-456b-9e0f-a1b2c3d4e5f6",
+      "target_ref": "attack-pattern--b2c3d4e5-f6a7-4890-b1c2-d3e4f5a6b7c8"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--m3n4o5p6-q7r8-4901-m3n4-o5p6q7r8s9t0",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T12:00:00Z",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--3b9f8d7e-2c1a-456b-9e0f-a1b2c3d4e5f6",
+      "target_ref": "attack-pattern--c3d4e5f6-a7b8-4901-c2d3-e4f5a6b7c8d9"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--n4o5p6q7-r8s9-4a01-n4o5-p6q7r8s9t0u1",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T12:00:00Z",
+      "relationship_type": "exploits",
+      "source_ref": "attack-pattern--a1b2c3d4-e5f6-4789-a0b1-c2d3e4f5a6b7",
+      "target_ref": "vulnerability--d4e5f6a7-b8c9-4012-d3e4-f5a6b7c8d9e0"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--o5p6q7r8-s9t0-4b12-o5p6-q7r8s9t0u1v2",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T12:00:00Z",
+      "relationship_type": "exploits",
+      "source_ref": "attack-pattern--b2c3d4e5-f6a7-4890-b1c2-d3e4f5a6b7c8",
+      "target_ref": "vulnerability--e5f6a7b8-c9d0-4123-e4f5-a6b7c8d9e0f1"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--p6q7r8s9-t0u1-4c23-p6q7-r8s9t0u1v2w3",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T12:00:00Z",
+      "relationship_type": "exploits",
+      "source_ref": "attack-pattern--c3d4e5f6-a7b8-4901-c2d3-e4f5a6b7c8d9",
+      "target_ref": "vulnerability--f6a7b8c9-d0e1-4234-f5a6-b7c8d9e0f1g2"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--q7r8s9t0-u1v2-4d34-q7r8-s9t0u1v2w3x4",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T12:00:00Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--g7h8i9j0-k1l2-4345-g6h7-i8j9k0l1m2n3",
+      "target_ref": "threat-actor--3b9f8d7e-2c1a-456b-9e0f-a1b2c3d4e5f6"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--r8s9t0u1-v2w3-4e45-r8s9-t0u1v2w3x4y5",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T12:00:00Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--h8i9j0k1-l2m3-4456-h7i8-j9k0l1m2n3o4",
+      "target_ref": "threat-actor--3b9f8d7e-2c1a-456b-9e0f-a1b2c3d4e5f6"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--s9t0u1v2-w3x4-4f56-s9t0-u1v2w3x4y5z6",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T12:00:00Z",
+      "name": "Apply Microsoft IIS Security Updates",
+      "description": "Install the latest Windows and .NET Framework security updates to address CVE-2026-142748, CVE-2026-145705, and CVE-2026-105519.",
+      "mitigation_status": {
+        "status": "recommended"
+      }
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--t0u1v2w3-x4y5-4g67-t0u1-v2w3x4y5z6a7",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T12:00:00Z",
+      "name": "Disable HTTP/2 and HTTP/3 in IIS",
+      "description": "Disable HTTP/2 and HTTP/3 to mitigate CVE-2026-145705. This requires a server reboot.",
+      "mitigation_status": {
+        "status": "temporary"
+      }
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--u1v2w3x4-y5z6-4h78-u1v2-w3x4y5z6a7b8",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T12:00:00Z",
+      "name": "Rotate ASP.NET Machine Keys and Secrets",
+      "description": "After patching, rotate ASP.NET machine keys and other secrets stored in web.config or readable by the application pool.",
+      "mitigation_status": {
+        "status": "recommended"
+      }
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--v2w3x4y5-z6a7-4i89-v2w3-x4y5z6a7b8c9",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T12:00:00Z",
+      "name": "Check for Compromise and Remove Web Shells",
+      "description": "Check for signs of compromise such as web shells, new files, or unexpected child processes of w3wp.exe.",
+      "mitigation_status": {
+        "status": "recommended"
+      }
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--w3x4y5z6-a7b8-4j90-w3x4-y5z6a7b8c9d0",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T12:00:00Z",
+      "relationship_type": "indicates",
+      "source_ref": "course-of-action--s9t0u1v2-w3x4-4f56-s9t0-u1v2w3x4y5z6",
+      "target_ref": "threat-actor--3b9f8d7e-2c1a-456b-9e0f-a1b2c3d4e5f6"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--x4y5z6a7-b8c9-4k01-x4y5-z6a7b8c9d0e1",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T12:00:00Z",
+      "relationship_type": "indicates",
+      "source_ref": "course-of-action--t0u1v2w3-x4y5-4g67-t0u1-v2w3x4y5z6a7",
+      "target_ref": "threat-actor--3b9f8d7e-2c1a-456b-9e0f-a1b2c3d4e5f6"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--y5z6a7b8-c9d0-4l12-y5z6-a7b8c9d0e1f2",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T12:00:00Z",
+      "relationship_type": "indicates",
+      "source_ref": "course-of-action--u1v2w3x4-y5z6-4h78-u1v2-w3x4y5z6a7b8",
+      "target_ref": "threat-actor--3b9f8d7e-2c1a-456b-9e0f-a1b2c3d4e5f6"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--z6a7b8c9-d0e1-4m23-z6a7-b8c9d0e1f2g3",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T12:00:00Z",
+      "relationship_type": "indicates",
+      "source_ref": "course-of-action--v2w3x4y5-z6a7-4i89-v2w3-x4y5z6a7b8c9",
+      "target_ref": "threat-actor--3b9f8d7e-2c1a-456b-9e0f-a1b2c3d4e5f6"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "name": "PHARMACEUTICAL_RD_AND_CLINICAL_TRIAL_SECURITY TTP Mapping",
+  "versions": {
+    "attack": "19",
+    "navigator": "5.2.0",
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "Mapping of ASP.NET dynamic compilation pipeline code injection (CVE-2026-142748) to MITRE ATT&CK v19 techniques.",
+  "techniques": [
+    {
+      "techniqueID": "T1566.003",
+      "tactic": "initial-access",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Specially crafted characters in the URL path, such as encoded quotation marks or line separators, can break out of compiler directives in the source code that ASP.NET generates, allowing attacker-controlled code to be compiled and executed on the server [1].\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S9"
+        },
+        {
+          "name": "source_quote",
+          "value": "\"Specially crafted characters in the URL path, such as encoded quotation marks or line separators, can break out of compiler directives in the source code that ASP.NET generates, allowing attacker-controlled code to be compiled and executed on the server [1].\""
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1027.018",
+      "tactic": "stealth",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: medium\nSupporting sentence(s):\n\"Specially crafted characters in the URL path, such as encoded quotation marks or line separators...\" (S9) and \"unusually long URL paths containing /.../ or \\..\\ sequences, cookieless tokens such as (X(A)), or encoded Unicode quotation marks and line separators (e.g. %E2%80%A8) in IIS and HTTP.sys logs [3].\" (S45)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S9,S45"
+        },
+        {
+          "name": "source_quote",
+          "value": "\"Specially crafted characters in the URL path, such as encoded quotation marks or line separators...\" and \"unusually long URL paths containing /.../ or \\..\\ sequences, cookieless tokens such as (X(A)), or encoded Unicode quotation marks and line separators (e.g. %E2%80%A8) in IIS and HTTP.sys logs [3].\""
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1574.006",
+      "tactic": "stealth",
+      "score": 33,
+      "color": "",
+      "comment": "Confidence: low\nSupporting sentence(s):\n\"The exploit chain uses .aspx files present on every standard Windows installation, so a server does not need to run a custom ASP.NET site to be affected [3].\" (S10)",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "low"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S10"
+        },
+        {
+          "name": "source_quote",
+          "value": "\"The exploit chain uses .aspx files present on every standard Windows installation, so a server does not need to run a custom ASP.NET site to be affected [3].\""
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP1"
+        }
+      ]
+    }
+  ],
+  "gradient": {
+    "colors": [
+      "#ff6666",
+      "#ffe766",
+      "#8ec843"
+    ],
+    "minValue": 0,
+    "maxValue": 100
+  },
+  "legendItems": [
+    {
+      "label": "High confidence",
+      "color": "#8ec843"
+    },
+    {
+      "label": "Medium confidence",
+      "color": "#ffe766"
+    },
+    {
+      "label": "Low confidence",
+      "color": "#ff6666"
+    }
+  ],
+  "layout": {
+    "layout": "side",
+    "showID": true,
+    "showName": true,
+    "expandedSubtechniques": "annotated"
+  },
+  "selectTechniquesAcrossTactics": true,
+  "selectSubtechniquesWithParent": false
+}

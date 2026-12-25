@@ -9,3 +9,4 @@ Each incident folder states its source and the exact input the pipeline was give
 | 2026-10-20 | SafePay ransomware, CISA AA26-293A | [aa26-293a](aa26-293a/README.md) |
 | 2026-12-09 | Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET, NCSC UK | [20261209_ncsc-uk_active-exploitation-of-vulnerability-aff](20261209_ncsc-uk_active-exploitation-of-vulnerability-aff/README.md) |
 | 2026-12-10 | Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching, CISA | [20261210_cisa_critical-vulnerabilities-impacting-asp-n](20261210_cisa_critical-vulnerabilities-impacting-asp-n/README.md) |
+| 2026-12-10 | 2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys, CERT-EU | [20261210_cert-eu_2026-024-critical-vulnerabilities-in-mic](20261210_cert-eu_2026-024-critical-vulnerabilities-in-mic/README.md) |

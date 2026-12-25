@@ -1,0 +1,217 @@
+{
+  "threat-actor--3b9f8d7e-2c1a-456b-9e0f-a1b2c3d4e5f6": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name",
+    "threat_actor_types"
+  ],
+  "attack-pattern--a1b2c3d4-e5f6-4789-a0b1-c2d3e4f5a6b7": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "attack-pattern--b2c3d4e5-f6a7-4890-b1c2-d3e4f5a6b7c8": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "attack-pattern--c3d4e5f6-a7b8-4901-c2d3-e4f5a6b7c8d9": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "vulnerability--d4e5f6a7-b8c9-4012-d3e4-f5a6b7c8d9e0": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "vulnerability--e5f6a7b8-c9d0-4123-e4f5-a6b7c8d9e0f1": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "vulnerability--f6a7b8c9-d0e1-4234-f5a6-b7c8d9e0f1g2": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "indicator--g7h8i9j0-k1l2-4345-g6h7-i8j9k0l1m2n3": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "pattern",
+    "pattern_type",
+    "valid_from"
+  ],
+  "indicator--h8i9j0k1-l2m3-4456-h7i8-j9k0l1m2n3o4": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "pattern",
+    "pattern_type",
+    "valid_from"
+  ],
+  "ipv4-addr--i9j0k1l2-m3n4-4567-i8j9-k0l1m2n3o4p5": [
+    "type",
+    "id",
+    "value"
+  ],
+  "url--j0k1l2m3-n4o5-4678-j9k0-l1m2n3o4p5q6": [
+    "type",
+    "id",
+    "value"
+  ],
+  "relationship--k1l2m3n4-o5p6-4789-k1l2-m3n4o5p6q7r8": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--l2m3n4o5-p6q7-4890-l2m3-n4o5p6q7r8s9": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--m3n4o5p6-q7r8-4901-m3n4-o5p6q7r8s9t0": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--n4o5p6q7-r8s9-4a01-n4o5-p6q7r8s9t0u1": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--o5p6q7r8-s9t0-4b12-o5p6-q7r8s9t0u1v2": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--p6q7r8s9-t0u1-4c23-p6q7-r8s9t0u1v2w3": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--q7r8s9t0-u1v2-4d34-q7r8-s9t0u1v2w3x4": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--r8s9t0u1-v2w3-4e45-r8s9-t0u1v2w3x4y5": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "course-of-action--s9t0u1v2-w3x4-4f56-s9t0-u1v2w3x4y5z6": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "course-of-action--t0u1v2w3-x4y5-4g67-t0u1-v2w3x4y5z6a7": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "course-of-action--u1v2w3x4-y5z6-4h78-u1v2-w3x4y5z6a7b8": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "course-of-action--v2w3x4y5-z6a7-4i89-v2w3-x4y5z6a7b8c9": [
+    "type",
+    "spec_version",
+    "id",
+    "created",
+    "modified",
+    "name"
+  ],
+  "relationship--w3x4y5z6-a7b8-4j90-w3x4-y5z6a7b8c9d0": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--x4y5z6a7-b8c9-4k01-x4y5-z6a7b8c9d0e1": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--y5z6a7b8-c9d0-4l12-y5z6-a7b8c9d0e1f2": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ],
+  "relationship--z6a7b8c9-d0e1-4m23-z6a7-b8c9d0e1f2g3": [
+    "type",
+    "spec_version",
+    "id",
+    "relationship_type",
+    "source_ref",
+    "target_ref"
+  ]
+}

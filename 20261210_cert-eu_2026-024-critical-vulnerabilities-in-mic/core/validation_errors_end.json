@@ -1,0 +1,43 @@
+{
+  "threat-actor--91442a37-cab5-4148-8152-0a8367f20dc3": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--927a44f4-e0d8-4731-8b2e-3c053c0a1701": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--3741a33a-feab-4c85-b671-1d1c75a73f1c": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "vulnerability--2fa372b0-9cc7-401b-940a-8da9e990d5c7": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "vulnerability--8534f1db-8388-44bf-b64d-33b67bdbede6": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "vulnerability--30d3a5b7-801a-4419-b61c-a73c6d57db53": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "indicator--d77f6844-ae71-41d1-87f8-56df30e1523b": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "indicator--3f10a0ee-973b-4e19-9717-755c7d276926": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "ipv4-addr--e1523f13-5056-4767-80c5-c4983a8da589": null,
+  "url--31624161-9f3a-4ffa-904d-2ece569dd62e": null,
+  "course-of-action--5d36eb09-e512-4199-87a2-b6fedb00275a": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "course-of-action--47114fcc-c732-48c7-a056-d37db21c89e6": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "course-of-action--257e73d9-2015-46e0-98d9-c26fe3725f02": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "course-of-action--6391ced4-463a-4972-8a4e-28fd1333b42c": {
+    "confidence": "Field confidence must be an integer"
+  }
+}

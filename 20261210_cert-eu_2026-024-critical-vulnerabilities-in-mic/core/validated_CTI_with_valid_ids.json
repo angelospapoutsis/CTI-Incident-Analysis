@@ -1,0 +1,1062 @@
+{
+  "type": "bundle",
+  "id": "bundle--60694eea-7995-4847-b8d4-d2055fa53cdf",
+  "spec_version": "2.1",
+  "created_by_ref": null,
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--91442a37-cab5-4148-8152-0a8367f20dc3",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T21:30:00Z",
+      "name": "Unknown Microsoft IIS Exploiter Group",
+      "description": "Generic threat actor exploiting critical vulnerabilities in Microsoft IIS, .NET Framework, and HTTP.sys. Likely financially motivated or state-sponsored actors targeting unpatched systems.",
+      "threat_actor_types": [
+        {
+          "threat_actor_type": "nation-state"
+        }
+      ],
+      "sophistication": "intermediate",
+      "primary_motivation": "financial-gain",
+      "resource_level": "enterprise",
+      "confidence": "high",
+      "lang": "en",
+      "aliases": [
+        {
+          "alias": "NemesIIS Exploiters"
+        },
+        {
+          "alias": "iis2bleed Actors"
+        }
+      ],
+      "first_seen": "2026-12-08T00:00:00Z",
+      "last_seen": "2026-12-10T21:30:00Z"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--927a44f4-e0d8-4731-8b2e-3c053c0a1701",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T21:30:00Z",
+      "name": "ASP.NET Dynamic Compilation Pipeline Code Injection (CVE-2026-142748)",
+      "description": "The adversary crafts malicious URL paths containing encoded characters to break out of ASP.NET compiler directives, allowing attacker-controlled code to be compiled and executed on the server. This vulnerability affects .NET Framework 3.5 and 4.6.2 to 4.8.1.",
+      "attack_pattern_types": [
+        {
+          "attack_pattern_type": "code-injection"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "Microsoft Security Advisory",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+          "external_reference_confidence": "high"
+        },
+        {
+          "source_name": "Searchlight Cyber Research",
+          "url": "https://www.slcyber.io/research/nemesiis-writeup",
+          "external_reference_confidence": "high"
+        }
+      ],
+      "confidence": "high",
+      "lang": "en"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--3741a33a-feab-4c85-b671-1d1c75a73f1c",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T21:30:00Z",
+      "name": "HTTP.sys HTTP/2 and HTTP/3 Range Request Over-read (CVE-2026-145705)",
+      "description": "The adversary sends crafted HTTP/2 or HTTP/3 range requests to read past the end of files in IIS file cache, leaking web.config contents. This vulnerability affects Windows 10 versions 1809, 21H2 and 22H2, Windows 11 versions 24H2, 25H2, 26H1 and 26H2, and Windows Server 2019, 2022, and 2025.",
+      "attack_pattern_types": [
+        {
+          "attack_pattern_type": "information-disclosure"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "iis2bleed Research",
+          "url": "https://iis2bleed.com/",
+          "external_reference_confidence": "high"
+        },
+        {
+          "source_name": "Microsoft Security Advisory",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705",
+          "external_reference_confidence": "high"
+        }
+      ],
+      "confidence": "high",
+      "lang": "en"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T21:30:00Z",
+      "name": "IIS Path Equivalence Bypass (CVE-2026-105519)",
+      "description": "The adversary exploits improper path equivalence resolution in IIS to bypass application access restrictions, potentially leading to remote code execution. This vulnerability affects Windows 10, Windows 11, and Windows Server 2022 and 2025.",
+      "attack_pattern_types": [
+        {
+          "attack_pattern_type": "access-control-bypass"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "Microsoft Security Advisory",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+          "external_reference_confidence": "high"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1203",
+          "url": "https://attack.mitre.org/techniques/T1203",
+          "description": "Exploitation for Client Execution"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1068",
+          "url": "https://attack.mitre.org/techniques/T1068",
+          "description": "Exploitation for Privilege Escalation"
+        }
+      ],
+      "confidence": 100,
+      "lang": "en",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "execution"
+        },
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "privilege-escalation"
+        }
+      ],
+      "labels": [
+        "misp-galaxy:mitre-attack-pattern=\"Exploitation for Client Execution - T1203\"",
+        "misp-galaxy:mitre-attack-pattern=\"Exploitation for Privilege Escalation - T1068\""
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--2fa372b0-9cc7-401b-940a-8da9e990d5c7",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T21:30:00Z",
+      "name": "CVE-2026-142748 (NemesIIS)",
+      "description": "Critical remote code execution vulnerability in ASP.NET dynamic compilation pipeline on .NET Framework 3.5 and 4.6.2 to 4.8.1.",
+      "cvss_score_source": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+      "cvss_version": "3.1",
+      "cvss_score": 9.8,
+      "vulnerable_software_countries": [
+        {
+          "country": "US"
+        },
+        {
+          "country": "EU"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "Microsoft Security Advisory",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+          "external_reference_confidence": "high"
+        }
+      ],
+      "confidence": "high",
+      "lang": "en"
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--8534f1db-8388-44bf-b64d-33b67bdbede6",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T21:30:00Z",
+      "name": "CVE-2026-145705 (iis2bleed)",
+      "description": "High severity information disclosure vulnerability in HTTP.sys allowing out-of-bounds read of files in IIS file cache.",
+      "cvss_score_source": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705",
+      "cvss_version": "3.1",
+      "cvss_score": 7.5,
+      "external_references": [
+        {
+          "source_name": "Microsoft Security Advisory",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705",
+          "external_reference_confidence": "high"
+        }
+      ],
+      "confidence": "high",
+      "lang": "en"
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--30d3a5b7-801a-4419-b61c-a73c6d57db53",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T21:30:00Z",
+      "name": "CVE-2026-105519 (IIS Path Equivalence Bypass)",
+      "description": "Critical vulnerability allowing unauthenticated attackers to bypass application access restrictions in IIS, potentially leading to remote code execution.",
+      "cvss_score_source": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+      "cvss_version": "3.1",
+      "cvss_score": 8.1,
+      "external_references": [
+        {
+          "source_name": "Microsoft Security Advisory",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+          "external_reference_confidence": "high"
+        }
+      ],
+      "confidence": "high",
+      "lang": "en"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--d77f6844-ae71-41d1-87f8-56df30e1523b",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T21:30:00Z",
+      "name": "IIS Exploitation Hunting Leads",
+      "description": "Indicators for detecting exploitation attempts of IIS vulnerabilities. Includes unusual URL patterns and encoded characters.",
+      "indicator_types": [
+        {
+          "indicator_type": "malicious-activity"
+        }
+      ],
+      "pattern": "[ipv4-addr:value = '139.59.207.218'] OR [url-value:endswith='/.../' OR contains='%E2%80%A8' OR contains='(X(A))']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-12-08T00:00:00Z",
+      "confidence": "high",
+      "lang": "en"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--3f10a0ee-973b-4e19-9717-755c7d276926",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T21:30:00Z",
+      "name": "HTTP/2 HTTP.sys Exploitation Indicator",
+      "description": "Indicators for detecting exploitation of CVE-2026-145705 via HTTP/2 range requests.",
+      "indicator_types": [
+        {
+          "indicator_type": "malicious-activity"
+        }
+      ],
+      "pattern": "[http-method:value = 'RANGE'] AND [url-value:endswith='WEB~1.CON'] AND [http-response-status-code:value = 404]",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-12-08T00:00:00Z",
+      "confidence": "high",
+      "lang": "en"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--e1523f13-5056-4767-80c5-c4983a8da589",
+      "spec_version": "2.1",
+      "value": "139.59.207.218",
+      "defanged": true
+    },
+    {
+      "type": "url",
+      "id": "url--31624161-9f3a-4ffa-904d-2ece569dd62e",
+      "spec_version": "2.1",
+      "value": "http://example.com/../%E2%80%A8",
+      "defanged": true
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--5d36eb09-e512-4199-87a2-b6fedb00275a",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T21:30:00Z",
+      "name": "Apply Microsoft IIS Security Updates",
+      "description": "Install the latest Windows and .NET Framework security updates to address CVE-2026-142748, CVE-2026-145705, and CVE-2026-105519.",
+      "mitigation_status": {
+        "status": "recommended"
+      },
+      "confidence": "high",
+      "lang": "en"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--47114fcc-c732-48c7-a056-d37db21c89e6",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T21:30:00Z",
+      "name": "Disable HTTP/2 and HTTP/3 in IIS",
+      "description": "Disable HTTP/2 and HTTP/3 to mitigate CVE-2026-145705. This requires a server reboot.",
+      "mitigation_status": {
+        "status": "temporary"
+      },
+      "confidence": "high",
+      "lang": "en"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--257e73d9-2015-46e0-98d9-c26fe3725f02",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T21:30:00Z",
+      "name": "Rotate ASP.NET Machine Keys and Secrets",
+      "description": "After patching, rotate ASP.NET machine keys and other secrets stored in web.config or readable by the application pool.",
+      "mitigation_status": {
+        "status": "recommended"
+      },
+      "confidence": "high",
+      "lang": "en"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--6391ced4-463a-4972-8a4e-28fd1333b42c",
+      "spec_version": "2.1",
+      "created_at": "2026-12-10T12:00:00Z",
+      "modified_at": "2026-12-10T21:30:00Z",
+      "name": "Check for Compromise and Remove Web Shells",
+      "description": "Check for signs of compromise such as web shells, new files, or unexpected child processes of w3wp.exe.",
+      "mitigation_status": {
+        "status": "recommended"
+      },
+      "confidence": "high",
+      "lang": "en"
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--a79882d7-c206-5ffb-ade8-7d3b09ee4c92",
+      "created": "2026-12-23T22:51:55.536Z",
+      "modified": "2026-12-23T22:51:55.536Z",
+      "abstract": "ATT&CK v19 mapping evidence: T1203 (Exploitation for Client Execution)",
+      "content": "[New] The vulnerability CVE-2026-105519 , with a CVSS score of 8.1, is due to improper resolution of path equivalence in Microsoft Internet Information Services (IIS) allows an unauthorised attacker to execute code over a network.",
+      "confidence": 100,
+      "object_refs": [
+        "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672"
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--520fb88f-5ad0-59d7-9eb5-c6a5e9a42c40",
+      "created": "2026-12-23T22:51:55.536Z",
+      "modified": "2026-12-23T22:51:55.536Z",
+      "abstract": "ATT&CK v19 mapping evidence: T1068 (Exploitation for Privilege Escalation)",
+      "content": "Depending on how an application is configured, exploitation could expose sensitive information, allow access to protected functionality, cause a denial of service, or lead to remote code execution [7, 8].",
+      "confidence": 100,
+      "object_refs": [
+        "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672"
+      ]
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--b62cd039-599d-56e5-ada7-a0adaa7b165b",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "name": "APT28",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "G0007",
+          "url": "https://attack.mitre.org/groups/G0007"
+        }
+      ],
+      "description": "[APT28](https://attack.mitre.org/groups/G0007) is a threat group that has been attributed to Russia's General Staff Main Intelligence Directorate (GRU) 85th Main Special Service Center (GTsSS) military unit 26165.(Citation: NSA/FBI Drovorub August 2020)(Citation: Cybersecurity Advisory GRU Brute Force Campaign July 2021) This group has been active since at least 2004.(Citation: DOJ GRU Indictment Jul 2018)(Citation: Ars Technica GRU indictment Jul 2018)(Citation: Crowdstrike DNC June 2016)(Citation: FireEye APT28)(Citation: SecureWorks TG-4127)(Citation: FireEye APT28 January 2017)(Citation: GRIZZLY STEPPE JAR)(Citation: Sofacy DealersChoice)(Citation: Palo Alto Sofacy 06-2018)(Citation: Symantec APT28 Oct 2018)(Citation: ESET Zebrocy May 2019) [APT28](https://attack.mitre.org/groups/G0007) reportedly compromised the Hillary Clinton campaign, the Democratic National Committee, and the Democratic Congressional Campaign Committee in 2016 in an attempt to interfere with the U.S. presidential election.(Citation: Crowdstrike DNC June 2016) In 2018, the US indicted five GRU Unit 26165 officers associated with [APT28](https://attack.mitre.org/groups/G0007) for cyber operations (including close-access operations) conducted between 2014 and 2018 against the World Anti-Doping Agency (WADA), the US Anti-Doping Agency, a US nuclear facility, the Organization for the Prohibition of Chemical Weapons (OPCW), the Spiez Swiss Chemicals Laboratory, and other organizations.(Citation: US District Court Indictment GRU Oct 2018) Some of these were conducted with the assistance of GRU Unit 74455, which is also referred to as [Sandworm Team](https://attack.mitre.org/groups/G0034).",
+      "labels": [
+        "misp-galaxy:mitre-intrusion-set=\"APT28 - G0007\""
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--12087e41-3b4f-55e0-b6ef-e8a077d88c2d",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--b62cd039-599d-56e5-ada7-a0adaa7b165b",
+      "target_ref": "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672",
+      "description": "G0007 uses T1203 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1384d174-81c9-581f-ad10-d2ec5fb5897c",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--b62cd039-599d-56e5-ada7-a0adaa7b165b",
+      "target_ref": "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672",
+      "description": "G0007 uses T1068 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4f453271-ab4f-5478-a56d-06dec5555ed9",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "name": "APT29",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "G0016",
+          "url": "https://attack.mitre.org/groups/G0016"
+        }
+      ],
+      "description": "[APT29](https://attack.mitre.org/groups/G0016) is threat group that has been attributed to Russia's Foreign Intelligence Service (SVR).(Citation: White House Imposing Costs RU Gov April 2021)(Citation: UK Gov Malign RIS Activity April 2021) They have operated since at least 2008, often targeting government networks in Europe and NATO member countries, research institutes, and think tanks. [APT29](https://attack.mitre.org/groups/G0016) reportedly compromised the Democratic National Committee starting in the summer of 2015.(Citation: F-Secure The Dukes)(Citation: GRIZZLY STEPPE JAR)(Citation: Crowdstrike DNC June 2016)(Citation: UK Gov UK Exposes Russia SolarWinds April 2021) In April 2021, the US and UK governments attributed the [SolarWinds Compromise](https://attack.mitre.org/campaigns/C0024) to the SVR; public statements included citations to [APT29](https://attack.mitre.org/groups/G0016), Cozy Bear, and The Dukes.(Citation: NSA Joint Advisory SVR SolarWinds April 2021)(Citation: UK NSCS Russia SolarWinds April 2021) Industry reporting also referred to the actors involved in this campaign as UNC2452, NOBELIUM, StellarParticle, Dark Halo, and SolarStorm.(Citation: FireEye SUNBURST Backdoor December 2020)(Citation: MSTIC NOBELIUM Mar 2021)(Citation: CrowdStrike SUNSPOT Implant January 2021)(Citation: Volexity SolarWinds)(Citation: Cybersecurity Advisory SVR TTP May 2021)(Citation: Unit 42 SolarStorm December 2020)",
+      "labels": [
+        "misp-galaxy:mitre-intrusion-set=\"APT29 - G0016\""
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--427aa5cb-2b79-58e1-9cc0-414e9a419c75",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--4f453271-ab4f-5478-a56d-06dec5555ed9",
+      "target_ref": "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672",
+      "description": "G0016 uses T1203 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--829ff6d2-d0e2-5f3f-b4af-0590abc95ba9",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--4f453271-ab4f-5478-a56d-06dec5555ed9",
+      "target_ref": "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672",
+      "description": "G0016 uses T1068 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--b5bd6d31-9459-5d3d-8173-3bbac951af1b",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "name": "Threat Group-3390",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "G0027",
+          "url": "https://attack.mitre.org/groups/G0027"
+        }
+      ],
+      "description": "[Threat Group-3390](https://attack.mitre.org/groups/G0027) is a Chinese threat group that has extensively used strategic Web compromises to target victims.(Citation: Dell TG-3390) The group has been active since at least 2010 and has targeted organizations in the aerospace, government, defense, technology, energy, manufacturing and gambling/betting sectors.(Citation: SecureWorks BRONZE UNION June 2017)(Citation: Securelist LuckyMouse June 2018)(Citation: Trend Micro DRBControl February 2020)",
+      "labels": [
+        "misp-galaxy:mitre-intrusion-set=\"Threat Group-3390 - G0027\""
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--9c016e7f-555f-5335-9882-45063d0d0a03",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--b5bd6d31-9459-5d3d-8173-3bbac951af1b",
+      "target_ref": "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672",
+      "description": "G0027 uses T1203 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--00dc451f-78cb-5a21-9aa9-799a30641c41",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--b5bd6d31-9459-5d3d-8173-3bbac951af1b",
+      "target_ref": "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672",
+      "description": "G0027 uses T1068 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--c0e67949-bbb0-5d50-a01a-7da13f19be5f",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "name": "OilRig",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "G0049",
+          "url": "https://attack.mitre.org/groups/G0049"
+        }
+      ],
+      "description": "[OilRig](https://attack.mitre.org/groups/G0049) is a suspected Iranian threat group that has targeted Middle Eastern and international victims since at least 2014. The group has targeted a variety of sectors, including financial, government, energy, chemical, and telecommunications. It appears the group carries out supply chain attacks, leveraging the trust relationship between organizations to attack their primary targets. The group works on behalf of the Iranian government based on infrastructure details that contain references to Iran, use of Iranian infrastructure, and targeting that aligns with nation-state interests.(Citation: FireEye APT34 Dec 2017)(Citation: Palo Alto OilRig April 2017)(Citation: ClearSky OilRig Jan 2017)(Citation: Palo Alto OilRig May 2016)(Citation: Palo Alto OilRig Oct 2016)(Citation: Unit42 OilRig Playbook 2023)(Citation: Unit 42 QUADAGENT July 2018)",
+      "labels": [
+        "misp-galaxy:mitre-intrusion-set=\"OilRig - G0049\""
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a08f4115-ec78-5b2c-a1d1-cce58047f9bc",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--c0e67949-bbb0-5d50-a01a-7da13f19be5f",
+      "target_ref": "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672",
+      "description": "G0049 uses T1203 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--89c4257f-c907-5c33-8232-566b648e195d",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--c0e67949-bbb0-5d50-a01a-7da13f19be5f",
+      "target_ref": "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672",
+      "description": "G0049 uses T1068 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--be7f32a2-a9bd-5907-bd1f-b76838b18ec6",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "name": "APT32",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "G0050",
+          "url": "https://attack.mitre.org/groups/G0050"
+        }
+      ],
+      "description": "[APT32](https://attack.mitre.org/groups/G0050) is a suspected Vietnam-based threat group that has been active since at least 2014. The group has targeted multiple private sector industries as well as foreign governments, dissidents, and journalists with a strong focus on Southeast Asian countries like Vietnam, the Philippines, Laos, and Cambodia. They have extensively used strategic web compromises to compromise victims.(Citation: FireEye APT32 May 2017)(Citation: Volexity OceanLotus Nov 2017)(Citation: ESET OceanLotus)",
+      "labels": [
+        "misp-galaxy:mitre-intrusion-set=\"APT32 - G0050\""
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--409b071e-a8d7-5df9-8974-6782ca8cff57",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--be7f32a2-a9bd-5907-bd1f-b76838b18ec6",
+      "target_ref": "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672",
+      "description": "G0050 uses T1203 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0603593b-0dd0-5dc7-b8cd-518705d630f6",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--be7f32a2-a9bd-5907-bd1f-b76838b18ec6",
+      "target_ref": "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672",
+      "description": "G0050 uses T1068 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--b2a3cb90-314d-5c9e-842e-0b447b47292e",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "name": "APT33",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "G0064",
+          "url": "https://attack.mitre.org/groups/G0064"
+        }
+      ],
+      "description": "[APT33](https://attack.mitre.org/groups/G0064) is a suspected Iranian threat group that has carried out operations since at least 2013. The group has targeted organizations across multiple industries in the United States, Saudi Arabia, and South Korea, with a particular interest in the aviation and energy sectors.(Citation: FireEye APT33 Sept 2017)(Citation: FireEye APT33 Webinar Sept 2017)",
+      "labels": [
+        "misp-galaxy:mitre-intrusion-set=\"APT33 - G0064\""
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--17c3e2a3-40d0-5eb7-ba78-8369aab36ac4",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--b2a3cb90-314d-5c9e-842e-0b447b47292e",
+      "target_ref": "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672",
+      "description": "G0064 uses T1203 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--c98cdc0f-cf2f-5719-a591-d67db6e5ed5d",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--b2a3cb90-314d-5c9e-842e-0b447b47292e",
+      "target_ref": "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672",
+      "description": "G0064 uses T1068 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--b71cad42-6542-5e8c-9da0-9c88f9b22434",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "name": "Cobalt Group",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "G0080",
+          "url": "https://attack.mitre.org/groups/G0080"
+        }
+      ],
+      "description": "[Cobalt Group](https://attack.mitre.org/groups/G0080) is a financially motivated threat group that has primarily targeted financial institutions since at least 2016. The group has conducted intrusions to steal money via targeting ATM systems, card processing, payment systems and SWIFT systems. [Cobalt Group](https://attack.mitre.org/groups/G0080) has mainly targeted banks in Eastern Europe, Central Asia, and Southeast Asia. One of the alleged leaders was arrested in Spain in early 2018, but the group still appears to be active. The group has been known to target organizations in order to use their access to then compromise additional victims.(Citation: Talos Cobalt Group July 2018)(Citation: PTSecurity Cobalt Group Aug 2017)(Citation: PTSecurity Cobalt Dec 2016)(Citation: Group IB Cobalt Aug 2017)(Citation: Proofpoint Cobalt June 2017)(Citation: RiskIQ Cobalt Nov 2017)(Citation: RiskIQ Cobalt Jan 2018) Reporting indicates there may be links between [Cobalt Group](https://attack.mitre.org/groups/G0080) and both the malware [Carbanak](https://attack.mitre.org/software/S0030) and the group [Carbanak](https://attack.mitre.org/groups/G0008).(Citation: Europol Cobalt Mar 2018)",
+      "labels": [
+        "misp-galaxy:mitre-intrusion-set=\"Cobalt Group - G0080\""
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--7551d5a4-ab87-5fe4-8c50-8be72a3f1762",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--b71cad42-6542-5e8c-9da0-9c88f9b22434",
+      "target_ref": "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672",
+      "description": "G0080 uses T1203 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--31d6a168-4828-574b-a3e0-795e648cba39",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--b71cad42-6542-5e8c-9da0-9c88f9b22434",
+      "target_ref": "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672",
+      "description": "G0080 uses T1068 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--14eafbf5-e853-550e-a295-41b1313d92bc",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "name": "Tonto Team",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "G0131",
+          "url": "https://attack.mitre.org/groups/G0131"
+        }
+      ],
+      "description": "[Tonto Team](https://attack.mitre.org/groups/G0131) is a suspected Chinese state-sponsored cyber espionage threat group that has primarily targeted South Korea, Japan, Taiwan, and the United States since at least 2009; by 2020 they expanded operations to include other Asian as well as Eastern European countries. [Tonto Team](https://attack.mitre.org/groups/G0131) has targeted government, military, energy, mining, financial, education, healthcare, and technology organizations, including through the Heartbeat Campaign (2009-2012) and Operation Bitter Biscuit (2017).(Citation: Kaspersky CactusPete Aug 2020)(Citation: ESET Exchange Mar 2021)(Citation: FireEye Chinese Espionage October 2019)(Citation: ARS Technica China Hack SK April 2017)(Citation: Trend Micro HeartBeat Campaign January 2013)(Citation: Talos Bisonal 10 Years March 2020)",
+      "labels": [
+        "misp-galaxy:mitre-intrusion-set=\"Tonto Team - G0131\""
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--67882320-2bab-5d80-879f-d7bbc0bf336d",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--14eafbf5-e853-550e-a295-41b1313d92bc",
+      "target_ref": "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672",
+      "description": "G0131 uses T1203 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0a67bde8-f2f5-5a4d-8890-3b6d47f61a0b",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--14eafbf5-e853-550e-a295-41b1313d92bc",
+      "target_ref": "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672",
+      "description": "G0131 uses T1068 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--95c2875e-2516-5c00-b790-153f3d1a1caf",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "name": "BITTER",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "G1002",
+          "url": "https://attack.mitre.org/groups/G1002"
+        }
+      ],
+      "description": "[BITTER](https://attack.mitre.org/groups/G1002) is a suspected South Asian cyber espionage threat group that has been active since at least 2013. [BITTER](https://attack.mitre.org/groups/G1002) has targeted government, energy, and engineering organizations in Pakistan, China, Bangladesh, and Saudi Arabia.(Citation: Cisco Talos Bitter Bangladesh May 2022)(Citation: Forcepoint BITTER Pakistan Oct 2016)",
+      "labels": [
+        "misp-galaxy:mitre-intrusion-set=\"BITTER - G1002\""
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--8efca95c-da83-5cd2-98b9-2bd3c19d00dd",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--95c2875e-2516-5c00-b790-153f3d1a1caf",
+      "target_ref": "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672",
+      "description": "G1002 uses T1203 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--9162ce81-d153-59e7-b033-49983ba3c898",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--95c2875e-2516-5c00-b790-153f3d1a1caf",
+      "target_ref": "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672",
+      "description": "G1002 uses T1068 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--3184de32-fb35-5460-9dd7-575cf839f7d6",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "name": "UNC3886",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "G1048",
+          "url": "https://attack.mitre.org/groups/G1048"
+        }
+      ],
+      "description": "[UNC3886](https://attack.mitre.org/groups/G1048) is a China-nexus cyberespionage group that has been active since at least 2022, targeting defense, technology, and telecommunication organizations located in the United States and the Asia-Pacific-Japan (APJ) regions. [UNC3886](https://attack.mitre.org/groups/G1048) has displayed a deep understanding of edge devices and virtualization technologies through the exploitation of zero-day vulnerabilities and the use of novel malware families and utilities.(Citation: Mandiant Fortinet Zero Day)(Citation: Google Cloud Threat Intelligence VMWare ESXi Zero-Day 2023)",
+      "labels": [
+        "misp-galaxy:mitre-intrusion-set=\"UNC3886 - G1048\""
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--7a2f210a-8e01-5e6f-94d7-7e683c692523",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--3184de32-fb35-5460-9dd7-575cf839f7d6",
+      "target_ref": "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672",
+      "description": "G1048 uses T1203 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a2c7b2da-b84a-537c-8860-4ea0364466eb",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "relationship_type": "uses",
+      "source_ref": "intrusion-set--3184de32-fb35-5460-9dd7-575cf839f7d6",
+      "target_ref": "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672",
+      "description": "G1048 uses T1068 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--87ae4456-5c20-58f4-842b-43b595db0603",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "name": "Application Isolation and Sandboxing",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "M1048",
+          "url": "https://attack.mitre.org/mitigations/M1048"
+        }
+      ],
+      "description": "Application Isolation and Sandboxing refers to the technique of restricting the execution of code to a controlled and isolated environment (e.g., a virtual environment, container, or sandbox). This method prevents potentially malicious code from affecting the rest of the system or network by limiting access to sensitive resources and critical operations. The goal is to contain threats and minimize their impact. This mitigation can be implemented through the following measures: Browser Sandboxing: - Use Case: Implement browser sandboxing to isolate untrusted web content and prevent malicious web pages or scripts from accessing sensitive system resources or initiating unauthorized downloads. - Implementation: Use browsers with built-in sandboxing features (e.g., Google Chrome, Microsoft Edge) or deploy enhanced browser security frameworks that limit the execution scope of active content. Consider controls that monitor or restrict script-based file generation and downloads commonly abused in evasion techniques like HTML smuggling. Application Virtualization: - Use Case: Deploy critical or high-risk applications in a virtualized environment to ensure any compromise does not affect the host system. - Implementation: Use application virtualization platforms to run applications in isolated environments. Email Attachment Sandboxing: - Use Case: Route email attachments to a sandbox environment to detect and block malware before delivering emails to end-users. - Implementation: Integrate security solutions with sandbox capabilities to analyze email attachments. Endpoint Sandboxing: - Use Case: Run all downloaded files and applications in a restricted environment to monitor their behavior for malicious activity. - Implementation: Use endpoint protection tools for sandboxing at the endpoint level.",
+      "labels": [
+        "misp-galaxy:mitre-course-of-action=\"Application Isolation and Sandboxing - M1048\""
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--07cee5b0-9235-5888-8c74-f62ebcf460fd",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--87ae4456-5c20-58f4-842b-43b595db0603",
+      "target_ref": "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672",
+      "description": "M1048 mitigates T1203 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e92bf966-6a35-503a-8234-454ed8900660",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--87ae4456-5c20-58f4-842b-43b595db0603",
+      "target_ref": "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672",
+      "description": "M1048 mitigates T1068 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--2f961912-6e00-5be5-9f0a-c4f812e39912",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "name": "Exploit Protection",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "M1050",
+          "url": "https://attack.mitre.org/mitigations/M1050"
+        }
+      ],
+      "description": "Deploy capabilities that detect, block, and mitigate conditions indicative of software exploits. These capabilities aim to prevent exploitation by addressing vulnerabilities, monitoring anomalous behaviors, and applying exploit-mitigation techniques to harden systems and software. Operating System Exploit Protections: - Use Case: Enable built-in exploit protection features provided by modern operating systems, such as Microsoft's Exploit Protection, which includes techniques like Data Execution Prevention (DEP), Address Space Layout Randomization (ASLR), and Control Flow Guard (CFG). - Implementation: Enforce DEP for all programs and enable ASLR to randomize memory addresses used by system and application processes. Windows: Configure Exploit Protection through the Windows Security app or deploy settings via Group Policy. `ExploitProtectionExportSettings.exe -path \"exploit_settings.xml\"` Linux: Use Kernel-level hardening features like SELinux, AppArmor, or GRSEC to enforce memory protections and prevent exploits. Third-Party Endpoint Security: - Use Case: Use endpoint protection tools with built-in exploit protection, such as enhanced memory protection, behavior monitoring, and real-time exploit detection. - Implementation: Deploy tools to detect and block exploitation attempts targeting unpatched software. Virtual Patching: - Use Case: Use tools to implement virtual patches that mitigate vulnerabilities in applications or operating systems until official patches are applied. - Implementation: Use Intrusion Prevention System (IPS) to block exploitation attempts on known vulnerabilities in outdated applications. Hardening Application Configurations: - Use Case: Disable risky application features that can be exploited, such as macros in Microsoft Office or JScript in Internet Explorer. - Implementation: Configure Microsoft Office Group Policies to disable execution of macros in downloaded files.",
+      "labels": [
+        "misp-galaxy:mitre-course-of-action=\"Exploit Protection - M1050\""
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--abdcd857-9088-5f04-93da-db12ed9af07e",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--2f961912-6e00-5be5-9f0a-c4f812e39912",
+      "target_ref": "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672",
+      "description": "M1050 mitigates T1203 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--9d993323-4b7e-5f96-9b84-33f330c8f898",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--2f961912-6e00-5be5-9f0a-c4f812e39912",
+      "target_ref": "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672",
+      "description": "M1050 mitigates T1068 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--c0f48fae-64a4-52d4-879e-eba3a21dca97",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "name": "Update Software",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "M1051",
+          "url": "https://attack.mitre.org/mitigations/M1051"
+        }
+      ],
+      "description": "Software updates ensure systems are protected against known vulnerabilities by applying patches and upgrades provided by vendors. Regular updates reduce the attack surface and prevent adversaries from exploiting known security gaps. This includes patching operating systems, applications, drivers, and firmware. This mitigation can be implemented through the following measures: Regular Operating System Updates - Implementation: Apply the latest Windows security updates monthly using WSUS (Windows Server Update Services) or a similar patch management solution. Configure systems to check for updates automatically and schedule reboots during maintenance windows. - Use Case: Prevents exploitation of OS vulnerabilities such as privilege escalation or remote code execution. Application Patching - Implementation: Monitor Apache's update release notes for security patches addressing vulnerabilities. Schedule updates for off-peak hours to avoid downtime while maintaining security compliance. - Use Case: Prevents exploitation of web application vulnerabilities, such as those leading to unauthorized access or data breaches. Firmware Updates - Implementation: Regularly check the vendor’s website for firmware updates addressing vulnerabilities. Plan for update deployment during scheduled maintenance to minimize business disruption. - Use Case: Protects against vulnerabilities that adversaries could exploit to gain access to network devices or inject malicious traffic. Emergency Patch Deployment - Implementation: Use the emergency patch deployment feature of the organization's patch management tool to apply updates to all affected Exchange servers within 24 hours. - Use Case: Reduces the risk of exploitation by rapidly addressing critical vulnerabilities. Centralized Patch Management - Implementation: Implement a centralized patch management system, such as SCCM or ManageEngine, to automate and track patch deployment across all environments. Generate regular compliance reports to ensure all systems are updated. - Use Case: Streamlines patching processes and ensures no critical systems are missed. *Tools for Implementation* Patch Management Tools: - WSUS: Manage and deploy Microsoft updates across the organization. - ManageEngine Patch Manager Plus: Automate patch deployment for OS and third-party apps. - Ansible: Automate updates across multiple platforms, including Linux and Windows. Vulnerability Scanning Tools: - OpenVAS: Open-source vulnerability scanning to identify missing patches.",
+      "labels": [
+        "misp-galaxy:mitre-course-of-action=\"Update Software - M1051\""
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ea641d85-5596-5da2-b343-8a1124e241ea",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--c0f48fae-64a4-52d4-879e-eba3a21dca97",
+      "target_ref": "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672",
+      "description": "M1051 mitigates T1203 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--19e5af63-95a1-57f5-ae6b-5bb32c7c84e5",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--c0f48fae-64a4-52d4-879e-eba3a21dca97",
+      "target_ref": "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672",
+      "description": "M1051 mitigates T1068 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--e0f95dea-7f0b-5e84-b629-30083d64dd47",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "name": "Threat Intelligence Program",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "M1019",
+          "url": "https://attack.mitre.org/mitigations/M1019"
+        }
+      ],
+      "description": "A Threat Intelligence Program enables organizations to proactively identify, analyze, and act on cyber threats by leveraging internal and external data sources. The program supports decision-making processes, prioritizes defenses, and improves incident response by delivering actionable intelligence tailored to the organization's risk profile and operational environment. This mitigation can be implemented through the following measures: Establish a Threat Intelligence Team: - Form a dedicated team or assign responsibility to existing security personnel to collect, analyze, and act on threat intelligence. Define Intelligence Requirements: - Identify the organization’s critical assets and focus intelligence gathering efforts on threats targeting these assets. Leverage Internal and External Data Sources: - Collect intelligence from internal sources such as logs, incidents, and alerts. Subscribe to external threat intelligence feeds, participate in ISACs, and monitor open-source intelligence (OSINT). Implement Tools for Automation: - Use threat intelligence platforms (TIPs) to automate the collection, enrichment, and dissemination of threat data. - Integrate threat intelligence with SIEMs to correlate IOCs with internal events. Analyze and Act on Intelligence: - Use frameworks like MITRE ATT&CK to map intelligence to adversary TTPs. - Prioritize defensive measures, such as patching vulnerabilities or deploying IOCs, based on analyzed threats. Share and Collaborate: - Share intelligence with industry peers through ISACs or threat-sharing platforms to enhance collective defense. Evaluate and Update the Program: - Regularly assess the effectiveness of the threat intelligence program. - Update intelligence priorities and capabilities as new threats emerge. *Tools for Implementation* Threat Intelligence Platforms (TIPs): - OpenCTI: An open-source platform for structuring and sharing threat intelligence. - MISP: A threat intelligence sharing platform for sharing structured threat data. Threat Intelligence Feeds: - Open Threat Exchange (OTX): Provides free access to a large repository of threat intelligence. - CIRCL OSINT Feed: A free source for IOCs and threat information. Automation and Enrichment Tools: - TheHive: An open-source incident response platform with threat intelligence integration. - Yeti: A platform for managing and structuring knowledge about threats. Analysis Frameworks: - MITRE ATT&CK Navigator: A tool for mapping threat intelligence to adversary behaviors. - Cuckoo Sandbox: Analyzes malware to extract behavioral indicators. Community and Collaboration Tools: - ISAC Memberships: Join industry-specific ISACs for intelligence sharing. - Slack/Discord Channels: Participate in threat intelligence communities for real-time collaboration.",
+      "labels": [
+        "misp-galaxy:mitre-course-of-action=\"Threat Intelligence Program - M1019\""
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e86b292b-48f1-56b7-ae61-bb69930278b6",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--e0f95dea-7f0b-5e84-b629-30083d64dd47",
+      "target_ref": "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672",
+      "description": "M1019 mitigates T1068 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--3aebe796-04d0-5006-bdc6-b5eaf4c6574a",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "name": "Execution Prevention",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "M1038",
+          "url": "https://attack.mitre.org/mitigations/M1038"
+        }
+      ],
+      "description": "Prevent the execution of unauthorized or malicious code on systems by implementing application control, script blocking, and other execution prevention mechanisms. This ensures that only trusted and authorized code is executed, reducing the risk of malware and unauthorized actions. This mitigation can be implemented through the following measures: Application Control: - Use Case: Use tools like AppLocker or Windows Defender Application Control (WDAC) to create whitelists of authorized applications and block unauthorized ones. On Linux, use tools like SELinux or AppArmor to define mandatory access control policies for application execution. - Implementation: Allow only digitally signed or pre-approved applications to execute on servers and endpoints. (e.g., `New-AppLockerPolicy -PolicyType Enforced -FilePath \"C:\\Policies\\AppLocker.xml\"`) Script Blocking: - Use Case: Use script control mechanisms to block unauthorized execution of scripts, such as PowerShell or JavaScript. Web Browsers: Use browser extensions or settings to block JavaScript execution from untrusted sources. - Implementation: Configure PowerShell to enforce Constrained Language Mode for non-administrator users. (e.g., `Set-ExecutionPolicy AllSigned`) Executable Blocking: - Use Case: Prevent execution of binaries from suspicious locations, such as `%TEMP%` or `%APPDATA%` directories. - Implementation: Block execution of `.exe`, `.bat`, or `.ps1` files from user-writable directories. Dynamic Analysis Prevention: - Use Case: Use behavior-based execution prevention tools to identify and block malicious activity in real time. - Implemenation: Employ EDR solutions that analyze runtime behavior and block suspicious code execution.",
+      "labels": [
+        "misp-galaxy:mitre-course-of-action=\"Execution Prevention - M1038\""
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--7a6554fb-57a5-5753-87e5-01fc8d1333e9",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--3aebe796-04d0-5006-bdc6-b5eaf4c6574a",
+      "target_ref": "attack-pattern--2137f10b-c098-4a41-86e3-9224f5b44672",
+      "description": "M1038 mitigates T1068 according to MITRE ATT&CK v19"
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--b330bf72-09e7-58a0-a555-4244a92e4f7b",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "name": "Behavior Prevention on Endpoint",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "M1040",
+          "url": "https://attack.mitre.org/mitigations/M1040"
+        }
+      ],
+      "labels": [
+        "misp-galaxy:mitre-course-of-action=\"Behavior Prevention on Endpoint - M1040\""
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--ae94cc2d-28aa-55a4-9102-4f5910ceb197",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "abstract": "M1040 was matched by resemblance, not by a MITRE ATT&CK relationship",
+      "content": "MITRE ATT&CK v19 records no link between M1040 and any technique confirmed in this report. It appears here because its ATT&CK description resembles the behaviour as restated for the search, at a cosine similarity of 0.561. That is a suggestion to consider, not a recorded fact.",
+      "object_refs": [
+        "course-of-action--b330bf72-09e7-58a0-a555-4244a92e4f7b"
+      ]
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--33ddf78a-a00c-5540-9a57-f8ed5be0f38c",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "name": "Privileged Process Integrity",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "M1025",
+          "url": "https://attack.mitre.org/mitigations/M1025"
+        }
+      ],
+      "labels": [
+        "misp-galaxy:mitre-course-of-action=\"Privileged Process Integrity - M1025\""
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--c2fe270e-2deb-5ce1-94dc-ebe2ef305943",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "abstract": "M1025 was matched by resemblance, not by a MITRE ATT&CK relationship",
+      "content": "MITRE ATT&CK v19 records no link between M1025 and any technique confirmed in this report. It appears here because its ATT&CK description resembles the behaviour as restated for the search, at a cosine similarity of 0.501. That is a suggestion to consider, not a recorded fact.",
+      "object_refs": [
+        "course-of-action--33ddf78a-a00c-5540-9a57-f8ed5be0f38c"
+      ]
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--116c5aa0-6bf5-5f63-8916-3523694406c6",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "name": "Code Signing",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "M1045",
+          "url": "https://attack.mitre.org/mitigations/M1045"
+        }
+      ],
+      "labels": [
+        "misp-galaxy:mitre-course-of-action=\"Code Signing - M1045\""
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--f97bdeb0-5821-5c90-ab91-9e849c60d357",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "abstract": "M1045 was matched by resemblance, not by a MITRE ATT&CK relationship",
+      "content": "MITRE ATT&CK v19 records no link between M1045 and any technique confirmed in this report. It appears here because its ATT&CK description resembles the behaviour as restated for the search, at a cosine similarity of 0.5. That is a suggestion to consider, not a recorded fact.",
+      "object_refs": [
+        "course-of-action--116c5aa0-6bf5-5f63-8916-3523694406c6"
+      ]
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--2d044551-9907-59c7-bec7-a45829cfeb4b",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "name": "Restrict File and Directory Permissions",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "M1022",
+          "url": "https://attack.mitre.org/mitigations/M1022"
+        }
+      ],
+      "labels": [
+        "misp-galaxy:mitre-course-of-action=\"Restrict File and Directory Permissions - M1022\""
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--1b7cd77f-100d-502e-9023-68f8ab68ff39",
+      "created": "2026-12-23T22:51:55.538Z",
+      "modified": "2026-12-23T22:51:55.538Z",
+      "abstract": "M1022 was matched by resemblance, not by a MITRE ATT&CK relationship",
+      "content": "MITRE ATT&CK v19 records no link between M1022 and any technique confirmed in this report. It appears here because its ATT&CK description resembles the behaviour as restated for the search, at a cosine similarity of 0.482. That is a suggestion to consider, not a recorded fact.",
+      "object_refs": [
+        "course-of-action--2d044551-9907-59c7-bec7-a45829cfeb4b"
+      ]
+    }
+  ]
+}
