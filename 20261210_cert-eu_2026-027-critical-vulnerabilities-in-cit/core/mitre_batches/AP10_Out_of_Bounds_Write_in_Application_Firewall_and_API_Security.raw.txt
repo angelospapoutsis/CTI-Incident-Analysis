@@ -1,0 +1,95 @@
+```json
+{
+  "name": "PHARMACEUTICAL_RD_AND_CLINICAL_TRIAL_SECURITY TTP Mapping",
+  "versions": {
+    "attack": "19",
+    "navigator": "5.2.0",
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "Mapping Citrix NetScaler vulnerabilities to MITRE ATT&CK techniques based on DoS and integrity impacts.",
+  "techniques": [
+    {
+      "techniqueID": "T1498",
+      "tactic": "impact",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Exploitability preconditions : Access to Citrix NetScaler SVM Management IP. An unauthenticated attacker who can reach the SVM management IP can bypass login checks and access restricted resources [1].\"\n\nThe vulnerability CVE-2026-141119 causes Denial of Service (DoS) by exploiting out-of-bounds write flaws, which aligns with Network Denial of Service (T1498).",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S26"
+        },
+        {
+          "name": "source_quote",
+          "value": "Impacts both Management Traffic Path and Data Traffic Path."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP10"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1565",
+      "tactic": "impact",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"The vulnerability CVE-2026-141119 ... leading to Denial of Service [1].\"\n\nOut-of-bounds write vulnerabilities can manipulate transmitted data, causing integrity threats and DoS (T1565).",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S24"
+        },
+        {
+          "name": "source_quote",
+          "value": "The vulnerability CVE-2026-141119 ... leading to Denial of Service [1]."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP10"
+        }
+      ]
+    }
+  ],
+  "gradient": {
+    "colors": ["#ff6666", "#ffe766", "#8ec843"],
+    "minValue": 0,
+    "maxValue": 100
+  },
+  "legendItems": [
+    {
+      "label": "High confidence",
+      "color": "#8ec843"
+    },
+    {
+      "label": "Medium confidence",
+      "color": "#ffe766"
+    },
+    {
+      "label": "Low confidence",
+      "color": "#ff6666"
+    }
+  ],
+  "layout": {
+    "layout": "side",
+    "showID": true,
+    "showName": true,
+    "expandedSubtechniques": "annotated"
+  },
+  "selectTechniquesAcrossTactics": true,
+  "selectSubtechniquesWithParent": false
+}
+```

@@ -1,0 +1,257 @@
+```json
+{
+  "name": "PHARMACEUTICAL_RD_AND_CLINICAL_TRIAL_SECURITY TTP Mapping",
+  "versions": {
+    "attack": "19",
+    "navigator": "5.2.0",
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "Mapping of Citrix NetScaler vulnerabilities to MITRE ATT&CK techniques based on out-of-bounds write exploits.",
+  "techniques": [
+    {
+      "techniqueID": "T1071.004",
+      "tactic": "command-and-control",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: medium\nSupporting sentence(s):\n\"Exploitability preconditions: Dynamic routing enabled with a configured neighbor: OSPFv3 on an interface/area, IS-IS with clear-text auth, or RIP with MD5 auth.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S13"
+        },
+        {
+          "name": "source_quote",
+          "value": "Exploitability preconditions : Dynamic routing enabled with a configured neighbor: OSPFv3 on an interface/area, IS-IS with clear-text auth, or RIP with MD5 auth."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP4"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1071.002",
+      "tactic": "command-and-control",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: medium\nSupporting sentence(s):\n\"Exploitability preconditions: Dynamic routing enabled with a configured neighbor: OSPFv3 on an interface/area, IS-IS with clear-text auth, or RIP with MD5 auth.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S13"
+        },
+        {
+          "name": "source_quote",
+          "value": "Exploitability preconditions : Dynamic routing enabled with a configured neighbor: OSPFv3 on an interface/area, IS-IS with clear-text auth, or RIP with MD5 auth."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP4"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1071",
+      "tactic": "command-and-control",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: medium\nSupporting sentence(s):\n\"Exploitability preconditions: Dynamic routing enabled with a configured neighbor: OSPFv3 on an interface/area, IS-IS with clear-text auth, or RIP with MD5 auth.\"",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S13"
+        },
+        {
+          "name": "source_quote",
+          "value": "Exploitability preconditions : Dynamic routing enabled with a configured neighbor: OSPFv3 on an interface/area, IS-IS with clear-text auth, or RIP with MD5 auth."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP4"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1565.001",
+      "tactic": "impact",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: medium\nSupporting sentence(s):\n\"The vulnerability CVE-2026-141113 ... leading to unpredictable or erroneous behaviour including information disclosure, Denial of Service and potential remote code execution.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S12"
+        },
+        {
+          "name": "source_quote",
+          "value": "The vulnerability CVE-2026-141113 , with a CVSS score of 9.3, is an out-of-bounds write vulnerability affecting datapaths such as CGNAT, NAT64, GRE/VXLAN tunnels, HA, and DHCP, leading to unpredictable or erroneous behaviour including information disclosure, Denial of Service and potential remote code execution."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP4"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1565",
+      "tactic": "impact",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: medium\nSupporting sentence(s):\n\"The vulnerability CVE-2026-141113 ... leading to unpredictable or erroneous behaviour including information disclosure, Denial of Service and potential remote code execution.\"",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S12"
+        },
+        {
+          "name": "source_quote",
+          "value": "The vulnerability CVE-2026-141113 , with a CVSS score of 9.3, is an out-of-bounds write vulnerability affecting datapaths such as CGNAT, NAT64, GRE/VXLAN tunnels, HA, and DHCP, leading to unpredictable or erroneous behaviour including information disclosure, Denial of Service and potential remote code execution."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP4"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1562.006",
+      "tactic": "defense-impairment",
+      "score": 33,
+      "color": "",
+      "comment": "Confidence: low\nSupporting sentence(s):\n\"The vulnerability CVE-2026-141113 ... leading to unpredictable or erroneous behaviour including information disclosure, Denial of Service and potential remote code execution.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "low"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S12"
+        },
+        {
+          "name": "source_quote",
+          "value": "The vulnerability CVE-2026-141113 , with a CVSS score of 9.3, is an out-of-bounds write vulnerability affecting datapaths such as CGNAT, NAT64, GRE/VXLAN tunnels, HA, and DHCP, leading to unpredictable or erroneous behaviour including information disclosure, Denial of Service and potential remote code execution."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP4"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1685.002",
+      "tactic": "defense-impairment",
+      "score": 33,
+      "color": "",
+      "comment": "Confidence: low\nSupporting sentence(s):\n\"The vulnerability CVE-2026-141113 ... leading to unpredictable or erroneous behaviour including information disclosure, Denial of Service and potential remote code execution.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "low"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S12"
+        },
+        {
+          "name": "source_quote",
+          "value": "The vulnerability CVE-2026-141113 , with a CVSS score of 9.3, is an out-of-bounds write vulnerability affecting datapaths such as CGNAT, NAT64, GRE/VXLAN tunnels, HA, and DHCP, leading to unpredictable or erroneous behaviour including information disclosure, Denial of Service and potential remote code execution."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP4"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1685",
+      "tactic": "defense-impairment",
+      "score": 33,
+      "color": "",
+      "comment": "Confidence: low\nSupporting sentence(s):\n\"The vulnerability CVE-2026-141113 ... leading to unpredictable or erroneous behaviour including information disclosure, Denial of Service and potential remote code execution.\"",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "low"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S12"
+        },
+        {
+          "name": "source_quote",
+          "value": "The vulnerability CVE-2026-141113 , with a CVSS score of 9.3, is an out-of-bounds write vulnerability affecting datapaths such as CGNAT, NAT64, GRE/VXLAN tunnels, HA, and DHCP, leading to unpredictable or erroneous behaviour including information disclosure, Denial of Service and potential remote code execution."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP4"
+        }
+      ]
+    }
+  ],
+  "gradient": {
+    "colors": ["#ff6666", "#ffe766", "#8ec843"],
+    "minValue": 0,
+    "maxValue": 100
+  },
+  "legendItems": [
+    {
+      "label": "High confidence",
+      "color": "#8ec843"
+    },
+    {
+      "label": "Medium confidence",
+      "color": "#ffe766"
+    },
+    {
+      "label": "Low confidence",
+      "color": "#ff6666"
+    }
+  ],
+  "layout": {
+    "layout": "side",
+    "showID": true,
+    "showName": true,
+    "expandedSubtechniques": "annotated"
+  },
+  "selectTechniquesAcrossTactics": true,
+  "selectSubtechniquesWithParent": false
+}
+```

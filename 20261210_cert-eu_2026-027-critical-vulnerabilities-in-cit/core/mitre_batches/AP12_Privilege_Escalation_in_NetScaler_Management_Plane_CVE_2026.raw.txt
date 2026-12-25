@@ -1,0 +1,68 @@
+```json
+{
+  "name": "PHARMACEUTICAL_RD_AND_CLINICAL_TRIAL_SECURITY TTP Mapping",
+  "versions": {
+    "attack": "19",
+    "navigator": "5.2.0",
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "Mapping of privilege escalation in Citrix NetScaler management plane (CVE-2026-141121) to MITRE ATT&CK v19 Enterprise.",
+  "techniques": [
+    {
+      "techniqueID": "T1068",
+      "tactic": "privilege-escalation",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Exploiting improper neutralization of special elements to escalate privileges.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S29"
+        },
+        {
+          "name": "source_quote",
+          "value": "The vulnerability CVE-2026-141121 , with a CVSS score of 8.7, is a privilege escalation vulnerability in the NetScaler management plane due to improper neutralisation of special elements in output used by a downstream component [1]."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "AP12"
+        }
+      ]
+    }
+  ],
+  "gradient": {
+    "colors": ["#ff6666", "#ffe766", "#8ec843"],
+    "minValue": 0,
+    "maxValue": 100
+  },
+  "legendItems": [
+    {
+      "label": "High confidence",
+      "color": "#8ec843"
+    },
+    {
+      "label": "Medium confidence",
+      "color": "#ffe766"
+    },
+    {
+      "label": "Low confidence",
+      "color": "#ff6666"
+    }
+  ],
+  "layout": {
+    "layout": "side",
+    "showID": true,
+    "showName": true,
+    "expandedSubtechniques": "annotated"
+  },
+  "selectTechniquesAcrossTactics": true,
+  "selectSubtechniquesWithParent": false
+}
+```

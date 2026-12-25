@@ -1,0 +1,2434 @@
+{
+  "bundle--9f7d1e2b-3c8a-46d2-b7f1-0a1e3d5f6c7a": {
+    "object_type": "bundle",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type bundle"
+      }
+    }
+  },
+  "report--9b8f4d2e-7c6a-40d3-b5f8-2e1d3c6f7a8b": {
+    "object_type": "report",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type report"
+      }
+    }
+  },
+  "threat-actor--a1b2c3d4-e5f6-4789-a0b1-c2d3e4f5a6b7": {
+    "object_type": "threat-actor",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type threat-actor"
+      }
+    }
+  },
+  "attack-pattern--1a2b3c4d-5e6f-7890-a1b2-c3d4e5f6a7b8": {
+    "object_type": "attack-pattern",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type attack-pattern"
+      }
+    }
+  },
+  "attack-pattern--2b3c4d5e-6f7a-8901-b2c3-d4e5f6a7b8c9": {
+    "object_type": "attack-pattern",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type attack-pattern"
+      }
+    }
+  },
+  "attack-pattern--3c4d5e6f-7a8b-9012-c3d4-e5f6a7b8c9d0": {
+    "object_type": "attack-pattern",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type attack-pattern"
+      }
+    }
+  },
+  "attack-pattern--4d5e6f7a-8b9c-0123-d4e5-f6a7b8c9d0e1": {
+    "object_type": "attack-pattern",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type attack-pattern"
+      }
+    }
+  },
+  "attack-pattern--5e6f7a8b-9c0d-1234-e5f6-a7b8c9d0e1f2": {
+    "object_type": "attack-pattern",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type attack-pattern"
+      }
+    }
+  },
+  "attack-pattern--6f7a8b9c-0d1e-2345-f7a8-b9c0d1e2f3g4": {
+    "object_type": "attack-pattern",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type attack-pattern"
+      }
+    }
+  },
+  "attack-pattern--7a8b9c0d-1e2f-3456-g8ab-9c0d1e2f3g4h5": {
+    "object_type": "attack-pattern",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type attack-pattern"
+      }
+    }
+  },
+  "attack-pattern--8b9c0d1e-2f3g-4567-h9cb-0d1e2f3g4h5i6": {
+    "object_type": "attack-pattern",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type attack-pattern"
+      }
+    }
+  },
+  "attack-pattern--9c0d1e2f-3g4h-5678-i9cb-0d1e2f3g4h5i6j7": {
+    "object_type": "attack-pattern",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type attack-pattern"
+      }
+    }
+  },
+  "attack-pattern--0d1e2f3g-4h5i-6789-j0cb-1e2f3g4h5i6j7k8": {
+    "object_type": "attack-pattern",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type attack-pattern"
+      }
+    }
+  },
+  "attack-pattern--1e2f3g4h-5i6j-7890-k1cb-2f3g4h5i6j7k8l9": {
+    "object_type": "attack-pattern",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type attack-pattern"
+      }
+    }
+  },
+  "attack-pattern--2f3g4h5i-6j7k-89ab-l2cb-3g4h5i6j7k8l9m0": {
+    "object_type": "attack-pattern",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type attack-pattern"
+      }
+    }
+  },
+  "vulnerability--cve-2026-141110": {
+    "object_type": "vulnerability",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type vulnerability"
+      }
+    }
+  },
+  "vulnerability--cve-2026-141111": {
+    "object_type": "vulnerability",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type vulnerability"
+      }
+    }
+  },
+  "vulnerability--cve-2026-141112": {
+    "object_type": "vulnerability",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type vulnerability"
+      }
+    }
+  },
+  "vulnerability--cve-2026-141113": {
+    "object_type": "vulnerability",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type vulnerability"
+      }
+    }
+  },
+  "vulnerability--cve-2026-141114": {
+    "object_type": "vulnerability",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type vulnerability"
+      }
+    }
+  },
+  "vulnerability--cve-2026-141115": {
+    "object_type": "vulnerability",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type vulnerability"
+      }
+    }
+  },
+  "vulnerability--cve-2026-141116": {
+    "object_type": "vulnerability",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type vulnerability"
+      }
+    }
+  },
+  "vulnerability--cve-2026-141117": {
+    "object_type": "vulnerability",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type vulnerability"
+      }
+    }
+  },
+  "vulnerability--cve-2026-141118": {
+    "object_type": "vulnerability",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type vulnerability"
+      }
+    }
+  },
+  "vulnerability--cve-2026-141119": {
+    "object_type": "vulnerability",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type vulnerability"
+      }
+    }
+  },
+  "vulnerability--cve-2026-141120": {
+    "object_type": "vulnerability",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type vulnerability"
+      }
+    }
+  },
+  "vulnerability--cve-2026-141121": {
+    "object_type": "vulnerability",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type vulnerability"
+      }
+    }
+  },
+  "indicator--net-scaler-vulnerable-products": {
+    "object_type": "indicator",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "indicator",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['indicator']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "indicator--net-scaler-vulnerable-products",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^indicator--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'indicator--net-scaler-vulnerable-products' does not match required pattern: ^indicator--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "required field",
+        "passed": false,
+        "counts_toward_status": false,
+        "error_message": "attribute not presented"
+      },
+      "modified": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "required field",
+        "passed": false,
+        "counts_toward_status": false,
+        "error_message": "attribute not presented"
+      },
+      "pattern": {
+        "actual_value": "[product:name = 'Citrix NetScaler ADC' AND version:version <= '14.1-73.63'] OR [product:name = 'Citrix NetScaler Gateway' AND version:version <= '14.1-73.63'] OR [product:name = 'Citrix NetScaler ADC FIPS' AND version:version <= '14.1-73.63'] OR [product:name = 'Citrix NetScaler ADC and NDcPP' AND version:version <= '13.1-37.295'] OR [product:name = 'Citrix NetScaler SVM' AND version:version <= '14.1-73.63'] OR [product:name = 'Citrix NetScaler Gateway' AND version:version <= '13.1-64.42']",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "pattern_type": {
+        "actual_value": "stix",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "valid_from": {
+        "actual_value": "2026-12-10T00:00:00Z",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[0-9]{4}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):([0-5][0-9]):([0-5][0-9]|60)(\\.[0-9]+)?Z$\"; format: date-time",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "created_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'created_at' (custom properties must start with 'x_')"
+      },
+      "modified_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'modified_at' (custom properties must start with 'x_')"
+      },
+      "name": {
+        "actual_value": "Citrix NetScaler Vulnerable Product Versions",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'name' (custom properties must start with 'x_')"
+      },
+      "description": {
+        "actual_value": "Indicators for vulnerable Citrix NetScaler product versions that should be upgraded.",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'description' (custom properties must start with 'x_')"
+      },
+      "indicator_types": {
+        "actual_value": [
+          "malicious-activity"
+        ],
+        "is_present": true,
+        "field_category": "optional",
+        "validation_rule": "type: array; array constraints",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      }
+    }
+  },
+  "relationship--threat-actor-to-cve-141110": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--threat-actor-to-cve-141110",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--threat-actor-to-cve-141110' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "uses",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "threat-actor--a1b2c3d4-e5f6-4789-a0b1-c2d3e4f5a6b7",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "target_ref": {
+        "actual_value": "attack-pattern--1a2b3c4d-5e6f-7890-a1b2-c3d4e5f6a7b8",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'attack-pattern--1a2b3c4d-5e6f-7890-a1b2-c3d4e5f6a7b8' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'created_at' (custom properties must start with 'x_')"
+      },
+      "modified_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'modified_at' (custom properties must start with 'x_')"
+      }
+    }
+  },
+  "relationship--exploits-cve-141110": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--exploits-cve-141110",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--exploits-cve-141110' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "exploits",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "attack-pattern--1a2b3c4d-5e6f-7890-a1b2-c3d4e5f6a7b8",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'attack-pattern--1a2b3c4d-5e6f-7890-a1b2-c3d4e5f6a7b8' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "target_ref": {
+        "actual_value": "vulnerability--cve-2026-141110",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'vulnerability--cve-2026-141110' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'created_at' (custom properties must start with 'x_')"
+      },
+      "modified_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'modified_at' (custom properties must start with 'x_')"
+      }
+    }
+  },
+  "relationship--threat-actor-to-cve-141111": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--threat-actor-to-cve-141111",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--threat-actor-to-cve-141111' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "uses",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "threat-actor--a1b2c3d4-e5f6-4789-a0b1-c2d3e4f5a6b7",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "target_ref": {
+        "actual_value": "attack-pattern--2b3c4d5e-6f7a-8901-b2c3-d4e5f6a7b8c9",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'attack-pattern--2b3c4d5e-6f7a-8901-b2c3-d4e5f6a7b8c9' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'created_at' (custom properties must start with 'x_')"
+      },
+      "modified_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'modified_at' (custom properties must start with 'x_')"
+      }
+    }
+  },
+  "relationship--exploits-cve-141111": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--exploits-cve-141111",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--exploits-cve-141111' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "exploits",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "attack-pattern--2b3c4d5e-6f7a-8901-b2c3-d4e5f6a7b8c9",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'attack-pattern--2b3c4d5e-6f7a-8901-b2c3-d4e5f6a7b8c9' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "target_ref": {
+        "actual_value": "vulnerability--cve-2026-141111",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'vulnerability--cve-2026-141111' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'created_at' (custom properties must start with 'x_')"
+      },
+      "modified_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'modified_at' (custom properties must start with 'x_')"
+      }
+    }
+  },
+  "relationship--threat-actor-to-cve-141112": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--threat-actor-to-cve-141112",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--threat-actor-to-cve-141112' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "uses",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "threat-actor--a1b2c3d4-e5f6-4789-a0b1-c2d3e4f5a6b7",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "target_ref": {
+        "actual_value": "attack-pattern--3c4d5e6f-7a8b-9012-c3d4-e5f6a7b8c9d0",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'attack-pattern--3c4d5e6f-7a8b-9012-c3d4-e5f6a7b8c9d0' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'created_at' (custom properties must start with 'x_')"
+      },
+      "modified_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'modified_at' (custom properties must start with 'x_')"
+      }
+    }
+  },
+  "relationship--exploits-cve-141112": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--exploits-cve-141112",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--exploits-cve-141112' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "exploits",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "attack-pattern--3c4d5e6f-7a8b-9012-c3d4-e5f6a7b8c9d0",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'attack-pattern--3c4d5e6f-7a8b-9012-c3d4-e5f6a7b8c9d0' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "target_ref": {
+        "actual_value": "vulnerability--cve-2026-141112",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'vulnerability--cve-2026-141112' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'created_at' (custom properties must start with 'x_')"
+      },
+      "modified_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'modified_at' (custom properties must start with 'x_')"
+      }
+    }
+  },
+  "relationship--threat-actor-to-cve-141113": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--threat-actor-to-cve-141113",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--threat-actor-to-cve-141113' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "uses",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "threat-actor--a1b2c3d4-e5f6-4789-a0b1-c2d3e4f5a6b7",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "target_ref": {
+        "actual_value": "attack-pattern--4d5e6f7a-8b9c-0123-d4e5-f6a7b8c9d0e1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'attack-pattern--4d5e6f7a-8b9c-0123-d4e5-f6a7b8c9d0e1' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'created_at' (custom properties must start with 'x_')"
+      },
+      "modified_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'modified_at' (custom properties must start with 'x_')"
+      }
+    }
+  },
+  "relationship--exploits-cve-141113": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--exploits-cve-141113",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--exploits-cve-141113' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "exploits",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "attack-pattern--4d5e6f7a-8b9c-0123-d4e5-f6a7b8c9d0e1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'attack-pattern--4d5e6f7a-8b9c-0123-d4e5-f6a7b8c9d0e1' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "target_ref": {
+        "actual_value": "vulnerability--cve-2026-141113",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'vulnerability--cve-2026-141113' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'created_at' (custom properties must start with 'x_')"
+      },
+      "modified_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'modified_at' (custom properties must start with 'x_')"
+      }
+    }
+  },
+  "relationship--threat-actor-to-cve-141114": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--threat-actor-to-cve-141114",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--threat-actor-to-cve-141114' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "uses",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "threat-actor--a1b2c3d4-e5f6-4789-a0b1-c2d3e4f5a6b7",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "target_ref": {
+        "actual_value": "attack-pattern--5e6f7a8b-9c0d-1234-e5f6-a7b8c9d0e1f2",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'attack-pattern--5e6f7a8b-9c0d-1234-e5f6-a7b8c9d0e1f2' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'created_at' (custom properties must start with 'x_')"
+      },
+      "modified_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'modified_at' (custom properties must start with 'x_')"
+      }
+    }
+  },
+  "relationship--exploits-cve-141114": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--exploits-cve-141114",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--exploits-cve-141114' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "exploits",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "attack-pattern--5e6f7a8b-9c0d-1234-e5f6-a7b8c9d0e1f2",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'attack-pattern--5e6f7a8b-9c0d-1234-e5f6-a7b8c9d0e1f2' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "target_ref": {
+        "actual_value": "vulnerability--cve-2026-141114",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'vulnerability--cve-2026-141114' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'created_at' (custom properties must start with 'x_')"
+      },
+      "modified_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'modified_at' (custom properties must start with 'x_')"
+      }
+    }
+  },
+  "relationship--threat-actor-to-cve-141115": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--threat-actor-to-cve-141115",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--threat-actor-to-cve-141115' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "uses",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "threat-actor--a1b2c3d4-e5f6-4789-a0b1-c2d3e4f5a6b7",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "target_ref": {
+        "actual_value": "attack-pattern--6f7a8b9c-0d1e-2345-f7a8-b9c0d1e2f3g4",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'attack-pattern--6f7a8b9c-0d1e-2345-f7a8-b9c0d1e2f3g4' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'created_at' (custom properties must start with 'x_')"
+      },
+      "modified_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'modified_at' (custom properties must start with 'x_')"
+      }
+    }
+  },
+  "relationship--exploits-cve-141115": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--exploits-cve-141115",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--exploits-cve-141115' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "exploits",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "attack-pattern--6f7a8b9c-0d1e-2345-f7a8-b9c0d1e2f3g4",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'attack-pattern--6f7a8b9c-0d1e-2345-f7a8-b9c0d1e2f3g4' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "target_ref": {
+        "actual_value": "vulnerability--cve-2026-141115",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'vulnerability--cve-2026-141115' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'created_at' (custom properties must start with 'x_')"
+      },
+      "modified_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'modified_at' (custom properties must start with 'x_')"
+      }
+    }
+  },
+  "relationship--threat-actor-to-cve-141116": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--threat-actor-to-cve-141116",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--threat-actor-to-cve-141116' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "uses",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "threat-actor--a1b2c3d4-e5f6-4789-a0b1-c2d3e4f5a6b7",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "target_ref": {
+        "actual_value": "attack-pattern--7a8b9c0d-1e2f-3456-g8ab-9c0d1e2f3g4h5",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'attack-pattern--7a8b9c0d-1e2f-3456-g8ab-9c0d1e2f3g4h5' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'created_at' (custom properties must start with 'x_')"
+      },
+      "modified_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'modified_at' (custom properties must start with 'x_')"
+      }
+    }
+  },
+  "relationship--exploits-cve-141116": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--exploits-cve-141116",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--exploits-cve-141116' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "exploits",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "attack-pattern--7a8b9c0d-1e2f-3456-g8ab-9c0d1e2f3g4h5",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'attack-pattern--7a8b9c0d-1e2f-3456-g8ab-9c0d1e2f3g4h5' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "target_ref": {
+        "actual_value": "vulnerability--cve-2026-141116",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'vulnerability--cve-2026-141116' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'created_at' (custom properties must start with 'x_')"
+      },
+      "modified_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'modified_at' (custom properties must start with 'x_')"
+      }
+    }
+  },
+  "relationship--threat-actor-to-cve-141117": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--threat-actor-to-cve-141117",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--threat-actor-to-cve-141117' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "uses",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "threat-actor--a1b2c3d4-e5f6-4789-a0b1-c2d3e4f5a6b7",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "target_ref": {
+        "actual_value": "attack-pattern--8b9c0d1e-2f3g-4567-h9cb-0d1e2f3g4h5i6",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'attack-pattern--8b9c0d1e-2f3g-4567-h9cb-0d1e2f3g4h5i6' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'created_at' (custom properties must start with 'x_')"
+      },
+      "modified_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'modified_at' (custom properties must start with 'x_')"
+      }
+    }
+  },
+  "relationship--exploits-cve-141117": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--exploits-cve-141117",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--exploits-cve-141117' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "exploits",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "attack-pattern--8b9c0d1e-2f3g-4567-h9cb-0d1e2f3g4h5i6",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'attack-pattern--8b9c0d1e-2f3g-4567-h9cb-0d1e2f3g4h5i6' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "target_ref": {
+        "actual_value": "vulnerability--cve-2026-141117",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'vulnerability--cve-2026-141117' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'created_at' (custom properties must start with 'x_')"
+      },
+      "modified_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'modified_at' (custom properties must start with 'x_')"
+      }
+    }
+  },
+  "relationship--threat-actor-to-cve-141118": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--threat-actor-to-cve-141118",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--threat-actor-to-cve-141118' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "uses",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "threat-actor--a1b2c3d4-e5f6-4789-a0b1-c2d3e4f5a6b7",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "target_ref": {
+        "actual_value": "attack-pattern--9c0d1e2f-3g4h-5678-i9cb-0d1e2f3g4h5i6j7",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'attack-pattern--9c0d1e2f-3g4h-5678-i9cb-0d1e2f3g4h5i6j7' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'created_at' (custom properties must start with 'x_')"
+      },
+      "modified_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'modified_at' (custom properties must start with 'x_')"
+      }
+    }
+  },
+  "relationship--exploits-cve-141118": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--exploits-cve-141118",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--exploits-cve-141118' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "exploits",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "attack-pattern--9c0d1e2f-3g4h-5678-i9cb-0d1e2f3g4h5i6j7",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'attack-pattern--9c0d1e2f-3g4h-5678-i9cb-0d1e2f3g4h5i6j7' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "target_ref": {
+        "actual_value": "vulnerability--cve-2026-141118",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'vulnerability--cve-2026-141118' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'created_at' (custom properties must start with 'x_')"
+      },
+      "modified_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'modified_at' (custom properties must start with 'x_')"
+      }
+    }
+  },
+  "relationship--threat-actor-to-cve-141119": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--threat-actor-to-cve-141119",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--threat-actor-to-cve-141119' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "uses",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "threat-actor--a1b2c3d4-e5f6-4789-a0b1-c2d3e4f5a6b7",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "target_ref": {
+        "actual_value": "attack-pattern--0d1e2f3g-4h5i-6789-j0cb-1e2f3g4h5i6j7k8",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'attack-pattern--0d1e2f3g-4h5i-6789-j0cb-1e2f3g4h5i6j7k8' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'created_at' (custom properties must start with 'x_')"
+      },
+      "modified_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'modified_at' (custom properties must start with 'x_')"
+      }
+    }
+  },
+  "relationship--exploits-cve-141119": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--exploits-cve-141119",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--exploits-cve-141119' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "exploits",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "attack-pattern--0d1e2f3g-4h5i-6789-j0cb-1e2f3g4h5i6j7k8",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'attack-pattern--0d1e2f3g-4h5i-6789-j0cb-1e2f3g4h5i6j7k8' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "target_ref": {
+        "actual_value": "vulnerability--cve-2026-141119",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'vulnerability--cve-2026-141119' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'created_at' (custom properties must start with 'x_')"
+      },
+      "modified_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'modified_at' (custom properties must start with 'x_')"
+      }
+    }
+  },
+  "relationship--threat-actor-to-cve-141120": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--threat-actor-to-cve-141120",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--threat-actor-to-cve-141120' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "uses",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "threat-actor--a1b2c3d4-e5f6-4789-a0b1-c2d3e4f5a6b7",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "target_ref": {
+        "actual_value": "attack-pattern--1e2f3g4h-5i6j-7890-k1cb-2f3g4h5i6j7k8l9",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'attack-pattern--1e2f3g4h-5i6j-7890-k1cb-2f3g4h5i6j7k8l9' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'created_at' (custom properties must start with 'x_')"
+      },
+      "modified_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'modified_at' (custom properties must start with 'x_')"
+      }
+    }
+  },
+  "relationship--exploits-cve-141120": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--exploits-cve-141120",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--exploits-cve-141120' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "exploits",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "attack-pattern--1e2f3g4h-5i6j-7890-k1cb-2f3g4h5i6j7k8l9",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'attack-pattern--1e2f3g4h-5i6j-7890-k1cb-2f3g4h5i6j7k8l9' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "target_ref": {
+        "actual_value": "vulnerability--cve-2026-141120",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'vulnerability--cve-2026-141120' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'created_at' (custom properties must start with 'x_')"
+      },
+      "modified_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'modified_at' (custom properties must start with 'x_')"
+      }
+    }
+  },
+  "relationship--threat-actor-to-cve-141121": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--threat-actor-to-cve-141121",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--threat-actor-to-cve-141121' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "uses",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "threat-actor--a1b2c3d4-e5f6-4789-a0b1-c2d3e4f5a6b7",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "target_ref": {
+        "actual_value": "attack-pattern--2f3g4h5i-6j7k-89ab-l2cb-3g4h5i6j7k8l9m0",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'attack-pattern--2f3g4h5i-6j7k-89ab-l2cb-3g4h5i6j7k8l9m0' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'created_at' (custom properties must start with 'x_')"
+      },
+      "modified_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'modified_at' (custom properties must start with 'x_')"
+      }
+    }
+  },
+  "relationship--exploits-cve-141121": {
+    "object_type": "relationship",
+    "overall_passed": false,
+    "fields": {
+      "type": {
+        "actual_value": "relationship",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['relationship']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "spec_version": {
+        "actual_value": "2.1",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; enum: ['2.1']",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "id": {
+        "actual_value": "relationship--exploits-cve-141121",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$\"",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'relationship--exploits-cve-141121' does not match required pattern: ^relationship--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "relationship_type": {
+        "actual_value": "exploits",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; pattern: \"^[a-z0-9\\-]+$\"",
+        "passed": true,
+        "counts_toward_status": true,
+        "error_message": ""
+      },
+      "source_ref": {
+        "actual_value": "attack-pattern--2f3g4h5i-6j7k-89ab-l2cb-3g4h5i6j7k8l9m0",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'attack-pattern--2f3g4h5i-6j7k-89ab-l2cb-3g4h5i6j7k8l9m0' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "target_ref": {
+        "actual_value": "vulnerability--cve-2026-141121",
+        "is_present": true,
+        "field_category": "required",
+        "validation_rule": "type: string; not equal to: source_ref; complex reference pattern",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Value 'vulnerability--cve-2026-141121' does not match required pattern: ^[a-z][a-z0-9-]+[a-z0-9]--[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+      },
+      "created_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'created_at' (custom properties must start with 'x_')"
+      },
+      "modified_at": {
+        "actual_value": "2026-12-10T22:19:17Z",
+        "is_present": true,
+        "field_category": "unknown",
+        "validation_rule": "not in schema",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "Unknown field 'modified_at' (custom properties must start with 'x_')"
+      }
+    }
+  },
+  "course-of-action--upgrade-net-scaler": {
+    "object_type": "course-of-action",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type course-of-action"
+      }
+    }
+  },
+  "course-of-action--isolate-management-interfaces": {
+    "object_type": "course-of-action",
+    "overall_passed": false,
+    "fields": {
+      "schema": {
+        "actual_value": "N/A",
+        "is_present": false,
+        "field_category": "required",
+        "validation_rule": "schema_retrieval",
+        "passed": false,
+        "counts_toward_status": true,
+        "error_message": "No schema found for type course-of-action"
+      }
+    }
+  }
+}

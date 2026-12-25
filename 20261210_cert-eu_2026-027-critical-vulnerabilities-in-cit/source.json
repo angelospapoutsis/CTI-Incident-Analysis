@@ -1,0 +1,14 @@
+{
+  "id": "20261210_cert-eu_2026-027-critical-vulnerabilities-in-cit",
+  "url": "https://cert.europa.eu/publications/security-advisories/2026-027/",
+  "title": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
+  "publisher": "CERT-EU",
+  "licence": "CC BY 4.0",
+  "published": "2026-12-10",
+  "read": "2026-12-21T22:00:23+00:00",
+  "age_days_when_read": 11,
+  "words": 929,
+  "words_on_page": 929,
+  "cut": false,
+  "sha256": "cc9a8cd55a98f1343314efabcc08c3550e1db44d7ccd5a337f2316e293ed9fef"
+}

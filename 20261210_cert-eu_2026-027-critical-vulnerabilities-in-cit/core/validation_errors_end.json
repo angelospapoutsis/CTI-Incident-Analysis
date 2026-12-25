@@ -1,0 +1,89 @@
+{
+  "report--ea0a3a25-e80f-4599-841d-25df35870ecf": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "threat-actor--bc6d30fa-86ef-463e-af5e-6d2ac83f8869": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--06e7efea-3245-42ea-a469-3297dde8e746": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--bc5fe408-b4ad-464b-973a-d685ab72841d": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--dae0474d-4587-473e-8450-277020039a61": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--1c1f5082-481d-4197-8c7e-95ff2b0aee9f": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--d1fbf82b-f968-4a03-9216-e52da2b2c449": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--da553af5-0e46-475b-bbe5-44f96363464b": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--04757a61-6cbd-4167-921d-a922b9030662": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--4a3de072-252f-4ac7-bd6e-25e7c5fb8861": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--f3c7367d-9206-47be-a5f0-ce2d186a93cc": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--528f514e-4b0d-47d8-ad11-f55b794f6699": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--c3f4b701-b3f1-4261-a05e-57a8d1a87021": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "attack-pattern--2bb69f0a-c974-4598-b7fb-f7256b1a0919": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "vulnerability--3443ba6d-d68c-479c-adb7-2bb8c078e056": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "vulnerability--84b8b609-240a-4ac7-854a-144f96d7482e": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "vulnerability--b2d7730e-cfbb-4259-9fc8-b94639434ba5": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "vulnerability--83e19426-5989-4877-b5cc-687aa5703fe3": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "vulnerability--b94d4cf9-db3c-4824-b5dd-d2012edb9833": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "vulnerability--adeb8e7a-288a-4721-bf66-d74603814a0c": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "vulnerability--a7b7fc19-844e-42e4-b0d7-b85ac60c42a3": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "vulnerability--772e42dd-8635-4c98-8fc4-6ff6f0c476b2": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "vulnerability--3ed10157-bf84-488a-91aa-3af16e9aea6f": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "vulnerability--0198b2bc-cfb8-417a-b284-0f0b4b9eb133": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "vulnerability--21c1c8a6-6004-45b4-9fb9-8ac9c8de452c": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "vulnerability--4a6d514d-7141-433b-8b09-645983309b71": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "indicator--f4b4973d-6859-47c7-98be-d55b3f6768eb": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "course-of-action--2252d0d2-eb3c-4fc9-8352-f3151567688e": {
+    "confidence": "Field confidence must be an integer"
+  },
+  "course-of-action--bdd624a3-0d27-45cb-9bb5-88f45098d743": {
+    "confidence": "Field confidence must be an integer"
+  }
+}

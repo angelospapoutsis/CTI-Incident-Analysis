@@ -1,0 +1,1100 @@
+{
+  "domain": "PHARMACEUTICAL_RD_AND_CLINICAL_TRIAL_SECURITY",
+  "cti_bundle": "validated_CTI_with_valid_ids.json",
+  "attack_catalogue": "attack_data\\enterprise-attack.json",
+  "attack_version": "19",
+  "attack_patterns_in_bundle": 12,
+  "proposed": 40,
+  "accepted": 8,
+  "rejected": 11,
+  "refuted": 13,
+  "parents_added_for_rule_7": [
+    "T1499",
+    "T1565"
+  ],
+  "layer_fields_backfilled": [],
+  "accepted_techniques": [
+    {
+      "techniqueID": "T1212",
+      "tactic": "credential-access",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"An attacker can exploit the vulnerabilities to bypass authentication, obtain elevated privileges, access sensitive information, cause a Denial-of-Service (DoS) and possibly execute arbitrary code remotely.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S2"
+        },
+        {
+          "name": "source_quote",
+          "value": "An attacker can exploit the vulnerabilities to bypass authentication, obtain elevated privileges, access sensitive information, cause a Denial-of-Service (DoS) and possibly execute arbitrary code remotely."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--06e7efea-3245-42ea-a469-3297dde8e746"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The observed behaviour involves exploiting a software vulnerability to bypass authentication checks (CVE-2026-141110), which aligns with T1212's definition of exploiting vulnerabilities for credential access or authenticated access. The sentence explicitly mentions 'bypass authentication' and 'obtai"
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1687",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"An attacker can exploit the vulnerabilities to bypass authentication, obtain elevated privileges, access sensitive information, cause a Denial-of-Service (DoS) and possibly execute arbitrary code remotely.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S2"
+        },
+        {
+          "name": "source_quote",
+          "value": "An attacker can exploit the vulnerabilities to bypass authentication, obtain elevated privileges, access sensitive information, cause a Denial-of-Service (DoS) and possibly execute arbitrary code remotely."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--04757a61-6cbd-4167-921d-a922b9030662"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The observed behaviour involves exploiting memory corruption to cause unpredictable behavior (e.g., DoS or arbitrary code execution), which aligns with the definition of T1687—exploiting vulnerabilities in software/infrastructure to impair defenses. The sentence explicitly mentions 'bypass authentic"
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1499",
+      "tactic": "impact",
+      "score": 66,
+      "color": "",
+      "comment": "Parent of T1499.004, added so the sub-technique is visible.\nSupporting sentence(s):\nThe vulnerability CVE-2026-141111 , with a CVSS score of 9.3, is memory-overflow vulnerabilities in NetScaler Gateway and AAA virtual-server handling that can lead to unpredictable or erroneous behaviour, including DoS and potential remote code execution [1].",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_quote",
+          "value": "The vulnerability CVE-2026-141111 , with a CVSS score of 9.3, is memory-overflow vulnerabilities in NetScaler Gateway and AAA virtual-server handling that can lead to unpredictable or erroneous behaviour, including DoS and potential remote code execution [1]."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--04757a61-6cbd-4167-921d-a922b9030662"
+        },
+        {
+          "name": "derived_from",
+          "value": "parent of T1499.004, not mapped independently"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1499.004",
+      "tactic": "impact",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"The vulnerability CVE-2026-141111 , with a CVSS score of 9.3, is memory-overflow vulnerabilities in NetScaler Gateway and AAA virtual-server handling that can lead to unpredictable or erroneous behaviour, including DoS and potential remote code execution [1].\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S8"
+        },
+        {
+          "name": "source_quote",
+          "value": "The vulnerability CVE-2026-141111 , with a CVSS score of 9.3, is memory-overflow vulnerabilities in NetScaler Gateway and AAA virtual-server handling that can lead to unpredictable or erroneous behaviour, including DoS and potential remote code execution [1]."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--04757a61-6cbd-4167-921d-a922b9030662"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The observed behaviour (memory corruption causing unpredictable behavior) aligns with the definition of T1499.004 (Application or System Exploitation), which includes crashing applications/systems via exploits, leading to DoS conditions. The sentence explicitly mentions a memory-overflow vulnerabili"
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1565",
+      "tactic": "impact",
+      "score": 33,
+      "color": "",
+      "comment": "Parent of T1565.002, added so the sub-technique is visible.\nSupporting sentence(s):\nThe vulnerability CVE-2026-141120 , with a CVSS score of 8.8, is an out-of-bounds read in core packet processing (IPv6, ICMP, L3 datapath) leading to unpredictable or erroneous behaviour, information disclosure and Denial of Service [1].",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "low"
+        },
+        {
+          "name": "source_quote",
+          "value": "The vulnerability CVE-2026-141120 , with a CVSS score of 8.8, is an out-of-bounds read in core packet processing (IPv6, ICMP, L3 datapath) leading to unpredictable or erroneous behaviour, information disclosure and Denial of Service [1]."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--c3f4b701-b3f1-4261-a05e-57a8d1a87021"
+        },
+        {
+          "name": "derived_from",
+          "value": "parent of T1565.002, not mapped independently"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1565.002",
+      "tactic": "impact",
+      "score": 33,
+      "color": "",
+      "comment": "Confidence: low\nSupporting sentence(s):\n\"The vulnerability CVE-2026-141120 , with a CVSS score of 8.8, is an out-of-bounds read in core packet processing (IPv6, ICMP, L3 datapath) leading to unpredictable or erroneous behaviour, information disclosure and Denial of Service [1].\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "low"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S27"
+        },
+        {
+          "name": "source_quote",
+          "value": "The vulnerability CVE-2026-141120 , with a CVSS score of 8.8, is an out-of-bounds read in core packet processing (IPv6, ICMP, L3 datapath) leading to unpredictable or erroneous behaviour, information disclosure and Denial of Service [1]."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--c3f4b701-b3f1-4261-a05e-57a8d1a87021"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The observed behaviour (out-of-bounds read causing unpredictable behavior, info disclosure, and DoS) aligns with data manipulation in transit (impact), though the ATT&CK definition is broader than just packet-level exploitation. The sentence explicitly describes transmitted data corruption/leakage ("
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1190",
+      "tactic": "initial-access",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: medium\nSupporting sentence(s):\n\"An attacker can exploit the vulnerabilities to bypass authentication, obtain elevated privileges, access sensitive information, cause a Denial-of-Service (DoS) and possibly execute arbitrary code remotely.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S2"
+        },
+        {
+          "name": "source_quote",
+          "value": "An attacker can exploit the vulnerabilities to bypass authentication, obtain elevated privileges, access sensitive information, cause a Denial-of-Service (DoS) and possibly execute arbitrary code remotely."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--bc5fe408-b4ad-464b-973a-d685ab72841d"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The observed behaviour involves exploiting a memory overflow vulnerability in a public-facing application (NetScaler Gateway/AAA Virtual-Server), which aligns with T1190's definition of exploiting weaknesses in Internet-accessible systems. The sentence explicitly describes remote code execution, DoS"
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1068",
+      "tactic": "privilege-escalation",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"The vulnerability CVE-2026-141121 , with a CVSS score of 8.7, is a privilege escalation vulnerability in the NetScaler management plane due to improper neutralisation of special elements in output used by a downstream component [1].\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S29"
+        },
+        {
+          "name": "source_quote",
+          "value": "The vulnerability CVE-2026-141121 , with a CVSS score of 8.7, is a privilege escalation vulnerability in the NetScaler management plane due to improper neutralisation of special elements in output used by a downstream component [1]."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--2bb69f0a-c974-4598-b7fb-f7256b1a0919"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The observed behaviour (exploiting CVE-2026-141121 for privilege escalation) directly aligns with T1068's definition of exploiting software vulnerabilities to elevate privileges. The sentence explicitly describes a privilege escalation vulnerability in the NetScaler management plane, confirming the "
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    }
+  ],
+  "rejected_techniques": [
+    {
+      "entry": {
+        "techniqueID": "T1212",
+        "tactic": "initial-access",
+        "score": 66,
+        "color": "",
+        "comment": "Confidence: medium\nSupporting sentence(s):\n\"An attacker can exploit the vulnerabilities to bypass authentication, obtain elevated privileges, access sensitive information, cause a Denial-of-Service (DoS) and possibly execute arbitrary code remotely.\"",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "medium"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S2"
+          },
+          {
+            "name": "source_quote",
+            "value": "An attacker can exploit the vulnerabilities to bypass authentication, obtain elevated privileges, access sensitive information, cause a Denial-of-Service (DoS) and possibly execute arbitrary code remotely."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "attack-pattern--dae0474d-4587-473e-8450-277020039a61"
+          }
+        ]
+      },
+      "reasons": [
+        "tactic 'initial-access' is not a valid tactic for T1212 (valid: ['credential-access'])",
+        "technique T1212 was not among the candidates offered for this behaviour"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1059.008",
+        "tactic": "defense-impairment",
+        "score": 66,
+        "color": "",
+        "comment": "Confidence: medium\nSupporting sentence(s):\n\"Exploitability preconditions : NetScaler is configured with lb or cs vserver or deployed as an authoritative dns server by having ADNS type services, or as a large scale natting deployment with sip or rtsp alg enabled.\"",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "medium"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S9"
+          },
+          {
+            "name": "source_quote",
+            "value": "Exploitability preconditions : NetScaler is configured with lb or cs vserver or deployed as an authoritative dns server by having ADNS type services, or as a large scale natting deployment with sip or rtsp alg enabled."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "attack-pattern--dae0474d-4587-473e-8450-277020039a61"
+          }
+        ]
+      },
+      "reasons": [
+        "tactic 'defense-impairment' is not a valid tactic for T1059.008 (valid: ['execution'])",
+        "technique T1059.008 was not among the candidates offered for this behaviour"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1059.007",
+        "tactic": "defense-impairment",
+        "score": 66,
+        "color": "",
+        "comment": "Confidence: medium\nSupporting sentence(s):\n\"Exploitability preconditions : A specific feature must be configured: Large Scale NAT (LSN), stateful NAT64, an IP-in-IP/GRE/VXLAN/Geneve tunnel, the DHCP client (OFF by default), LLDP, SASP / LB Workload Manager, HA, or a cluster netprofile with IPv6 source IP.\"",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "medium"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S11"
+          },
+          {
+            "name": "source_quote",
+            "value": "Exploitability preconditions : A specific feature must be configured: Large Scale NAT (LSN), stateful NAT64, an IP-in-IP/GRE/VXLAN/Geneve tunnel, the DHCP client (OFF by default), LLDP, SASP / LB Workload Manager, HA, or a cluster netprofile with IPv6 source IP."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "attack-pattern--dae0474d-4587-473e-8450-277020039a61"
+          }
+        ]
+      },
+      "reasons": [
+        "tactic 'defense-impairment' is not a valid tactic for T1059.007 (valid: ['execution'])",
+        "technique T1059.007 was not among the candidates offered for this behaviour"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1059.004",
+        "tactic": "defense-impairment",
+        "score": 66,
+        "color": "",
+        "comment": "Confidence: medium\nSupporting sentence(s):\n\"Exploitability preconditions : Dynamic routing enabled with a configured neighbor: OSPFv3 on an interface/area, IS-IS with clear-text auth, or RIP with MD5 auth.\"",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "medium"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S13"
+          },
+          {
+            "name": "source_quote",
+            "value": "Exploitability preconditions : Dynamic routing enabled with a configured neighbor: OSPFv3 on an interface/area, IS-IS with clear-text auth, or RIP with MD5 auth."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "attack-pattern--dae0474d-4587-473e-8450-277020039a61"
+          }
+        ]
+      },
+      "reasons": [
+        "tactic 'defense-impairment' is not a valid tactic for T1059.004 (valid: ['execution'])",
+        "technique T1059.004 was not among the candidates offered for this behaviour"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1046",
+        "tactic": "impact",
+        "score": 66,
+        "color": "",
+        "comment": "Confidence: medium\nSupporting sentence(s):\n\"The vulnerability CVE-2026-141112 , with a CVSS score of 9.3, is a memory-overflow vulnerability affecting Load Balancing, Content Switching, ADNS, and LSN SIP/RTSP configurations, leading to unpredictable or erroneous behaviour including Denial of Service, and potential remote code execution [1].\"",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "medium"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S10"
+          },
+          {
+            "name": "source_quote",
+            "value": "The vulnerability CVE-2026-141112 , with a CVSS score of 9.3, is a memory-overflow vulnerability affecting Load Balancing, Content Switching, ADNS, and LSN SIP/RTSP configurations, leading to unpredictable or erroneous behaviour including Denial of Service, and potential remote code execution [1]."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "attack-pattern--dae0474d-4587-473e-8450-277020039a61"
+          }
+        ]
+      },
+      "reasons": [
+        "tactic 'impact' is not a valid tactic for T1046 (valid: ['discovery'])",
+        "technique T1046 was not among the candidates offered for this behaviour"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1071.004",
+        "tactic": "command-and-control",
+        "score": 66,
+        "color": "",
+        "comment": "Confidence: medium\nSupporting sentence(s):\n\"Exploitability preconditions : Dynamic routing enabled with a configured neighbor: OSPFv3 on an interface/area, IS-IS with clear-text auth, or RIP with MD5 auth.\"",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "medium"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S13"
+          },
+          {
+            "name": "source_quote",
+            "value": "Exploitability preconditions : Dynamic routing enabled with a configured neighbor: OSPFv3 on an interface/area, IS-IS with clear-text auth, or RIP with MD5 auth."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "attack-pattern--1c1f5082-481d-4197-8c7e-95ff2b0aee9f"
+          }
+        ]
+      },
+      "reasons": [
+        "technique T1071.004 was not among the candidates offered for this behaviour"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1562.006",
+        "tactic": "defense-impairment",
+        "score": 33,
+        "color": "",
+        "comment": "Confidence: low\nSupporting sentence(s):\n\"The vulnerability CVE-2026-141113 , with a CVSS score of 9.3, is an out-of-bounds write vulnerability affecting datapaths such as CGNAT, NAT64, GRE/VXLAN tunnels, HA, and DHCP, leading to unpredictable or erroneous behaviour including information disclosure, Denial of Service and potential remote code execution [1].\"",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "low"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S12"
+          },
+          {
+            "name": "source_quote",
+            "value": "The vulnerability CVE-2026-141113 , with a CVSS score of 9.3, is an out-of-bounds write vulnerability affecting datapaths such as CGNAT, NAT64, GRE/VXLAN tunnels, HA, and DHCP, leading to unpredictable or erroneous behaviour including information disclosure, Denial of Service and potential remote code execution [1]."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "attack-pattern--1c1f5082-481d-4197-8c7e-95ff2b0aee9f"
+          }
+        ]
+      },
+      "reasons": [
+        "technique T1562.006 is revoked in v19",
+        "tactic 'defense-impairment' is not a valid tactic for T1562.006 (valid: ['stealth'])",
+        "technique T1562.006 was not among the candidates offered for this behaviour"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1685.002",
+        "tactic": "defense-impairment",
+        "score": 33,
+        "color": "",
+        "comment": "Confidence: low\nSupporting sentence(s):\n\"The vulnerability CVE-2026-141113 , with a CVSS score of 9.3, is an out-of-bounds write vulnerability affecting datapaths such as CGNAT, NAT64, GRE/VXLAN tunnels, HA, and DHCP, leading to unpredictable or erroneous behaviour including information disclosure, Denial of Service and potential remote code execution [1].\"",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "low"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S12"
+          },
+          {
+            "name": "source_quote",
+            "value": "The vulnerability CVE-2026-141113 , with a CVSS score of 9.3, is an out-of-bounds write vulnerability affecting datapaths such as CGNAT, NAT64, GRE/VXLAN tunnels, HA, and DHCP, leading to unpredictable or erroneous behaviour including information disclosure, Denial of Service and potential remote code execution [1]."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "attack-pattern--1c1f5082-481d-4197-8c7e-95ff2b0aee9f"
+          }
+        ]
+      },
+      "reasons": [
+        "technique T1685.002 was not among the candidates offered for this behaviour"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1685",
+        "tactic": "defense-impairment",
+        "score": 33,
+        "color": "",
+        "comment": "Confidence: low\nSupporting sentence(s):\n\"The vulnerability CVE-2026-141113 , with a CVSS score of 9.3, is an out-of-bounds write vulnerability affecting datapaths such as CGNAT, NAT64, GRE/VXLAN tunnels, HA, and DHCP, leading to unpredictable or erroneous behaviour including information disclosure, Denial of Service and potential remote code execution [1].\"",
+        "enabled": true,
+        "showSubtechniques": true,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "low"
+          },
+          {
+            "name": "source_sentence",
+            "value": "S12"
+          },
+          {
+            "name": "source_quote",
+            "value": "The vulnerability CVE-2026-141113 , with a CVSS score of 9.3, is an out-of-bounds write vulnerability affecting datapaths such as CGNAT, NAT64, GRE/VXLAN tunnels, HA, and DHCP, leading to unpredictable or erroneous behaviour including information disclosure, Denial of Service and potential remote code execution [1]."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "attack-pattern--1c1f5082-481d-4197-8c7e-95ff2b0aee9f"
+          }
+        ]
+      },
+      "reasons": [
+        "technique T1685 was not among the candidates offered for this behaviour"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1498.001",
+        "tactic": "impact",
+        "score": 100,
+        "color": "",
+        "comment": "Confidence: high\nSupporting sentence(s):\n\"Exploiting HTTP request smuggling vulnerabilities to cause unpredictable behavior, request desynchronization, and DoS.\"",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "high"
+          },
+          {
+            "name": "source_sentence",
+            "value": "AP8"
+          },
+          {
+            "name": "source_quote",
+            "value": "Exploiting HTTP request smuggling vulnerabilities to cause unpredictable behavior, request desynchronization, and DoS."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "attack-pattern--4a3de072-252f-4ac7-bd6e-25e7c5fb8861"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text"
+      ]
+    },
+    {
+      "entry": {
+        "techniqueID": "T1499.003",
+        "tactic": "impact",
+        "score": 66,
+        "color": "",
+        "comment": "Confidence: medium\nSupporting sentence(s):\n\"Exploiting HTTP request smuggling vulnerabilities to cause unpredictable behavior, request desynchronization, and DoS.\"",
+        "enabled": true,
+        "showSubtechniques": false,
+        "metadata": [
+          {
+            "name": "confidence",
+            "value": "medium"
+          },
+          {
+            "name": "source_sentence",
+            "value": "AP8"
+          },
+          {
+            "name": "source_quote",
+            "value": "Exploiting HTTP request smuggling vulnerabilities to cause unpredictable behavior, request desynchronization, and DoS."
+          },
+          {
+            "name": "stix_object_ref",
+            "value": "attack-pattern--4a3de072-252f-4ac7-bd6e-25e7c5fb8861"
+          }
+        ]
+      },
+      "reasons": [
+        "supporting sentence is not verbatim in the source text"
+      ]
+    }
+  ],
+  "refuted_techniques": [
+    {
+      "techniqueID": "T1071",
+      "tactic": "command-and-control",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: medium\nSupporting sentence(s):\n\"Exploitability preconditions : Dynamic routing enabled with a configured neighbor: OSPFv3 on an interface/area, IS-IS with clear-text auth, or RIP with MD5 auth.\"",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S13"
+        },
+        {
+          "name": "source_quote",
+          "value": "Exploitability preconditions : Dynamic routing enabled with a configured neighbor: OSPFv3 on an interface/area, IS-IS with clear-text auth, or RIP with MD5 auth."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--1c1f5082-481d-4197-8c7e-95ff2b0aee9f"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The observed behaviour (out-of-bounds write in data paths) is a low-level vulnerability exploitation, not an adversary tactic involving application layer protocol communication for C2 or evasion. The sentence describes routing protocol configuration prerequisites unrelated to ATT&CK T1071."
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1071.002",
+      "tactic": "command-and-control",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: medium\nSupporting sentence(s):\n\"Exploitability preconditions : Dynamic routing enabled with a configured neighbor: OSPFv3 on an interface/area, IS-IS with clear-text auth, or RIP with MD5 auth.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S13"
+        },
+        {
+          "name": "source_quote",
+          "value": "Exploitability preconditions : Dynamic routing enabled with a configured neighbor: OSPFv3 on an interface/area, IS-IS with clear-text auth, or RIP with MD5 auth."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--1c1f5082-481d-4197-8c7e-95ff2b0aee9f"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The observed behaviour (CVE-2026-141113) involves an out-of-bounds write vulnerability in data paths, unrelated to file transfer protocols or command-and-control communication. The sentence describes routing protocol configurations (OSPFv3/IS-IS/RIP), which are not linked to T1071.002."
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1556.004",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"An unauthenticated attacker who can reach the SVM management IP can bypass login checks and access restricted resources [1].\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S6"
+        },
+        {
+          "name": "source_quote",
+          "value": "An unauthenticated attacker who can reach the SVM management IP can bypass login checks and access restricted resources [1]."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--06e7efea-3245-42ea-a469-3297dde8e746"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The observed behaviour involves an unauthenticated attacker bypassing authentication via a vulnerability (CVE-2026-141110) in NetScaler SVM, not a hardcoded password or system image modification as described by T1556.004."
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1600",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Exploitability preconditions : Any advanced policy using an expression, or a WASM module, bound globally or to a virtual server carrying the traffic.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S23"
+        },
+        {
+          "name": "source_quote",
+          "value": "Exploitability preconditions : Any advanced policy using an expression, or a WASM module, bound globally or to a virtual server carrying the traffic."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--f3c7367d-9206-47be-a5f0-ce2d186a93cc"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The observed behaviour involves memory corruption causing DoS via policy expression evaluation, which is unrelated to weakening encryption (e.g., compromising cipher strength or device encryption capabilities). The cited sentence describes exploitability preconditions for a specific vulnerability bu"
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1601",
+      "tactic": "defense-impairment",
+      "score": 33,
+      "color": "",
+      "comment": "Confidence: low\nSupporting sentence(s):\n\"Exploitability preconditions : An AppFW or API-Security profile with one or more affected protections (XML protection, multipart form-data, content-type inference, request-body signature, Sessionless URL Closure, or a gRPC/OpenAPI spec) bound and applied to a virtual server.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "low"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S28"
+        },
+        {
+          "name": "source_quote",
+          "value": "Exploitability preconditions : An AppFW or API-Security profile with one or more affected protections (XML protection, multipart form-data, content-type inference, request-body signature, Sessionless URL Closure, or a gRPC/OpenAPI spec) bound and applied to a virtual server."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--c3f4b701-b3f1-4261-a05e-57a8d1a87021"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The observed behaviour (out-of-bounds read in core packet processing via CVE-2026-141120) is an exploit of a memory corruption vulnerability, not a modification to the system image or OS. The sentence describes preconditions for exploitability but does not mention modifying the OS or its monolithic "
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1498",
+      "tactic": "impact",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Impacts both Management Traffic Path and Data Traffic Path.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S26"
+        },
+        {
+          "name": "source_quote",
+          "value": "Impacts both Management Traffic Path and Data Traffic Path."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--528f514e-4b0d-47d8-ad11-f55b794f6699"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The observed behaviour (out-of-bounds write causing DoS) is not explicitly described as a 'Network Denial of Service' attack in the ATT&CK definition. The sentence only mentions traffic paths impacted but does not detail network bandwidth exhaustion or malicious traffic volume, which are key aspects"
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1498.001",
+      "tactic": "impact",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Security Advisory 2026-027\nHome\nSecurity Advisories\nRelease Date:\n10-12-2026 22:19:17\nCritical Vulnerabilities in Citrix NetScaler Products\nDownload\nDownload PDF\nMD5\nSHA-1\nSHA-256\nSHA-512\nDownload MARKDOWN\nDownload JSON\nHistory:\n10/12/2026 --- v1.0 -- Initial publication\nSummary\nOn 10 December 2026, Citrix published a security bulletin addressing 12 vulnerabilities affecting NetScaler ADC, NetScaler Gateway and NetScaler SVM, among which 4 are critical [1].\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S1"
+        },
+        {
+          "name": "source_quote",
+          "value": "Security Advisory 2026-027\nHome\nSecurity Advisories\nRelease Date:\n10-12-2026 22:19:17\nCritical Vulnerabilities in Citrix NetScaler Products\nDownload\nDownload PDF\nMD5\nSHA-1\nSHA-256\nSHA-512\nDownload MARKDOWN\nDownload JSON\nHistory:\n10/12/2026 --- v1.0 -- Initial publication\nSummary\nOn 10 December 2026, Citrix published a security bulletin addressing 12 vulnerabilities affecting NetScaler ADC, NetScaler Gateway and NetScaler SVM, among which 4 are critical [1]."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--d1fbf82b-f968-4a03-9216-e52da2b2c449"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The observed behaviour (out-of-bounds write in a routing daemon) is not a direct network flood attack. The advisory summary only lists vulnerabilities without describing any DoS or flooding activity, let alone one tied to T1498.001."
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1499",
+      "tactic": "impact",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"An unauthenticated attacker who can reach the SVM management IP can bypass login checks and access restricted resources [1].\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S6"
+        },
+        {
+          "name": "source_quote",
+          "value": "An unauthenticated attacker who can reach the SVM management IP can bypass login checks and access restricted resources [1]."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--da553af5-0e46-475b-bbe5-44f96363464b"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The observed behaviour involves exploiting a memory overflow vulnerability to cause DoS (unpredictable behavior/DoS) in SSL/TLS/DTLS processing on NetScaler, which is a specific hardware/system-level attack. The proposed technique (T1499) broadly describes endpoint DoS but does not specify the mecha"
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1499.002",
+      "tactic": "impact",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"Exploitability preconditions : NetScaler is configured with lb or cs vserver or deployed as an authoritative dns server by having ADNS type services, or as a large scale natting deployment with sip or rtsp alg enabled.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S9"
+        },
+        {
+          "name": "source_quote",
+          "value": "Exploitability preconditions : NetScaler is configured with lb or cs vserver or deployed as an authoritative dns server by having ADNS type services, or as a large scale natting deployment with sip or rtsp alg enabled."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--bc5fe408-b4ad-464b-973a-d685ab72841d"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The observed behaviour (memory overflow) is not explicitly tied to service exhaustion/flooding. The cited sentence describes exploitability preconditions for a memory corruption vulnerability, not resource depletion or flooding attacks."
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1565",
+      "tactic": "impact",
+      "score": 100,
+      "color": "",
+      "comment": "Confidence: high\nSupporting sentence(s):\n\"The vulnerability CVE-2026-141119 , with a CVSS score of 8.3, is an out-of-bounds write flaw in the Application Firewall and API Security data decompression and inspection components leading to Denial of Service [1].\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "high"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S24"
+        },
+        {
+          "name": "source_quote",
+          "value": "The vulnerability CVE-2026-141119 , with a CVSS score of 8.3, is an out-of-bounds write flaw in the Application Firewall and API Security data decompression and inspection components leading to Denial of Service [1]."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--528f514e-4b0d-47d8-ad11-f55b794f6699"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The observed behaviour (out-of-bounds write causing DoS) is not explicitly framed as *data manipulation* in the ATT&CK definition. While DoS can be a consequence of data integrity violations, the sentence focuses solely on the technical flaw and its impact (DoS), without describing adversarial inten"
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1565.001",
+      "tactic": "impact",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: medium\nSupporting sentence(s):\n\"The vulnerability CVE-2026-141113 , with a CVSS score of 9.3, is an out-of-bounds write vulnerability affecting datapaths such as CGNAT, NAT64, GRE/VXLAN tunnels, HA, and DHCP, leading to unpredictable or erroneous behaviour including information disclosure, Denial of Service and potential remote code execution [1].\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S12"
+        },
+        {
+          "name": "source_quote",
+          "value": "The vulnerability CVE-2026-141113 , with a CVSS score of 9.3, is an out-of-bounds write vulnerability affecting datapaths such as CGNAT, NAT64, GRE/VXLAN tunnels, HA, and DHCP, leading to unpredictable or erroneous behaviour including information disclosure, Denial of Service and potential remote code execution [1]."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--1c1f5082-481d-4197-8c7e-95ff2b0aee9f"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The observed behaviour involves an out-of-bounds write vulnerability in data paths (e.g., CGNAT, NAT64), which is a runtime/operational integrity compromise rather than manipulation of stored data at rest. The ATT&CK technique T1565.001 specifically targets *stored* data (files, databases, emails) f"
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1055.014",
+      "tactic": "privilege-escalation",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: medium\nSupporting sentence(s):\n\"An attacker can exploit the vulnerabilities to bypass authentication, obtain elevated privileges, access sensitive information, cause a Denial-of-Service (DoS) and possibly execute arbitrary code remotely.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S2"
+        },
+        {
+          "name": "source_quote",
+          "value": "An attacker can exploit the vulnerabilities to bypass authentication, obtain elevated privileges, access sensitive information, cause a Denial-of-Service (DoS) and possibly execute arbitrary code remotely."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--04757a61-6cbd-4167-921d-a922b9030662"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The observed behaviour involves memory corruption in NetScaler's GSLB component (CVE-2026-141116), which is unrelated to VDSO hijacking or arbitrary code execution via syscall stub redirection. The sentence describes generic outcomes of exploitation (privilege escalation, DoS, arbitrary code) but do"
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1055.014",
+      "tactic": "stealth",
+      "score": 66,
+      "color": "",
+      "comment": "Confidence: medium\nSupporting sentence(s):\n\"An attacker can exploit the vulnerabilities to bypass authentication, obtain elevated privileges, access sensitive information, cause a Denial-of-Service (DoS) and possibly execute arbitrary code remotely.\"",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "medium"
+        },
+        {
+          "name": "source_sentence",
+          "value": "S2"
+        },
+        {
+          "name": "source_quote",
+          "value": "An attacker can exploit the vulnerabilities to bypass authentication, obtain elevated privileges, access sensitive information, cause a Denial-of-Service (DoS) and possibly execute arbitrary code remotely."
+        },
+        {
+          "name": "stix_object_ref",
+          "value": "attack-pattern--04757a61-6cbd-4167-921d-a922b9030662"
+        },
+        {
+          "name": "second_opinion",
+          "value": "The observed behaviour involves memory corruption in NetScaler's GSLB component (CVE-2026-141116), which is unrelated to VDSO hijacking or arbitrary code execution via syscall stub redirection. The sentence describes generic outcomes of exploitation (privilege escalation, DoS, arbitrary code) but do"
+        },
+        {
+          "name": "evidence_level",
+          "value": "technique"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "report--9b8f4d2e-7c6a-40d3-b5f8-2e1d3c6f7a8b": [
+    "created_by_ref",
+    "confidence",
+    "lang",
+    "report_types",
+    "labels",
+    "revoked",
+    "external_references",
+    "description"
+  ],
+  "threat-actor--a1b2c3d4-e5f6-4789-a0b1-c2d3e4f5a6b7": [
+    "secondary_motivations",
+    "confidence",
+    "created_by_ref",
+    "lang",
+    "sophistication",
+    "primary_motivation",
+    "resource_level",
+    "goals",
+    "labels",
+    "revoked",
+    "external_references",
+    "description"
+  ],
+  "attack-pattern--a1b2c3d4-e5f6-4789-a0b1-c2d3e4f5a6b7": [
+    "created_by_ref",
+    "confidence",
+    "lang",
+    "kill_chain_phases",
+    "labels",
+    "description"
+  ],
+  "attack-pattern--b2c3d4e5-f6a7-8901-b2c3-d4e5f6a7b8c9": [
+    "created_by_ref",
+    "confidence",
+    "lang",
+    "kill_chain_phases",
+    "labels",
+    "description"
+  ],
+  "attack-pattern--c3d4e5f6-7a8b-9012-c3d4-e5f6a7b8c9d0": [
+    "created_by_ref",
+    "confidence",
+    "lang",
+    "kill_chain_phases",
+    "labels",
+    "description"
+  ],
+  "attack-pattern--d4e5f6a7-b8c9-0123-d4e5-f6a7b8c9d0e1": [
+    "created_by_ref",
+    "confidence",
+    "lang",
+    "kill_chain_phases",
+    "labels",
+    "description"
+  ],
+  "attack-pattern--e5f6a7b8-c9d0-1234-e5f6-a7b8c9d0e1f2": [
+    "created_by_ref",
+    "confidence",
+    "lang",
+    "kill_chain_phases",
+    "labels",
+    "description"
+  ],
+  "attack-pattern--f6a7b8c9-d0e1-2345-f7a8-b9c0d1e2f3g4": [
+    "created_by_ref",
+    "confidence",
+    "lang",
+    "kill_chain_phases",
+    "labels",
+    "description"
+  ],
+  "attack-pattern--g7a8b9c0-d1e2-3456-g8ab-9c0d1e2f3g4h5": [
+    "created_by_ref",
+    "confidence",
+    "lang",
+    "kill_chain_phases",
+    "labels",
+    "description"
+  ],
+  "attack-pattern--h8b9c0d1-e2f3-4567-h9cb-0d1e2f3g4h5i6": [
+    "created_by_ref",
+    "confidence",
+    "lang",
+    "kill_chain_phases",
+    "labels",
+    "description"
+  ],
+  "attack-pattern--i9c0d1e2-f3g4-5678-i9cb-0d1e2f3g4h5i6j7": [
+    "created_by_ref",
+    "confidence",
+    "lang",
+    "kill_chain_phases",
+    "labels",
+    "description"
+  ],
+  "attack-pattern--j0d1e2f3-g4h5-6789-j0cb-1e2f3g4h5i6j7k8": [
+    "created_by_ref",
+    "confidence",
+    "lang",
+    "kill_chain_phases",
+    "labels",
+    "description"
+  ],
+  "attack-pattern--k1e2f3g4-h5i6-7890-k1cb-2f3g4h5i6j7k8l9": [
+    "created_by_ref",
+    "confidence",
+    "lang",
+    "kill_chain_phases",
+    "labels",
+    "description"
+  ],
+  "attack-pattern--l2f3g4h5-i6j7-89ab-l2cb-3g4h5i6j7k8l9m0": [
+    "created_by_ref",
+    "confidence",
+    "lang",
+    "kill_chain_phases",
+    "labels",
+    "description"
+  ],
+  "vulnerability--cve-2026-141110": [
+    "created_by_ref",
+    "confidence",
+    "lang",
+    "labels",
+    "revoked",
+    "description"
+  ],
+  "vulnerability--cve-2026-141111": [
+    "created_by_ref",
+    "confidence",
+    "lang",
+    "labels",
+    "revoked",
+    "description"
+  ],
+  "vulnerability--cve-2026-141112": [
+    "created_by_ref",
+    "confidence",
+    "lang",
+    "labels",
+    "revoked",
+    "description"
+  ],
+  "vulnerability--cve-2026-141113": [
+    "created_by_ref",
+    "confidence",
+    "lang",
+    "labels",
+    "revoked",
+    "description"
+  ],
+  "vulnerability--cve-2026-141114": [
+    "created_by_ref",
+    "confidence",
+    "lang",
+    "labels",
+    "revoked",
+    "description"
+  ],
+  "vulnerability--cve-2026-141115": [
+    "created_by_ref",
+    "confidence",
+    "lang",
+    "labels",
+    "revoked",
+    "description"
+  ],
+  "vulnerability--cve-2026-141116": [
+    "created_by_ref",
+    "confidence",
+    "lang",
+    "labels",
+    "revoked",
+    "description"
+  ],
+  "vulnerability--cve-2026-141117": [
+    "created_by_ref",
+    "confidence",
+    "lang",
+    "labels",
+    "revoked",
+    "description"
+  ],
+  "vulnerability--cve-2026-141118": [
+    "created_by_ref",
+    "confidence",
+    "lang",
+    "labels",
+    "revoked",
+    "description"
+  ],
+  "vulnerability--cve-2026-141119": [
+    "created_by_ref",
+    "confidence",
+    "lang",
+    "labels",
+    "revoked",
+    "description"
+  ],
+  "vulnerability--cve-2026-141120": [
+    "created_by_ref",
+    "confidence",
+    "lang",
+    "labels",
+    "revoked",
+    "description"
+  ],
+  "vulnerability--cve-2026-141121": [
+    "created_by_ref",
+    "confidence",
+    "lang",
+    "labels",
+    "revoked",
+    "description"
+  ],
+  "indicator--a1b2c3d4-e5f6-4789-a0b1-c2d3e4f5a6b7": [
+    "confidence",
+    "created_by_ref",
+    "lang",
+    "indicator_types",
+    "name",
+    "kill_chain_phases",
+    "labels",
+    "revoked",
+    "description"
+  ],
+  "relationship--a1b2c3d4-e5f6-4789-a0b1-c2d3e4f5a6b7": [],
+  "relationship--b2c3d4e5-f6a7-8901-b2c3-d4e5f6a7b8c9": [],
+  "relationship--c3d4e5f6-7a8b-9012-c3d4-e5f6a7b8c9d0": [],
+  "relationship--d4e5f6a7-b8c9-0123-d4e5-f6a7b8c9d0e1": [],
+  "relationship--e5f6a7b8-c9d0-1234-e5f6-a7b8c9d0e1f2": [],
+  "relationship--f6a7b8c9-d0e1-2345-f7a8-b9c0d1e2f3g4": [],
+  "relationship--g7a8b9c0-d1e2-3456-g8ab-9c0d1e2f3g4h5": [],
+  "relationship--h8b9c0d1-e2f3-4567-h9cb-0d1e2f3g4h5i6": [],
+  "relationship--i9c0d1e2-f3g4-5678-i9cb-0d1e2f3g4h5i6j7": [],
+  "relationship--j0d1e2f3-g4h5-6789-j0cb-1e2f3g4h5i6j7k8": [],
+  "relationship--k1e2f3g4-h5i6-7890-k1cb-2f3g4h5i6j7k8l9": [],
+  "relationship--l2f3g4h5-i6j7-89ab-l2cb-3g4h5i6j7k8l9m0": [],
+  "relationship--m3f4g5h6-j7k8-90ab-m2cb-3d4e5f6a7b8c9d0e1": [],
+  "relationship--n4g5h6i7-j8k9-01cd-n2cb-4e5f6a7b8c9d0e1f2": [],
+  "relationship--o5h6i7j8-k9l0-12cd-o3cb-5e6f6a7b8c9d0e1f2g3": [],
+  "relationship--p6i7j8k9-l0m1-23de-p4cb-6e7f6a7b8c9d0e1f2g3h4": [],
+  "relationship--q7j8k9l0-m1n2-34ef-q5cb-7e8f6a7b8c9d0e1f2g3h4i5": [],
+  "relationship--r8k9l0m1-n2o3-45fg-r6cb-8e9f6a7b8c9d0e1f2g3h4i5j6": [],
+  "relationship--s9l0m1n2-o3p4-56gh-s7cb-9e0f6a7b8c9d0e1f2g3h4i5j6k7": [],
+  "relationship--t0m1n2o3-p4q5-67hi-t8cb-0e1f6a7b8c9d0e1f2g3h4i5j6k7l8": [],
+  "relationship--u1n2o3p4-q5r6-78ij-u9cb-1e2f6a7b8c9d0e1f2g3h4i5j6k7l8m9": [],
+  "relationship--v2o3p4q5-r6s7-89kl-v0cb-2e3f6a7b8c9d0e1f2g3h4i5j6k7l8m9n0": [],
+  "relationship--w3p4q5r6-s7t8-90mn-w2cb-3e4f6a7b8c9d0e1f2g3h4i5j6k7l8m9n0o1": [],
+  "relationship--x4q5r6s7-t8u9-01op-x3cb-4e5f6a7b8c9d0e1f2g3h4i5j6k7l8m9n0o1p2": [],
+  "course-of-action--a1b2c3d4-e5f6-4789-a0b1-c2d3e4f5a6b7": [
+    "created_by_ref",
+    "confidence",
+    "lang",
+    "labels",
+    "revoked",
+    "description"
+  ],
+  "course-of-action--b2c3d4e5-f6a7-8901-b2c3-d4e5f6a7b8c9": [
+    "created_by_ref",
+    "confidence",
+    "lang",
+    "labels",
+    "revoked",
+    "description"
+  ]
+}
