@@ -37,3 +37,4 @@ Each incident folder states its source, the result of the run and the problems f
 | 2026-12-10 | 2026-026: Critical Code Injection Vulnerability in Cisco Secure Email Gateway, CERT-EU | [20261210_cert-eu_2026-026-critical-code-injection-vulnera](20261210_cert-eu_2026-026-critical-code-injection-vulnera/README.md) |
 | 2026-12-10 | 2026-027: Critical Vulnerabilities in Citrix NetScaler Products, CERT-EU | [20261210_cert-eu_2026-027-critical-vulnerabilities-in-cit](20261210_cert-eu_2026-027-critical-vulnerabilities-in-cit/README.md) |
 | 2026-12-17 | 2026-028: Critical Vulnerability in Cisco ASA and FTD, CERT-EU | [20261217_cert-eu_2026-028-critical-vulnerability-in-cisco](20261217_cert-eu_2026-028-critical-vulnerability-in-cisco/README.md) |
+| 2026-12-07 | 2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server, CERT-EU | [20261207_cert-eu_2026-023-critical-zero-day-vulnerability](20261207_cert-eu_2026-023-critical-zero-day-vulnerability/README.md) |
